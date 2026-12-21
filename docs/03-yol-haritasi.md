@@ -1,0 +1,115 @@
+# Geliştirme Yol Haritası
+
+Son güncelleme: 2026-12-21
+
+Kurallar:
+
+- Her aşama, "bitti sayılma ölçütü" karşılanmadan kapanmaz.
+- Her aşamaya ve cihazda değişiklik yapan her adıma başlamadan önce onay alınır.
+- Her aşamanın sonunda sistem ağ erişimi kesilmiş ortamda da çalıştırılır.
+
+| Aşama | Konu | Durum |
+|---|---|---|
+| 0 | Analiz ve kararlar | Tamamlandı (2026-12-21) |
+| 1 | Altyapı ve model doğrulaması | Başlamadı |
+| 2 | Değerlendirme seti ve model seçimi | Başlamadı |
+| 3 | Uygulama çekirdeği | Başlamadı |
+| 4 | Arayüz ve entegrasyon | Başlamadı |
+| 5 | Test ve değerlendirme | Başlamadı |
+| 6 | Cihazda sonlandırma | Başlamadı |
+
+---
+
+## Aşama 0 — Analiz ve kararlar
+
+- [x] Raporun analizi, gereksinimlerin çıkarılması
+- [x] Cihazın donanım ve yazılım durumunun incelenmesi
+- [x] Model araştırması ve iki adayın seçimi
+- [x] Erişim modelinin kararlaştırılması
+- [x] Uygulama mimarisinin onaylanması (K3)
+
+**Bitti sayılma ölçütü:** [02-kararlar.md](02-kararlar.md) içindeki K3 onaylanmış.
+
+## Aşama 1 — Altyapı ve model doğrulaması
+
+Amaç: uygulama yazmadan önce, bir modelin bu cihazda bir görüntüye Türkçe yanıt verebildiğini kanıtlamak.
+
+1. Proje klasör iskeleti, Python sanal ortamı ve git deposu (SSD'de).
+2. llama.cpp'nin SSD'de kaynaktan derlenmesi (CUDA 13.2, Orin için).
+3. Gemma 4 26B-A4B'nin indirilmesi; kaynak, sürüm ve lisansın kaydedilmesi.
+4. Tek bir görüntüyle Türkçe soru-cevap denemesi (komut satırından).
+5. Aynı denemenin Qwen4-35B-A3B ile tekrarı.
+6. İlk hız ve bellek ölçümü (30W ve MAXN).
+   Bu sırada modellerin nesne konumu (kutu) verip veremediği de denenir; Nesne Tespiti kararı buna göre verilir.
+7. PySide6'nın bu cihaza kurulabildiğinin ve boş bir pencere açabildiğinin doğrulanması.
+
+**Karar noktası:** Görüntü girişi çalışmazsa veya hız yetersizse NVIDIA konteynerlerine geçiş onaya sunulur (K2).
+
+**Bitti sayılma ölçütü:** İki model de bir test görüntüsüne Türkçe, anlamlı yanıt veriyor; hız ve bellek rakamları kaydedilmiş; PySide6 penceresi açılıyor.
+
+## Aşama 2 — Değerlendirme seti ve model seçimi
+
+1. Lisansı uygun, hesap gerektirmeyen veri setlerinin araştırılması ve onaya sunulması.
+2. Beş kategoriden küçük bir test seti (görüntüler + Türkçe sorular + beklenen yanıtlar).
+3. "Görüntüde olmayan şey" soruları (uydurma ölçümü için).
+4. İki modelin aynı setle ölçülmesi: doğruluk, uydurma oranı, Türkçe kalitesi, hız, bellek.
+5. Sonuç tablosu ve tek modelin seçimi.
+
+**Bitti sayılma ölçütü:** Ölçüm sonuçları `eval/` altında; nihai model birlikte seçilmiş.
+
+## Aşama 3 — Uygulama çekirdeği
+
+1. Model sunucusuyla konuşan istemci katmanı.
+2. Görüntü yükleme, doğrulama ve saklama.
+3. Sohbet mantığı: otomatik ilk açıklama, çok turlu bağlam, akan yanıt.
+4. Veritabanı (sohbetler, mesajlar, görüntüler; sahip alanı hazır).
+5. İstek sırası.
+6. Uydurmayı azaltan Türkçe sistem istemi.
+7. Otomatik testler (model olmadan, sahte yanıtlarla).
+
+**Bitti sayılma ölçütü:** Çekirdek, arayüz olmadan (komut satırından) görüntü alıp art arda soruları yanıtlıyor; testler geçiyor.
+
+## Aşama 4 — Arayüz ve entegrasyon
+
+Temel: [tasarim/referans-arayuz.png](tasarim/referans-arayuz.png).
+
+1. Ana pencere, üst şerit, tema ve dört sekmeli çalışma alanı (yalnızca Görüntü Analizi etkin).
+2. Görüntü paneli: dosyadan seçme, sürükleyip bırakma, panodan yapıştırma.
+3. Asistan paneli: önerilen sorular, akan yanıtlı sohbet, kopyala / sil / dosyaya aktar.
+4. Geçmiş listesi ve "yeni analiz".
+5. Model durumu ve sıra göstergesi.
+6. Logo ve simgeler (hepsi yerel; logo için öneriler onaya sunulur).
+7. Başlatma ve durdurma betikleri, masaüstü kısayolu.
+
+**Bitti sayılma ölçütü:** Raporun üç kullanım senaryosu masaüstü uygulamasında uçtan uca çalışıyor.
+
+## Aşama 5 — Test ve değerlendirme
+
+1. Tam değerlendirme setiyle uçtan uca ölçüm.
+2. Yanlış ve uydurma yanıtların incelenmesi; sistem isteminin iyileştirilmesi.
+3. Uzun sohbetlerde bellek ve hız davranışı.
+4. 30W ve MAXN karşılaştırması; nihai güç modunun seçimi.
+
+**Bitti sayılma ölçütü:** Sonuç raporu yazılmış; bilinen sınırlar belgelenmiş.
+
+## Aşama 6 — Cihazda sonlandırma
+
+1. Model sunucusunun açılışta otomatik başlatılması.
+2. Uygulamanın tek tıkla açılması (masaüstü kısayolu).
+3. Model sunucusunun yalnızca yerel adresi dinlediğinin doğrulanması.
+4. Ağ tamamen kapalıyken tam kullanım testi.
+5. Kurulum ve kullanım belgeleri.
+6. Raporun on başarı kriterinin tek tek doğrulanması.
+
+**Bitti sayılma ölçütü:** On başarı kriterinin hepsi kanıtıyla işaretlenmiş.
+
+---
+
+## Sonraki aşamalar için notlar (kapsam dışı)
+
+- Nesne Tespiti sekmesi (seçilen modelin kutu çıktısı verebildiği doğrulanırsa ek model gerekmeyebilir).
+- Video Analizi ve Canlı Kamera sekmeleri.
+- Aynı kapalı ağdaki başka bilgisayarlardan erişim.
+- Kişiye özel kullanıcı hesapları.
+- Model ince ayarı (yalnızca Aşama 2 veya 5 sonuçları gerektirirse).
+- Bilge'nin görsel veya sohbet sürümü çıkarsa yeniden değerlendirme.

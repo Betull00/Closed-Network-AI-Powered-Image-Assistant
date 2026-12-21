@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Önbellekler (SSD'de tutulur, depoya girmez)
+.cache/
+
+# Model dosyaları (onlarca GB)
+models/*
+!models/.gitkeep
+
+# Model sunucusu kaynak ve derlemeleri
+runtime/*
+!runtime/.gitkeep
+
+# Kullanıcı verisi: veritabanı ve yüklenen görüntüler
+data/*
+!data/.gitkeep
+
+# Değerlendirme görüntüleri ve ham çıktılar (soru setleri ve sonuç tabloları depoda kalır)
+eval/images/
+eval/raw/
+
+# Editör
+.vscode/
+*.swp
