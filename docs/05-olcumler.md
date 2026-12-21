@@ -112,3 +112,23 @@ Notlar:
   nesneler) oluşan ayrı bir set gerekir.
 - Gözle fark edilen kusurlar puanlamaya yansımıyor: tankın üzerindeki iki kişiden biri sivil giyimliyken
   "iki asker" dedi; tür düzeyi yerine özgül model adları verdi (tank modeli, uçak ailesi).
+
+## Zor set temel ölçümü — Qwen4-35B-A3B (2026-12-21, 30W)
+
+Ayarlar hızlı set ölçümüyle aynı (görüntü belirteci 1024–2116, düşünme kapalı, varsayılan sistem talimatı).
+
+| Ölçüt | Sonuç |
+|---|---|
+| Toplam | 121/125 (%97) |
+| Türe göre | tanım 23/25, var 30/30, yok 29/29, sayma 20/22, özellik 19/19 |
+| Zorluğa göre | küçük hedef 23/25, kalabalık 25/25, gizlenmiş personel 23/25, zor İHA 25/25, tuzak 25/25 |
+| Bakışa göre | yerden 68/70, yukarıdan 53/55 |
+| Hız | 11,0 belirteç/sn, soru başına 18,6 sn, toplam 38,7 dk, 51 °C |
+
+Yanlışlar: z01 (çok küçük hava aracını "kuş veya uçan cisim" dedi), z05 (bulanık arazide 2 araçtan 1'ini saydı), z12 (yukarıdan çekimde gizlenmiş kişiyi tanımda anmadı, sorulunca buldu), z15 (2–3 asker yerine 5 saydı).
+
+Puana yansımayan kusurlar: z01'de "1 hava aracı" deyip ardından kuş dedi (puanlayıcı doğru saydı); z07'de "10 ila 12 kamyon" dedi (aralık 6–11, ilk sayı alındığı için doğru sayıldı); tür yerine model adı verdi (T-72, T-122 Sakarya, Willys Jeep).
+
+Puanlayıcı düzeltmesi: yabancı dildeki büyük harfli yazılar ("DEI GRATIA", "TYPES OF VEHICLES") Türkçe küçültmede ı'ya dönüştüğü için eşleşmiyordu; düzeltildi. İlk ham puan 119/125 idi. Hızlı set yeniden puanlandı: değişmedi (125/125).
+
+Sonuç: zor set de modeli yeterince ayırmıyor; iyileştirmeleri ölçmek için yalnızca 4 soruluk pay var.
