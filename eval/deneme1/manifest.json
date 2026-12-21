@@ -1,0 +1,281 @@
+[
+ {
+  "id": "d01",
+  "dosya": "d01.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/013832.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "etiket": {
+   "asker": 4
+  }
+ },
+ {
+  "id": "d02",
+  "dosya": "d02.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/val/images/005448.jpg",
+  "boyut": [
+   1920,
+   1080
+  ],
+  "etiket": {
+   "asker": 2,
+   "silah": 1
+  }
+ },
+ {
+  "id": "d03",
+  "dosya": "d03.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/002501.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "etiket": {
+   "kamuflajlı asker": 1
+  }
+ },
+ {
+  "id": "d04",
+  "dosya": "d04.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/val/images/005429.jpg",
+  "boyut": [
+   1920,
+   1080
+  ],
+  "etiket": {
+   "asker": 3,
+   "silah": 3
+  }
+ },
+ {
+  "id": "d05",
+  "dosya": "d05.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/016531.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "etiket": {
+   "tank": 1
+  }
+ },
+ {
+  "id": "d06",
+  "dosya": "d06.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/val/images/011685.jpg",
+  "boyut": [
+   1200,
+   750
+  ],
+  "etiket": {
+   "topçu": 1
+  }
+ },
+ {
+  "id": "d07",
+  "dosya": "d07.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/024164.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "etiket": {
+   "savaş gemisi": 2
+  }
+ },
+ {
+  "id": "d08",
+  "dosya": "d08.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/019490.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "etiket": {
+   "askerî hava aracı": 5
+  }
+ },
+ {
+  "id": "d09",
+  "dosya": "d09.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/val/images/011503.jpg",
+  "boyut": [
+   1097,
+   631
+  ],
+  "etiket": {
+   "askerî kamyon": 1,
+   "sivil araç": 5
+  }
+ },
+ {
+  "id": "d10",
+  "dosya": "d10.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/val/images/005509.jpg",
+  "boyut": [
+   1300,
+   864
+  ],
+  "etiket": {
+   "tank": 1,
+   "sivil": 1,
+   "asker": 2,
+   "askerî araç": 1
+  }
+ },
+ {
+  "id": "d11",
+  "dosya": "d11.jpg",
+  "kaynak": "MA",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/010027.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "etiket": {
+   "askerî kamyon": 2
+  }
+ },
+ {
+  "id": "d12",
+  "dosya": "d12.jpg",
+  "kaynak": "ME",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_train/4099.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "etiket": {
+   "zırhlı personel taşıyıcı": 2
+  }
+ },
+ {
+  "id": "d13",
+  "dosya": "d13.jpg",
+  "kaynak": "ME",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_train/2677dbd2-e209-413a-8eb0-a1be2556915e.png",
+  "boyut": [
+   1280,
+   720
+  ],
+  "etiket": {
+   "taarruz helikopteri": 1
+  }
+ },
+ {
+  "id": "d14",
+  "dosya": "d14.jpg",
+  "kaynak": "ME",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_train/3174.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "etiket": {
+   "çekili topçu": 1
+  }
+ },
+ {
+  "id": "d15",
+  "dosya": "d15.jpg",
+  "kaynak": "ME",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_test/17833.jpg",
+  "boyut": [
+   1920,
+   1080
+  ],
+  "etiket": {
+   "hava savunma aracı": 2
+  }
+ },
+ {
+  "id": "d16",
+  "dosya": "d16.jpg",
+  "kaynak": "ME",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_test/8554.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "etiket": {
+   "nakliye uçağı": 1
+  }
+ },
+ {
+  "id": "d17",
+  "dosya": "d17.jpg",
+  "kaynak": "MC",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/airplane-top-view-passenger-or-commercial-jet-boarding-pass-and-passport-paper-world-map-cartography-and-geography-aircrfat-lat-style-journey-or-T4T5WM.jpg",
+  "boyut": [
+   1300,
+   1238
+  ],
+  "etiket": {
+   "sivil uçak": 1
+  }
+ },
+ {
+  "id": "d18",
+  "dosya": "d18.jpg",
+  "kaynak": "MC",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/BoeingMOMConcept_TopView.jpg",
+  "boyut": [
+   1024,
+   1128
+  ],
+  "etiket": {
+   "sivil uçak": 1
+  }
+ },
+ {
+  "id": "d19",
+  "dosya": "d19.jpg",
+  "kaynak": "MC",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/2020-toyota-sequoia-trd-pro-army-green-03-1575323454.jpg",
+  "boyut": [
+   3000,
+   2109
+  ],
+  "etiket": {
+   "sivil araba": 1
+  }
+ },
+ {
+  "id": "d20",
+  "dosya": "d20.jpg",
+  "kaynak": "MC",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/1c9731fb1a5b4f53ba13c5b5f14d5b81_c0x0-720x720.jpg",
+  "boyut": [
+   720,
+   720
+  ],
+  "etiket": {
+   "sivil araba": 1
+  }
+ },
+ {
+  "id": "d21",
+  "dosya": "d21.jpg",
+  "kaynak": "MC",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/a-vertical-reenlistment-poster-depicting-a-nondescript-background-and-in-the-57a427-1600.jpg",
+  "boyut": [
+   1280,
+   1600
+  ],
+  "etiket": {
+   "askerî helikopter": 1
+  }
+ }
+]

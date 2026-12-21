@@ -55,3 +55,36 @@ düşünmeyi kapatmak için `--reasoning off` kullanılır.
 - Model nesne konumu verebiliyor; "Nesne Tespiti" sekmesi ve "kanıtlı yanıt" fikri ek model olmadan denenebilir.
 - Hız 30W modunda beklenenin (yaklaşık 30 token/s) altında; MAXN modunda ölçülmeli.
 - Her soruda görüntünün yeniden işlenmesi yaklaşık 11 s ekliyor; aynı sohbet içinde önbellekle giderilebilir.
+
+## 2026-12-21 — Qwen4-35B-A3B, 21 görüntülük ilk toplu deneme (30W)
+
+Görüntüler: `eval/deneme1/` (üç veri setinden, otomatik ayıklamayı geçenlerden sınıf dengeli rastgele
+seçim; elle ayıklanmadı). Betik: `scripts/toplu_deneme.py`. Ham çıktı:
+`eval/sonuclar/qwen4_deneme1_30w.json`; çizilmiş kutular: `eval/sonuclar/qwen4_deneme1_kutular.jpg`.
+Görüntü başına üç soru: tanımlama, on bir türde sayım (JSON), konum kutuları (JSON).
+
+| Ölçüm | Değer |
+|---|---|
+| Hız | ortalama 11,7 token/s (9,5–12,8) |
+| Soru başına süre | ortalama 21,6 s; 63 soru toplam 22 dk 40 s |
+| Sıcaklık (bitişte) | 51 °C |
+| JSON biçimine uyma | 63 yanıtın 62'si ayrıştırılabildi (biri uzunluk sınırında kesildi) |
+
+Sayım sorusunun veri seti etiketleriyle karşılaştırması (etiketler de hatalı olabilir):
+
+| Sonuç | Görüntü | Not |
+|---|---|---|
+| Etiketle uyumlu | 14 | d01, d02, d04–d08, d13, d16–d21 |
+| Yakın, tartışmalı | 3 | d09 (kamyon 1 yerine 2), d10 (sivil 1 yerine 3), d15 (hava savunma aracını "zırhlı araç" saydı) |
+| Kaçırdı | 4 | d03 (karda kamuflajlı asker), d11 (uzaktaki kamyonları sivil saydı), d12 ve d14 (İHA görüntüsünde çok küçük, dumanlı hedefler) |
+
+Gözlemler:
+- Yerden çekilmiş, nesnenin net olduğu görüntülerde tanımlama ve sayım doğru.
+- Kaçırılan dört görüntünün dördünde de hedef çok küçük veya gizli; ikisi İHA karesi.
+- Olmayan askerî nesne uydurmadı: sivil araç ve sivil uçak görüntülerinde tank, asker vb. saymadı.
+- Tutarsızlık: d03'te sayımda "asker yok" dedi, kutu sorusunda bir asker kutusu verdi.
+- Kutu sorusunda sivil uçak çizimlerini ve yeşil sivil araziyi aracını da "askerî nesne" olarak kutuladı;
+  soru yönlendirici olunca askerî/sivil ayrımı zayıflıyor.
+- Görüntü içindeki yazıları okuyor; çizim, reklam ve canlandırma (tarihî kıyafetli kişiler) olduğunu fark ediyor.
+- Tanımlamalarda görüntüden doğrulanamayan özgül adlar verdi (uçak modeli, ülke); tür düzeyi hedefimiz
+  için sistem isteminde sınırlandırılmalı.

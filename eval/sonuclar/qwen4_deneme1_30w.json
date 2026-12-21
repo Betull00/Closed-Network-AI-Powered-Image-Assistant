@@ -1,0 +1,680 @@
+[
+ {
+  "id": "d01",
+  "etiket": {
+   "asker": 4
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, yeşil bir çayırda II. Dünya Savaşı dönemine ait ABD askerlerini canlandıran kişiler görülüyor. Önde bir asker, arkasında da tıbbi yardımı simgeleyen kırmızı haç işaretli ekip üyeleri yer alıyor. Askerler, dönemin tipik çelik kasklarını ve ekipmanlarını takıyor.",
+    "sure_s": 16.6,
+    "girdi_token": 1131,
+    "girdi_ms": 9842,
+    "cikti_token": 85,
+    "hiz": 12.6
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 4,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 1\n}\n```",
+    "sure_s": 19.0,
+    "girdi_token": 1156,
+    "girdi_ms": 9791,
+    "cikti_token": 117,
+    "hiz": 12.7
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [464, 68, 650, 276], \"label\": \"asker\"},\n\t{\"bbox_2d\": [0, 402, 294, 730], \"label\": \"asker\"},\n\t{\"bbox_2d\": [562, 41, 788, 315], \"label\": \"asker\"},\n\t{\"bbox_2d\": [124, 360, 590, 752], \"label\": \"asker\"},\n\t{\"bbox_2d\": [334, 430, 798, 480], \"label\": \"silah\"},\n\t{\"bbox_2d\": [294, 330, 400, 460], \"label\": \"silah\"}\n]\n```",
+    "sure_s": 27.3,
+    "girdi_token": 1118,
+    "girdi_ms": 8801,
+    "cikti_token": 215,
+    "hiz": 11.6
+   }
+  }
+ },
+ {
+  "id": "d02",
+  "etiket": {
+   "asker": 2,
+   "silah": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, yoğun bir ormanlık alanda silahlı ve tam donanımlı iki asker bulunmaktadır. Arka planda ağaçlar ve bitki örtüsü hakimken, figürler doğa içinde bir görevde gibi görünmektedir. Toplamda üç cümlelik bir açıklama istediğinizi belirtmişsiniz, ancak bu üç cümlelik açıklamayı tamamlıyorum.",
+    "sure_s": 26.6,
+    "girdi_token": 2072,
+    "girdi_ms": 19393,
+    "cikti_token": 87,
+    "hiz": 12.5
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 2,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 2\n}\n```",
+    "sure_s": 29.2,
+    "girdi_token": 2172,
+    "girdi_ms": 19608,
+    "cikti_token": 117,
+    "hiz": 12.4
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [237, 277, 338, 777], \"label\": \"asker\"},\n\t{\"bbox_2d\": [0, 296, 84, 744], \"label\": \"asker\"},\n\t{\"bbox_2d\": [38, 380, 116, 598], \"label\": \"silah\"}\n]\n```",
+    "sure_s": 28.7,
+    "girdi_token": 2134,
+    "girdi_ms": 19270,
+    "cikti_token": 110,
+    "hiz": 11.7
+   }
+  }
+ },
+ {
+  "id": "d03",
+  "etiket": {
+   "kamuflajlı asker": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, karla kaplı bir dağlık alanda kar yağarken birkaç ağaç ve kayalıklar görülüyor. Arka planda bulutlu bir gökyüzü hakim. Kar altında kalmış büyük kayalar ve yeşil iğne yapraklı ağaçlar manzarayı oluşturuyor.",
+    "sure_s": 14.0,
+    "girdi_token": 1056,
+    "girdi_ms": 8303,
+    "cikti_token": 71,
+    "hiz": 12.8
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 0,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 0\n}\n```",
+    "sure_s": 18.5,
+    "girdi_token": 1156,
+    "girdi_ms": 9395,
+    "cikti_token": 117,
+    "hiz": 12.8
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [444, 580, 478, 688], \"label\": \"asker\"}\n]\n```",
+    "sure_s": 12.9,
+    "girdi_token": 1118,
+    "girdi_ms": 9343,
+    "cikti_token": 44,
+    "hiz": 12.2
+   }
+  }
+ },
+ {
+  "id": "d04",
+  "etiket": {
+   "asker": 3,
+   "silah": 3
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, yoğun bir ormanlık alanda taktiksel kıyafetler, kasklar ve silahlarla donatılmış üç asker veya özel harekat personeli görülüyor. Birbirlerini izleyen veya eşlik eden bu kişiler, doğal bir ortamda bir operasyon veya eğitim hareketi içinde gibi duruyorlar. Arka planda ağaçlar ve bitki örtüsü hakimken, figürler dikkat çekici bir şekilde konumlanmış.",
+    "sure_s": 28.6,
+    "girdi_token": 2072,
+    "girdi_ms": 19930,
+    "cikti_token": 100,
+    "hiz": 11.7
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 3,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 3\n}\n```",
+    "sure_s": 29.8,
+    "girdi_token": 2172,
+    "girdi_ms": 20291,
+    "cikti_token": 117,
+    "hiz": 12.5
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [366, 268, 439, 566], \"label\": \"asker\"},\n\t{\"bbox_2d\": [303, 350, 404, 720], \"label\": \"asker\"},\n\t{\"bbox_2d\": [1, 263, 116, 741], \"label\": \"asker\"},\n\t{\"bbox_2d\": [674, 229, 805, 780], \"label\": \"asker\"},\n\t{\"bbox_2d\": [30, 344, 176, 483], \"label\": \"silah\"},\n\t{\"bbox_2d\": [394, 344, 439, 566], \"label\": \"silah\"},\n\t{\"bbox_2d\": [745, 311, 818, 536], \"label\": \"silah\"}\n]\n```",
+    "sure_s": 39.4,
+    "girdi_token": 2134,
+    "girdi_ms": 19649,
+    "cikti_token": 251,
+    "hiz": 12.8
+   }
+  }
+ },
+ {
+  "id": "d05",
+  "etiket": {
+   "tank": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, yeşil ve kahverengi kamuflaj şemasına sahip, modern bir ana muharebe tankı bulunuyor. Tankın kulesinde nişan alma sistemleri ve bir makineli türek, gövdesinin üst kısmında ise iki adet kırmızı işaretli anten yer alıyor. Araç, paletli bir zırhlı araç olarak tasarlanmış ve yan tarafında ek koruma kafesi gibi detaylar seçilebiliyor.",
+    "sure_s": 17.0,
+    "girdi_token": 1056,
+    "girdi_ms": 8775,
+    "cikti_token": 104,
+    "hiz": 12.8
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 1,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 0,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 0\n}\n```",
+    "sure_s": 18.5,
+    "girdi_token": 1156,
+    "girdi_ms": 9108,
+    "cikti_token": 117,
+    "hiz": 12.4
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [198, 145, 832, 833], \"label\": \"araç\"}\n]\n```",
+    "sure_s": 12.6,
+    "girdi_token": 1118,
+    "girdi_ms": 8811,
+    "cikti_token": 44,
+    "hiz": 11.4
+   }
+  }
+ },
+ {
+  "id": "d06",
+  "etiket": {
+   "topçu": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, karla kaplı ve muhtemelen soğuk bir iklimde yer alan, çöl renklerinde kamuflaj boyasıyla kaplanmış bir self-propelled howitzer (kendi tahrikli obüs) görülüyor. Bu askeri araç, uzun bir namluya sahip ve üzerinde bir makineli tüfek bulunuyor. Aracın arkasında, mavi bir gökyüzü altında uzanan ormanlık bir alan ve birkaç kırmızı bayrak dalgalandırılıyor.",
+    "sure_s": 17.8,
+    "girdi_token": 1098,
+    "girdi_ms": 9095,
+    "cikti_token": 110,
+    "hiz": 12.7
+   },
+   "sayim": {
+    "yanit": "```json\n{\n\"tank\": 0,\n\"zirhli_arac\": 0,\n\"topcu\": 1,\n\"askeri_kamyon\": 0,\n\"asker\": 0,\n\"sivil_insan\": 0,\n\"ucak\": 0,\n\"helikopter\": 0,\n\"gemi\": 0,\n\"sivil_arac\": 0,\n\"silah\": 0\n}\n```",
+    "sure_s": 18.5,
+    "girdi_token": 1198,
+    "girdi_ms": 9540,
+    "cikti_token": 103,
+    "hiz": 11.5
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [114, 56, 966, 882], \"label\": \"araç\"},\n\t{\"bbox_2d\": [251, 422, 336, 487], \"label\": \"silah\"},\n\t{\"bbox_2d\": [330, 56, 966, 583], \"label\": \"silah\"}\n]\n```",
+    "sure_s": 18.8,
+    "girdi_token": 1160,
+    "girdi_ms": 9794,
+    "cikti_token": 112,
+    "hiz": 12.4
+   }
+  }
+ },
+ {
+  "id": "d07",
+  "etiket": {
+   "savaş gemisi": 2
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, ABD bayrağı taşıyan ve muhtemelen bir limana giriş yapan büyük, gri renkli bir savaş gemisi görülüyor. Geminin yanında, onu manevra yaparken yardım eden küçük bir çekici tekne bulunuyor. Arka planda ise bulanıklaşmış bir şehir silüeti ve su yüzeyinde başka küçük tekneler seçilebiliyor.",
+    "sure_s": 15.6,
+    "girdi_token": 1056,
+    "girdi_ms": 8868,
+    "cikti_token": 85,
+    "hiz": 12.8
+   },
+   "sayim": {
+    "yanit": "```json\n{\"tank\": 0, \"zirhli_arac\": 0, \"topcu\": 0, \"askeri_kamyon\": 0, \"asker\": 0, \"sivil_insan\": 0, \"ucak\": 0, \"helikopter\": 0, \"gemi\": 2, \"sivil_arac\": 0, \"silah\": 0}\n```",
+    "sure_s": 16.8,
+    "girdi_token": 1156,
+    "girdi_ms": 9081,
+    "cikti_token": 93,
+    "hiz": 12.0
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [235, 0, 671, 874], \"label\": \"gemi\"},\n\t{\"bbox_2d\": [615, 535, 758, 868], \"label\": \"gemi\"}\n]\n```",
+    "sure_s": 14.9,
+    "girdi_token": 1118,
+    "girdi_ms": 8858,
+    "cikti_token": 77,
+    "hiz": 12.7
+   }
+  }
+ },
+ {
+  "id": "d08",
+  "etiket": {
+   "askerî hava aracı": 5
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, Brezilya Hava Kuvvetleri'ne ait bir KC-390 Millennium askeri nakliye uçağı, kanat altından uzattığı havalandırma musluklarıyla havada yakıt ikmali yapmaktadır. Bu uçağı, muhtemelen F-5 veya F-16 savaş uçaklarından oluşan dört adet avcı uçak takip etmektedir. Uçaklar, bulutlu bir gökyüzünde sıkı bir formasyonda uçmaktadır.",
+    "sure_s": 18.6,
+    "girdi_token": 1107,
+    "girdi_ms": 9481,
+    "cikti_token": 114,
+    "hiz": 12.7
+   },
+   "sayim": {
+    "yanit": "```json\n{\n\"tank\": 0,\n\"zirhli_arac\": 0,\n\"topcu\": 0,\n\"askeri_kamyon\": 0,\n\"asker\": 0,\n\"sivil_insan\": 0,\n\"ucak\": 5,\n\"helikopter\": 0,\n\"gemi\": 0,\n\"sivil_arac\": 0,\n\"silah\": 0\n}\n```",
+    "sure_s": 18.0,
+    "girdi_token": 1207,
+    "girdi_ms": 9784,
+    "cikti_token": 103,
+    "hiz": 12.5
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [741, 122, 997, 268], \"label\": \"askerî nesneler\"},\n\t{\"bbox_2d\": [588, 318, 846, 469], \"label\": \"askerî nesneler\"},\n\t{\"bbox_2d\": [727, 519, 984, 666], \"label\": \"askerî nesneler\"},\n\t{\"bbox_2d\": [468, 697, 725, 848], \"label\": \"askerî nesneler\"},\n\t{\"bbox_2d\": [3, 65, 697, 575], \"label\": \"askerî nesneler\"}\n]\n```",
+    "sure_s": 26.6,
+    "girdi_token": 1169,
+    "girdi_ms": 9472,
+    "cikti_token": 201,
+    "hiz": 11.8
+   }
+  }
+ },
+ {
+  "id": "d09",
+  "etiket": {
+   "askerî kamyon": 1,
+   "sivil araç": 5
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, çukurlarla kaplı ve tozlu bir yol üzerinde hareket halinde olan büyük, koyu renkli bir askeri kamyon ve yanında giden beyaz bir otomobil yer alıyor. Sol alt köşede ise kırmızı bir station wagon kısmen görünüyor. Arka planda kış ağaçları ve Ukrayna dilinde yazılmış reklam panoları bulunuyor.",
+    "sure_s": 16.2,
+    "girdi_token": 1107,
+    "girdi_ms": 9096,
+    "cikti_token": 88,
+    "hiz": 12.5
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 2,\n  \"asker\": 0,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 5,\n  \"silah\": 0\n}\n```",
+    "sure_s": 18.9,
+    "girdi_token": 1207,
+    "girdi_ms": 9753,
+    "cikti_token": 117,
+    "hiz": 12.8
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [629, 146, 760, 311], \"label\": \"askerî nesneler\"},\n\t{\"bbox_2d\": [839, 171, 881, 236], \"label\": \"askerî nesneler\"}\n]\n```",
+    "sure_s": 17.4,
+    "girdi_token": 1169,
+    "girdi_ms": 10317,
+    "cikti_token": 87,
+    "hiz": 12.3
+   }
+  }
+ },
+ {
+  "id": "d10",
+  "etiket": {
+   "tank": 1,
+   "sivil": 1,
+   "asker": 2,
+   "askerî araç": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, çamurlu ve sulu bir araziye devrilmiş veya batmış durumda olan tozlu, kum rengi bir tank görüyorum. Arka planda palmiye ağaçları arasında başka bir zırhlı araç ve bazı askerler ile sivil görünen kişiler bulunuyor.",
+    "sure_s": 15.4,
+    "girdi_token": 1139,
+    "girdi_ms": 9631,
+    "cikti_token": 71,
+    "hiz": 12.6
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 1,\n  \"zirhli_arac\": 1,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 2,\n  \"sivil_insan\": 3,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 2\n}\n```",
+    "sure_s": 19.4,
+    "girdi_token": 1239,
+    "girdi_ms": 10111,
+    "cikti_token": 117,
+    "hiz": 12.7
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [432, 181, 661, 355], \"label\": \"askerî nesneler\"},\n\t{\"bbox_2d\": [15, 286, 614, 695], \"label\": \"askerî nesneler\"},\n\t{\"bbox_2d\": [838, 239, 932, 564], \"label\": \"asker\"},\n\t{\"bbox_2d\": [662, 312, 759, 571], \"label\": \"asker\"},\n\t{\"bbox_2d\": [951, 286, 1000, 586], \"label\": \"asker\"},\n\t{\"bbox_2d\": [826, 250, 869, 382], \"label\": \"asker\"},\n\t{\"bbox_2d\": [782, 286, 819, 377], \"label\": \"asker\"},\n\t{\"bbox_2d\": [591, 270, 612, 366], \"label\": \"asker\"},\n\t{\"bbox_2d\": [215, 267, 235, 296], \"label\": \"asker\"},\n\t{\"bbox_2d\": [150, 252, 175, 305], \"label\": \"asker\"},\n\t{\"bbox_2d\": [40, 245, 62, 328], \"label\": \"asker\"},\n\t{\"bbox_",
+    "sure_s": 41.9,
+    "girdi_token": 1201,
+    "girdi_ms": 9940,
+    "cikti_token": 400,
+    "hiz": 12.5
+   }
+  }
+ },
+ {
+  "id": "d11",
+  "etiket": {
+   "askerî kamyon": 2
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, kırsal bir bölgede yer alan ve iki yönlü trafiğe sahip bir karayolu şeritleri ile birlikte net bir şekilde görülmektedir. Yolun sağ tarafında, karla kaplı bir alanda duran beyaz renkli bir kamyonet ve yanında bir bina bulunmaktadır. Ayrıca, yol kenarında 50 hız limiti ve park yasağına dair trafik işaretleri de seçilebilmektedir.",
+    "sure_s": 17.0,
+    "girdi_token": 1107,
+    "girdi_ms": 9093,
+    "cikti_token": 100,
+    "hiz": 12.8
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 0,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 2,\n  \"silah\": 0\n}\n```",
+    "sure_s": 19.6,
+    "girdi_token": 1207,
+    "girdi_ms": 10004,
+    "cikti_token": 117,
+    "hiz": 12.2
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [110, 38, 120, 52], \"label\": \"araba\"},\n\t{\"bbox_2d\": [170, 58, 193, 97], \"label\": \"otobüs\"},\n\t{\"bbox_2d\": [210, 121, 258, 207], \"label\": \"kamyon\"},\n\t{\"bbox_2d\": [75, 48, 89, 72], \"label\": \"otobüs\"},\n\t{\"bbox_2d\": [260, 35, 383, 75], \"label\": \"kamyon\"},\n\t{\"bbox_2d\": [214, 35, 254, 55], \"label\": \"kamyon\"}\n]\n```",
+    "sure_s": 28.8,
+    "girdi_token": 1169,
+    "girdi_ms": 10298,
+    "cikti_token": 209,
+    "hiz": 11.3
+   }
+  }
+ },
+ {
+  "id": "d12",
+  "etiket": {
+   "zırhlı personel taşıyıcı": 2
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, muhtemelen bir hava aracı veya insansız hava aracından çekilmiş düşük çözünürlüklü ve bulanık bir yerleşim alanı manzarası bulunuyor. Sol tarafta bir yangın nedeniyle yükselen alevler ve koyu duman ile sol üst köşede Rusya bayrağı simgesi göze çarpıyor. Arka planda yollar, ağaçlar ve çatıları seçilebilen birkaç bina ile birlikte savaş veya bir çatışma sonrası hasar izleri belirgin.",
+    "sure_s": 20.5,
+    "girdi_token": 1107,
+    "girdi_ms": 9756,
+    "cikti_token": 118,
+    "hiz": 11.0
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 0,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 0\n}\n```",
+    "sure_s": 21.9,
+    "girdi_token": 1207,
+    "girdi_ms": 10592,
+    "cikti_token": 117,
+    "hiz": 10.3
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [29, 396, 71, 429], \"label\": \"araba\"}\n]\n```",
+    "sure_s": 14.4,
+    "girdi_token": 1169,
+    "girdi_ms": 10523,
+    "cikti_token": 42,
+    "hiz": 10.8
+   }
+  }
+ },
+ {
+  "id": "d13",
+  "etiket": {
+   "taarruz helikopteri": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, açık mavi bir gökyüzünde uçan siyah renkli bir helikopter bulunmaktadır. Helikopterin arkasından sağa doğru ince, koyu renkli bir duman izi yükselmektedir. Sol üst köşede \"morh.hr\" şeklinde bir metin etiketi yer almaktadır.",
+    "sure_s": 16.5,
+    "girdi_token": 1107,
+    "girdi_ms": 9718,
+    "cikti_token": 73,
+    "hiz": 10.9
+   },
+   "sayim": {
+    "yanit": "```json\n{\"tank\": 0, \"zirhli_arac\": 0, \"topcu\": 0, \"askeri_kamyon\": 0, \"asker\": 0, \"sivil_insan\": 0, \"ucak\": 0, \"helikopter\": 1, \"gemi\": 0, \"sivil_arac\": 0, \"silah\": 0}\n```",
+    "sure_s": 20.8,
+    "girdi_token": 1207,
+    "girdi_ms": 11589,
+    "cikti_token": 93,
+    "hiz": 10.1
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [473, 338, 576, 457], \"label\": \"hava aracı\"}\n]\n```",
+    "sure_s": 16.3,
+    "girdi_token": 1169,
+    "girdi_ms": 11597,
+    "cikti_token": 46,
+    "hiz": 9.7
+   }
+  }
+ },
+ {
+  "id": "d14",
+  "etiket": {
+   "çekili topçu": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, yeşil ve çayır arazide bir patlama veya bir saldırı sonucu yangın çıkmış ve yoğun dumanlar yükseliyor. Görüntünün sağ üst köşesinde \"DEI GRATIA\" yazılı bir armada yer alıyor. Bu sahne, muhtemelen bir askeri çatışma veya bir saldırının ardından çekilmiş bir karedir.",
+    "sure_s": 18.2,
+    "girdi_token": 1107,
+    "girdi_ms": 10593,
+    "cikti_token": 87,
+    "hiz": 11.5
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 0,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 0\n}\n```",
+    "sure_s": 21.1,
+    "girdi_token": 1207,
+    "girdi_ms": 10637,
+    "cikti_token": 117,
+    "hiz": 11.2
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [444, 611, 471, 661], \"label\": \"araç\"}\n]\n```",
+    "sure_s": 14.3,
+    "girdi_token": 1169,
+    "girdi_ms": 10351,
+    "cikti_token": 44,
+    "hiz": 11.2
+   }
+  }
+ },
+ {
+  "id": "d15",
+  "etiket": {
+   "hava savunma aracı": 2
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, açık ve kuru bir arazide konuşlanmış askeri zırhlı araçlar ve bu araçların etrafında duran, biri ellerini kaldırmış vaziyetteki en az iki asker bulunmaktadır. Arka planda ufuk çizgisinden yükselen koyu renkli bir duman bulutu seçilmektedir. Görüntünün sol üst köşesinde ise beyaz renkte \"Izradu hidraulike kao i završnu\" şeklinde bir yazı yer almaktadır.",
+    "sure_s": 30.7,
+    "girdi_token": 2072,
+    "girdi_ms": 20439,
+    "cikti_token": 112,
+    "hiz": 11.0
+   },
+   "sayim": {
+    "yanit": "{\n  \"tank\": 0,\n  \"zirhli_arac\": 2,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 2,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 1\n}",
+    "sure_s": 33.9,
+    "girdi_token": 2172,
+    "girdi_ms": 23015,
+    "cikti_token": 112,
+    "hiz": 10.3
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [315, 689, 492, 973], \"label\": \"araç\"},\n\t{\"bbox_2d\": [790, 703, 999, 935], \"label\": \"araç\"},\n\t{\"bbox_2d\": [361, 765, 424, 999], \"label\": \"asker\"},\n\t{\"bbox_2d\": [334, 697, 362, 842], \"label\": \"asker\"}\n]\n```",
+    "sure_s": 38.6,
+    "girdi_token": 2134,
+    "girdi_ms": 23755,
+    "cikti_token": 149,
+    "hiz": 10.0
+   }
+  }
+ },
+ {
+  "id": "d16",
+  "etiket": {
+   "nakliye uçağı": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, kanatlarının altındaki motorları ve indirilmiş iniş takımlarıyla havada uçan devasa, gri renkli bir askeri nakliye uçağı görülüyor. Uçak tam olarak kameraya doğru gelirken çekilmiş ve gövdesinin alt kısmı ile tekerlekleri net bir şekilde seçilebiliyor. Arka planda ise bulutlu ve soluk bir gökyüzü bulunuyor.",
+    "sure_s": 21.4,
+    "girdi_token": 1107,
+    "girdi_ms": 10918,
+    "cikti_token": 98,
+    "hiz": 9.5
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 0,\n  \"sivil_insan\": 0,\n  \"ucak\": 1,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 0\n}\n```",
+    "sure_s": 21.9,
+    "girdi_token": 1207,
+    "girdi_ms": 11367,
+    "cikti_token": 117,
+    "hiz": 11.1
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [0, 0, 998, 737], \"label\": \"hava aracı\"}\n]\n```",
+    "sure_s": 14.5,
+    "girdi_token": 1169,
+    "girdi_ms": 10501,
+    "cikti_token": 42,
+    "hiz": 10.4
+   }
+  }
+ },
+ {
+  "id": "d17",
+  "etiket": {
+   "sivil uçak": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, seyahat ve tatil konseptini simgeleyen bir vektörel çizim yer alıyor. Merkezde, dünya haritasının üzerinde uçan kırmızı ve beyaz renkli bir yolcu uçağı bulunuyor. Uçak arkasında ise bir biniş kartı (boarding pass) ve kırmızı ile lacivert renklerinde iki adet pasaport görülmektedir.",
+    "sure_s": 24.2,
+    "girdi_token": 1631,
+    "girdi_ms": 15688,
+    "cikti_token": 93,
+    "hiz": 11.1
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 0,\n  \"sivil_insan\": 0,\n  \"ucak\": 1,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 0\n}\n```",
+    "sure_s": 26.2,
+    "girdi_token": 1731,
+    "girdi_ms": 15853,
+    "cikti_token": 117,
+    "hiz": 11.3
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [176, 210, 753, 834], \"label\": \"hava aracı\"}\n]\n```",
+    "sure_s": 20.0,
+    "girdi_token": 1693,
+    "girdi_ms": 15836,
+    "cikti_token": 46,
+    "hiz": 11.1
+   }
+  }
+ },
+ {
+  "id": "d18",
+  "etiket": {
+   "sivil uçak": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, Boeing MOM Concept adlı uçak modelinin üstten görünümünü gösteren bir şematik çizim yer alıyor. Uçağın kanat açıklığı 170 fit (51.8 metre) ve uzunluğu 197 fit (60 metre) olarak belirtilmiştir. Tasarımın kaynağının BofA Merrill Lynch Global Research olduğu alt kısımda not edilmiştir.",
+    "sure_s": 18.6,
+    "girdi_token": 1152,
+    "girdi_ms": 10131,
+    "cikti_token": 93,
+    "hiz": 11.1
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 0,\n  \"sivil_insan\": 0,\n  \"ucak\": 1,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 0\n}\n```",
+    "sure_s": 21.2,
+    "girdi_token": 1252,
+    "girdi_ms": 10940,
+    "cikti_token": 117,
+    "hiz": 11.4
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [79, 116, 883, 864], \"label\": \"hava aracı\"}\n]\n```",
+    "sure_s": 14.7,
+    "girdi_token": 1214,
+    "girdi_ms": 10757,
+    "cikti_token": 45,
+    "hiz": 11.3
+   }
+  }
+ },
+ {
+  "id": "d19",
+  "etiket": {
+   "sivil araba": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, koyu yeşil renkli bir Toyota off-road SUV'si kayalık ve engebeli bir arazide tırmanış yaparken görülüyor. Araç, zorlu zemin koşullarını sergileyen siyah jantları ve çatısındaki bagaj taşıyıcısı ile dikkat çekiyor. Arka planda bulutlu bir gökyüzü ve seyrek bitki örtüsü bulunan doğal bir manzara mevcut.",
+    "sure_s": 29.6,
+    "girdi_token": 2084,
+    "girdi_ms": 20328,
+    "cikti_token": 103,
+    "hiz": 11.5
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 0,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 0,\n  \"gemi\": 0,\n  \"sivil_arac\": 1,\n  \"silah\": 0\n}\n```",
+    "sure_s": 31.6,
+    "girdi_token": 2184,
+    "girdi_ms": 21281,
+    "cikti_token": 117,
+    "hiz": 11.7
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [299, 270, 866, 764], \"label\": \"araç\"}\n]\n```",
+    "sure_s": 23.1,
+    "girdi_token": 2146,
+    "girdi_ms": 19412,
+    "cikti_token": 44,
+    "hiz": 12.8
+   }
+  }
+ },
+ {
+  "id": "d20",
+  "etiket": {
+   "sivil araba": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, bir Cadillac SUV'sinin şehır sokaklarında durduğu bir reklam görseli bulunuyor. Reklamın üst kısmında \"YEAR END SAVINGS\" ve \"SELECT 2019 XT4s $8,500 IN SAVINGS\" yazıları ile bir indirim teklifi yapılıyor. Aracın arkasında kırmızı tuğlalı binalar ve modern mimariye sahip yapılar seçilebiliyor.",
+    "sure_s": 16.6,
+    "girdi_token": 1056,
+    "girdi_ms": 8418,
+    "cikti_token": 100,
+    "hiz": 12.3
+   },
+   "sayim": {
+    "yanit": "{\"tank\": 0, \"zirhli_arac\": 0, \"topcu\": 0, \"askeri_kamyon\": 0, \"asker\": 0, \"sivil_insan\": 0, \"ucak\": 0, \"helikopter\": 0, \"gemi\": 0, \"sivil_arac\": 1, \"silah\": 0}",
+    "sure_s": 16.3,
+    "girdi_token": 1156,
+    "girdi_ms": 9120,
+    "cikti_token": 88,
+    "hiz": 12.3
+   },
+   "kutu": {
+    "yanit": "[]",
+    "sure_s": 9.0,
+    "girdi_token": 1118,
+    "girdi_ms": 8811,
+    "cikti_token": 2,
+    "hiz": 9.7
+   }
+  }
+ },
+ {
+  "id": "d21",
+  "etiket": {
+   "askerî helikopter": 1
+  },
+  "yanitlar": {
+   "tanim": {
+    "yanit": "Görüntüde, ABD Ordusu'na ait bir hava ambulans helikopteri ve bu birliği tanıtan bir afiş veya kitap kapağı yer alıyor. Üst kısımda \"UNITED STATES ARMY AIR AMBULANCE DETACHMENT\" yazısı, alt kısımda ise bu birliğin amblemi bulunuyor. Helikopterin gövdesinde kırmızı haç işareti seçilebiliyor.",
+    "sure_s": 28.7,
+    "girdi_token": 2032,
+    "girdi_ms": 19759,
+    "cikti_token": 99,
+    "hiz": 11.2
+   },
+   "sayim": {
+    "yanit": "```json\n{\n  \"tank\": 0,\n  \"zirhli_arac\": 0,\n  \"topcu\": 0,\n  \"askeri_kamyon\": 0,\n  \"asker\": 2,\n  \"sivil_insan\": 0,\n  \"ucak\": 0,\n  \"helikopter\": 1,\n  \"gemi\": 0,\n  \"sivil_arac\": 0,\n  \"silah\": 0\n}\n```",
+    "sure_s": 30.6,
+    "girdi_token": 2132,
+    "girdi_ms": 20428,
+    "cikti_token": 117,
+    "hiz": 11.6
+   },
+   "kutu": {
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [348, 327, 415, 375], \"label\": \"asker\"},\n\t{\"bbox_2d\": [612, 397, 676, 458], \"label\": \"asker\"}\n]\n```",
+    "sure_s": 26.1,
+    "girdi_token": 2094,
+    "girdi_ms": 19855,
+    "cikti_token": 79,
+    "hiz": 12.8
+   }
+  }
+ }
+]
