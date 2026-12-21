@@ -1,6 +1,6 @@
 # Zor Değerlendirme Seti — Sorular ve Doğru Yanıtlar
 
-Durum: TASLAK (onay bekliyor). 25 görüntü, 125 soru.
+Durum: DONDURULDU (onay: 2026-12-21). Değişiklik yapılırsa önceki ölçümlerle karşılaştırma geçersiz olur. 25 görüntü, 125 soru.
 
 
 ## z01 — küçük hedef (yerden)
