@@ -11,7 +11,7 @@ Kurallar:
 | Aşama | Konu | Durum |
 |---|---|---|
 | 0 | Analiz ve kararlar | Tamamlandı (2026-12-21) |
-| 1 | Altyapı ve model doğrulaması | Sürüyor (adım 1 ve 7 tamam) |
+| 1 | Altyapı ve model doğrulaması | Sürüyor (adım 1, 2 ve 7 tamam) |
 | 2 | Değerlendirme seti ve model seçimi | Başlamadı |
 | 3 | Uygulama çekirdeği | Başlamadı |
 | 4 | Arayüz ve entegrasyon | Başlamadı |
@@ -35,7 +35,7 @@ Kurallar:
 Amaç: uygulama yazmadan önce, bir modelin bu cihazda bir görüntüye Türkçe yanıt verebildiğini kanıtlamak.
 
 1. Proje klasör iskeleti, Python sanal ortamı ve git deposu (SSD'de). — tamamlandı (2026-12-21)
-2. llama.cpp'nin SSD'de kaynaktan derlenmesi (CUDA 13.2, Orin için).
+2. llama.cpp'nin SSD'de kaynaktan derlenmesi (CUDA 13.2, Orin için). — tamamlandı (2026-12-21): v1.2.0, GPU görülüyor. Ayrıntı: [04-kurulum.md](04-kurulum.md)
 3. Gemma 4 26B-A4B'nin indirilmesi; kaynak, sürüm ve lisansın kaydedilmesi.
 4. Tek bir görüntüyle Türkçe soru-cevap denemesi (komut satırından).
 5. Aynı denemenin Qwen4-35B-A3B ile tekrarı.
