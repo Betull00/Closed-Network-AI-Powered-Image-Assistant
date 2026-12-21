@@ -1,0 +1,2 @@
+PySide6_Essentials @ file:///tmp/claude-2002/s/881311214098/scratchpad/pyside-probe/pyside6_essentials-6.12.1-cp310-abi3-manylinux_2_39_aarch64.whl#sha256=4974e608791e40f5280a5f6f001151705be0a3f5624c789b953a54ca56939b55
+shiboken6==6.12.1

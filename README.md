@@ -3,7 +3,7 @@
 Kapalı ağda, NVIDIA Jetson AGX Orin üzerinde tamamen yerel çalışan, savunma sanayii
 görüntülerini analiz eden ve Türkçe soru-cevap yapan yapay zekâ asistanı.
 
-**Durum:** Aşama 0 (analiz ve kararlar) tamamlandı. Aşama 1 (altyapı ve model doğrulaması) onay bekliyor. Henüz kod veya kurulum yok.
+**Durum:** Aşama 1 (altyapı ve model doğrulaması) sürüyor. Proje iskeleti, Python ortamı ve PySide6 hazır; model sunucusu ve modeller henüz kurulmadı.
 
 ## Belgeler
 

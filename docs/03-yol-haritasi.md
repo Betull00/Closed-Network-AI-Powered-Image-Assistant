@@ -11,7 +11,7 @@ Kurallar:
 | Aşama | Konu | Durum |
 |---|---|---|
 | 0 | Analiz ve kararlar | Tamamlandı (2026-12-21) |
-| 1 | Altyapı ve model doğrulaması | Başlamadı |
+| 1 | Altyapı ve model doğrulaması | Sürüyor (adım 1 ve 7 tamam) |
 | 2 | Değerlendirme seti ve model seçimi | Başlamadı |
 | 3 | Uygulama çekirdeği | Başlamadı |
 | 4 | Arayüz ve entegrasyon | Başlamadı |
@@ -34,14 +34,14 @@ Kurallar:
 
 Amaç: uygulama yazmadan önce, bir modelin bu cihazda bir görüntüye Türkçe yanıt verebildiğini kanıtlamak.
 
-1. Proje klasör iskeleti, Python sanal ortamı ve git deposu (SSD'de).
+1. Proje klasör iskeleti, Python sanal ortamı ve git deposu (SSD'de). — tamamlandı (2026-12-21)
 2. llama.cpp'nin SSD'de kaynaktan derlenmesi (CUDA 13.2, Orin için).
 3. Gemma 4 26B-A4B'nin indirilmesi; kaynak, sürüm ve lisansın kaydedilmesi.
 4. Tek bir görüntüyle Türkçe soru-cevap denemesi (komut satırından).
 5. Aynı denemenin Qwen4-35B-A3B ile tekrarı.
 6. İlk hız ve bellek ölçümü (30W ve MAXN).
    Bu sırada modellerin nesne konumu (kutu) verip veremediği de denenir; Nesne Tespiti kararı buna göre verilir.
-7. PySide6'nın bu cihaza kurulabildiğinin ve boş bir pencere açabildiğinin doğrulanması.
+7. PySide6'nın bu cihaza kurulabildiğinin ve boş bir pencere açabildiğinin doğrulanması. — tamamlandı (2026-12-21): PySide6 6.12.1, Qt 6.12.1, X11 üzerinde pencere açıldı, Türkçe karakterler doğru.
 
 **Karar noktası:** Görüntü girişi çalışmazsa veya hız yetersizse NVIDIA konteynerlerine geçiş onaya sunulur (K2).
 
