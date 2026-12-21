@@ -153,6 +153,68 @@ yeten 64 GB ortak bellek, düşük güç tüketimi ve sahaya uygun boyuttur. 8 G
 
 30W ve MAXN güç modlarının ikisi de ölçülecek; nihai mod ölçümden sonra seçilecek.
 
+## K7 — Ayırt edici katkı ve ölçüm katmanı · Onaylandı (2026-12-21)
+
+**Amaç:** Projeyi "uydurmamaya çalışan bir asistan"dan, uydurmayı Türkçeye özgü biçimde ölçen ve
+kesinliğini görsel kanıtla uyumlu Türkçeyle söyleyen bir asistana taşımak.
+
+Literatür taramasında (2026-12-21) öne çıkan boşluklar:
+
+| Katkı | Literatürde olan | Boş görünen |
+|---|---|---|
+| Türkçe varsayımlı soru | Yönlendirici sorunun uydurmayı artırdığı İngilizcede gösterilmiş (MM-SY) | Türkçe belirtme / iyelik ekleriyle derecelendirilmiş ölçüm |
+| Türkçe kesinlik dili | Metin modellerinde -dı / -mış ayrımı incelenmiş | Görsel kanıtla karşılaştırma |
+| Kanıta göre düzeltme | Kırpıp yeniden sorma (EVADE, Look Again Before You Abstain); modelin kendini denetlemesi zayıf (r ≈ 0,22) | Sayı–kutu tutarlılığı; kesinlik dilinin kanıta göre düzeltilmesi; Jetson'da gecikme bedeli |
+| Sivili askerî sanma | Basına yansıyan bir simülasyon; 2023 NATO çalışması | Hakemli, sistematik VLM ölçümü |
+
+Türkçe, POPE'nin çok dilli çevirisinde eski modellerle ölçülmüştür (yaklaşık %71–74); ana dilde yazılmış,
+açık uçlu ve güncel modellerle yapılmış bir ölçüm bulunamamıştır. Bu bulgular ön tarama düzeyindedir.
+
+Kendi ölçümlerimizden destek ([05-olcumler.md](05-olcumler.md)):
+
+- Qwen4 hızlı sette 125/125 aldı; set tavan yaptı. Nötr sorularla iyileştirme ölçülemiyor.
+- İlk toplu denemede kutu istenince sivil uçak çizimlerini de "askerî nesne" diye işaretledi: soru
+  yönlendirici olunca askerî/sivil ayrımı zayıflıyor. Varsayımlı soru ölçümünün ilk işareti budur.
+- Dondurulmuş hızlı ve zor setlerdeki "yok" soruları nötr biçimdedir; beş varsayım biçimi bu setlerde
+  yoktur ve ana (altın) sete eklenir.
+
+**Karar (B seçeneği):** Ürün koduna dokunmadan ölçüm katmanı eklenir: beş biçimli varsayımlı sorular,
+kesinlik sözlüğü, sivil tuzak ölçütü. Ayrıntı: [01-gereksinimler.md](01-gereksinimler.md).
+İngilizce karşılaştırma yapılmaz; bütün sorular ve istemler Türkçedir.
+
+**Sonraya bırakılan (C seçeneği):** Ürüne kanıt denetimi modülü (kırp-sor, sayı–kutu tutarlılığı) ve analiz
+raporunda iddia başına kanıt durumu (görünür / çıkarım / doğrulanamaz). B'nin sonuçlarına göre ayrıca
+kararlaştırılır.
+
+Araştırma deneyi yalnızca seçilen modelle yürütülür; iki model yalnızca model seçimi için karşılaştırılır.
+
+## K8 — Veri bölme ve ince ayar · Onaylandı (ilke) / Öneri (ayrıntılar) (2026-12-21)
+
+**Onaylanan:**
+
+- İnce ayar kapsama alındı.
+- Ayıklanmış görüntülerden yaklaşık 10.000 görüntülük havuz; sahne bazında %80 eğitim, %10 doğrulama, %10 test.
+- Bölmeden önce kurulmuş setlerin (`eval/deneme1/`, `eval/hizli/`, `eval/zor/`; toplam 71 görüntü)
+  özgün görüntüleri ve benzerleri havuzdan çıkarılır. Bu setler ayrı kalır; eğitime sızmaları ölçümlerini
+  geçersiz kılar.
+- İlk ince ayar denemesi 2.000–3.000 görüntüyle yapılır; sonuca göre büyütülür. Davranış öğretmek için
+  genellikle yeterlidir ve maliyeti düşüktür.
+
+**Öneri (açık onay bekliyor):**
+
+| Konu | Öneri | Neden |
+|---|---|---|
+| Sıra | Önce ham model ve B ölçümü, sonra kalan hata türlerine hedefli ince ayar | Önce ölçüm, sonra müdahale |
+| Hedef | Varsayımlı soruyu reddetme ve kanıta uygun kesinlik dili | Ölçülen eksikliğe yönelik, genel yeteneği bozma riski daha düşük |
+| Havuz seçimi | Kaynak, kategori ve bakış açısına göre katmanlı | Tutulan görüntülerin yaklaşık %77'si Military Assets 12'den |
+| Test | Otomatik etiketli test bölümü + içinden 150'lik insan doğrulamalı altın set | 1.000 görüntülük testin elle doğrulanması pratik değil |
+| Kaynak dışı test | Eğitime hiç girmeyen ayrı kaynaktan 100–200 görüntü | Aynı kaynakta test sonuçları şişirir (MSTAR örneği: kendi dağılımında %98, eğitilmeyen sorularda zayıf) |
+| "Yok" örnekleri | Yalnızca görüntüyle ilgisiz sınıflardan | Eksik etiket, modele görünen nesneyi inkâr etmeyi öğretebilir |
+| Eğitim yeri | Bulut veya masaüstü GPU; LoRA eki birleştirilip GGUF'a çevrilerek Jetson'a taşınır | Jetson'da PyTorch kurulu değil, CUDA 13.2 paket durumu belirsiz; eğitim çok yavaş olur |
+| Ölçüm | Ham / ham + denetim / ince ayarlı / ince ayarlı + denetim; genel Türkçe ve tanımlama yeteneği ayrıca ölçülür | İnce ayarın denetimin yerini tutup tutmadığı ve yan etkileri görülür |
+
+**Doğrulanacak:** Seçilen modelin LoRA ile eğitilip görüntü kısmı (mmproj) bozulmadan GGUF'a dönüştürülebildiği.
+
 ---
 
 ## Kaynaklar
@@ -182,3 +244,18 @@ yeten 64 GB ortak bellek, düşük güç tüketimi ve sahaya uygun boyuttur. 8 G
 - [TurkBench](https://arxiv.org/html/2601.07020)
 - [Türk yemekleri sınıflandırmasında VLM karşılaştırması](https://dergipark.org.tr/en/pub/saucis/article/1727583)
 - [Zero-Shot Scene Understanding for Automatic Target Recognition](https://arxiv.org/pdf/2501.07396)
+
+**Ayırt edici katkı ve ince ayar (K7, K8)**
+- [MilChat](https://arxiv.org/html/2505.07984v1)
+- [MSTAR üzerine görsel-dil soru-cevap modeli](https://www.alphaxiv.org/zh/abs/2605.10772)
+- [Mitigating Multilingual Hallucination in LVLMs (Türkçe dahil çok dilli POPE)](https://dl.acm.org/doi/10.1145/3797025)
+- [VEPO: çok dilli uydurmanın azaltılması](https://arxiv.org/html/2611.18096)
+- [Sycophancy in VLMs / MM-SY](https://arxiv.org/pdf/2408.11261)
+- [Benchmarking Source-Sensitive Reasoning in Turkish (-DI / -mIş)](https://arxiv.org/html/2604.24665)
+- [Not All Evidence Is Equal: Source-Sensitive Calibration](https://arxiv.org/html/2612.02065)
+- [EVADE](https://arxiv.org/html/2608.18833)
+- [Look Again Before You Abstain](https://arxiv.org/html/2606.16667)
+- [Iterative Visual Thinking and the Self-Correction Mirage](https://arxiv.org/abs/2606.13156)
+- [Quantity Matters: sayı uydurması](https://arxiv.org/html/2403.01373v4)
+- [HumblePRM](https://arxiv.org/html/2611.33452)
+- [NATO STO Review 2023: sıfır atışlı askerî/sivil araç sınıflandırma](https://review.sto.nato.int/images/Papers/STO-REVIEW-2023-01-SAS-ORA-03.pdf)

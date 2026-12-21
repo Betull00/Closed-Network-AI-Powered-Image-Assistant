@@ -13,6 +13,7 @@ Kurallar:
 | 0 | Analiz ve kararlar | Tamamlandı (2026-12-21) |
 | 1 | Altyapı ve model doğrulaması | Sürüyor (adım 1, 2 ve 7 tamam) |
 | 2 | Değerlendirme seti ve model seçimi | Başlamadı |
+| 2b | Veri bölme ve ince ayar | Başlamadı |
 | 3 | Uygulama çekirdeği | Başlamadı |
 | 4 | Arayüz ve entegrasyon | Başlamadı |
 | 5 | Test ve değerlendirme | Başlamadı |
@@ -50,12 +51,37 @@ Amaç: uygulama yazmadan önce, bir modelin bu cihazda bir görüntüye Türkçe
 ## Aşama 2 — Değerlendirme seti ve model seçimi
 
 1. Lisansı uygun, hesap gerektirmeyen veri setlerinin araştırılması ve onaya sunulması.
-2. Beş kategoriden küçük bir test seti (görüntüler + Türkçe sorular + beklenen yanıtlar).
-3. "Görüntüde olmayan şey" soruları (uydurma ölçümü için).
-4. İki modelin aynı setle ölçülmesi: doğruluk, uydurma oranı, Türkçe kalitesi, hız, bellek.
-5. Sonuç tablosu ve tek modelin seçimi.
+2. Yaklaşık 10.000 görüntülük havuzun katmanlı seçimi ve sahne bazında %80 / %10 / %10 bölme (K8).
+   Daha önce kurulmuş setlerin (`eval/deneme1/`, `eval/hizli/`, `eval/zor/`) görüntüleri ve benzerleri
+   havuzdan çıkarılır. Altın set test bölümünden seçilir.
+3. Beş kategoriden test setleri (görüntüler + Türkçe sorular + beklenen yanıtlar):
+   hızlı set (25 görüntü, 125 soru) — tamamlandı ve donduruldu (2026-12-21);
+   zor set (25 görüntü, 125 soru: küçük, kalabalık, gizli, İHA, sivil tuzak) — tamamlandı ve donduruldu (2026-12-21);
+   ana (altın) set (150 görüntü) — yapılacak.
+4. "Görüntüde olmayan şey" soruları, beş Türkçe varsayım biçimiyle (K7); yalnızca ana sete eklenir,
+   dondurulmuş setler değiştirilmez.
+5. Kesinlik sözlüğü ve model seçim ölçütlerinin (ağırlıklarıyla) yazılması; soru seti ve sözlüğün dondurulması.
+6. İki modelin aynı setle ölçülmesi: doğruluk, uydurma oranı, varsayım biçimine göre uydurma, kesinlik
+   dili–doğruluk uyumu, sivili askerî sanma oranı, Türkçe kalitesi, hız, bellek.
+7. Sonuç tablosu ve tek modelin seçimi.
 
-**Bitti sayılma ölçütü:** Ölçüm sonuçları `eval/` altında; nihai model birlikte seçilmiş.
+**Bitti sayılma ölçütü:** Soru seti ve sözlük ölçümden önce dondurulmuş; ölçüm sonuçları `eval/` altında;
+nihai model birlikte seçilmiş.
+
+## Aşama 2b — Veri bölme ve ince ayar
+
+Amaç: Aşama 2'de ölçülen eksikliklere (özellikle varsayımlı soruya boyun eğme ve kanıta uymayan kesinlik
+dili) hedefli ince ayar. Ayrıntılar K8'de öneri olarak durur; aşamaya başlamadan önce onaylanır.
+
+1. Kaynak dışı test setinin (100–200 görüntü) belirlenmesi.
+2. Eğitim yeri kararı ve küçük bir denemeyle LoRA → birleştirme → GGUF → Jetson'da görüntü girişi zincirinin doğrulanması.
+3. Eğitim bölümünden Türkçe soru-cevap verisinin üretilmesi ("yok" örnekleri yalnızca ilgisiz sınıflardan).
+4. İlk ince ayar denemesi (2.000–3.000 görüntü).
+5. Ölçüm: ham / ince ayarlı model, altın set, kaynak dışı test ve genel Türkçe/tanımlama soruları.
+6. Sonuca göre büyütme, durdurma veya ince ayarlı modelin benimsenmesi.
+
+**Bitti sayılma ölçütü:** İnce ayarlı model Jetson'da çevrimdışı çalışıyor; altın sette ve kaynak dışı
+testte ham modelle karşılaştırması kaydedilmiş; benimsenip benimsenmeyeceği birlikte kararlaştırılmış.
 
 ## Aşama 3 — Uygulama çekirdeği
 
@@ -111,5 +137,5 @@ Temel: [tasarim/referans-arayuz.png](tasarim/referans-arayuz.png).
 - Video Analizi ve Canlı Kamera sekmeleri.
 - Aynı kapalı ağdaki başka bilgisayarlardan erişim.
 - Kişiye özel kullanıcı hesapları.
-- Model ince ayarı (yalnızca Aşama 2 veya 5 sonuçları gerektirirse).
+- Kanıt denetimi modülü ve analiz raporunda iddia başına kanıt durumu (K7, C seçeneği; Aşama 2 sonuçlarına göre).
 - Bilge'nin görsel veya sohbet sürümü çıkarsa yeniden değerlendirme.

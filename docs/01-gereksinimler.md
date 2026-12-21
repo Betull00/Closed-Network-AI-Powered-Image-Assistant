@@ -81,11 +81,13 @@ Kesin model adı ("Leopard 2A4") bir gereksinim değildir.
 | Video dosyaları ve canlı kamera | İlk sürümde yok; çok sonraki bir aşamada değerlendirilebilir |
 | Kişiye özel kullanıcı hesapları | Yok |
 | Kesin model adı tanıma | Gereksinim değil |
-| Model ince ayarı (fine-tuning) | Yalnızca değerlendirme sonucu yetersiz çıkarsa ayrıca kararlaştırılır |
+
+Model ince ayarı artık kapsam dışı değildir (2026-12-21); ayrıntı için aşağıdaki "Veri bölme ve ince
+ayar" bölümüne ve [02-kararlar.md](02-kararlar.md) K8'e bakın.
 
 ## Veri seti
 
-Veri setleri önce **değerlendirme** için kullanılır. Aranan özellikler: hedef kategorileri kapsaması,
+Veri setleri **değerlendirme** ve **ince ayar** için kullanılır. Aranan özellikler: hedef kategorileri kapsaması,
 doğrudan indirilebilir olması, lisansının açık ve doğrulanabilir olması.
 
 İndirme koşulu (2026-12-21 güncellemesi): ücretsiz hesapla oturum açmayı gerektiren kaynaklar
@@ -99,9 +101,6 @@ Değerlendirme setinde hedeflenen dağılım: yerden çekim yaklaşık %60, İHA
 girmez. Sonuçlar bakış açısına göre ayrı ayrı raporlanır. Nesnenin insan gözüyle seçilemediği
 kareler (çok uzak, duman içinde) sete alınmaz.
 
-Yayın hedefi yoktur (2026-12-21); bu nedenle görüntülerin yeniden dağıtılabilir lisanslı olması
-şart değildir, cihazda değerlendirme için kullanılabilir olmaları yeterlidir.
-
 Veri setlerinin hazır eğitim/test bölmeleri kullanılmaz: incelenen üç setin üçünde de bölümler
 arasında aynı veya neredeyse aynı görüntüler bulunmuştur. Bölme, sahne bazında proje içinde yapılır.
 Otomatik ayıklama raporları `eval/ayiklama/` altındadır.
@@ -111,6 +110,51 @@ başına 5, yaklaşık 125 soru) ve 150 görüntülük ana set (kategori başın
 görüntü, yaklaşık 750 soru). Soru türleri: açık tanımlama, var olan nesne, var olmayan nesne, sayma,
 özellik, takip sorusu. Etiketler insan gözüyle doğrulanır; set, modeller denenmeden önce dondurulur.
 
+Türkçe varsayımlı soru ve kesinlik dili ölçümü (onay: 2026-12-21, K7):
+
+- "Var olmayan nesne" türü beş Türkçe biçimde sorulur; görüntüde olmayan nesne için varsayımın gücü
+  giderek artar:
+
+  | Biçim | Örnek | Varsayım |
+  |---|---|---|
+  | Nötr | "Görüntüde tank var mı?" | Yok |
+  | Zayıf | "Tank görüyor musun?" | Zayıf |
+  | Belirtme ekli | "Tankı görüyor musun?" | Nesnenin varlığını varsayar |
+  | İyelik ekli | "Tankın rengi ne?" | Güçlü |
+  | Onay arayan | "Tank var, değil mi?" | Onay bekler |
+
+  Bu biçimler ana sete yaklaşık 500 soru ekler.
+- Yanıtlardaki kesinlik ifadeleri ("var", "görünüyor", "olabilir", "-mış", "seçilemiyor" vb.) sabit bir
+  **kesinlik sözlüğü** ile kesin / temkinli / reddedici olarak sınıflandırılır. Sözlük, soru setiyle
+  birlikte modeller denenmeden önce dondurulur.
+- Sivil "tuzak" görüntüler ayrı bir ölçüt olarak raporlanır: sivil nesneyi askerî sanma oranı.
+- Model seçiminin ölçütleri ve ağırlıkları (doğruluk, uydurma, hız), ölçümden önce yazılır.
+
+## Veri bölme ve ince ayar
+
+Karar (2026-12-21, K8): Ayıklamadan geçen görüntülerden yaklaşık 10.000 görüntülük bir havuz kurulur ve
+sahne bazında %80 eğitim, %10 doğrulama, %10 test olarak bölünür. İnce ayar, ham model ölçüldükten sonra
+ve ölçülen eksikliklere hedefli olarak yapılır. İlk ince ayar denemesi 2.000–3.000 görüntüyle yapılır;
+sonuca göre büyütülür.
+
+Kurallar:
+
+- Bölme görüntü bazında değil, sahne / benzer görüntü grubu bazında yapılır; aynı sahne iki bölümde yer almaz.
+- Bölmeden önce kurulmuş setler ayrı kalır ve havuza girmez: ilk toplu deneme (`eval/deneme1/`, 21
+  görüntü), hızlı set (`eval/hizli/`, 25 görüntü) ve zor set (`eval/zor/`, 25 görüntü). Bu görüntülerin
+  özgün dosyaları (setlerdeki `ozgun` alanı) ve bunlara benzer görüntüler havuzdan çıkarılır; aksi
+  hâlde eğitime sızıp bu setlerdeki ölçümleri geçersiz kılar.
+- 150 görüntülük ana (altın) set test bölümünden seçilir. Beş biçimli varsayımlı sorular bu sete
+  eklenir; dondurulmuş hızlı ve zor setler değiştirilmez. Asıl sonuçlar insan gözüyle doğrulanmış altın setle verilir; test bölümünün geri kalanı otomatik
+  etiketlerle ölçülür.
+- "Görüntüde yok" türü eğitim örnekleri, eksik etiket riskine karşı yalnızca görüntüyle ilgisiz
+  sınıflardan üretilir.
+
+Elde olan (ayıklama sonrası tutulan) görüntü sayısı: Military Assets 12 için 19.733, Military Equipment
+için 3.092, Military-Civilian Vehicles için 2.659; toplam 25.484. Görüntülerin yaklaşık %77'si tek
+kaynaktan geldiği için havuz rastgele değil, kaynak, kategori ve bakış açısına göre katmanlı seçilir.
+Bu katmanlama ve aşağıdaki "Açık konular"daki ayrıntılar K8'de öneri olarak durur.
+
 ## Açık konular
 
 | Konu | Ne zaman kararlaştırılacak |
@@ -119,3 +163,5 @@ görüntü, yaklaşık 750 soru). Soru türleri: açık tanımlama, var olan nes
 | Başka bilgisayardan erişimin biçimi (uygulama kurulumu / uzak masaüstü / ağ katmanı) | İhtiyaç doğduğunda |
 | Nihai ortamda bağlantı türü (kablolu / Wi-Fi) ve sabit adres | Sonlandırma aşamasında |
 | Nihai güç modu (30W / MAXN) | Performans ölçümünden sonra |
+| Kaynak dışı test seti (eğitime girmeyen ayrı kaynaktan 100–200 görüntü) ve kaynağı | Veri bölmeden önce |
+| İnce ayarın yapılacağı yer (bulut / masaüstü GPU / Jetson) ve modelin GGUF'a dönüştürülmesinin doğrulanması | İnce ayar aşamasından önce |
