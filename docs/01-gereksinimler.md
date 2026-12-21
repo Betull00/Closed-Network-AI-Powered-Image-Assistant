@@ -92,6 +92,19 @@ doğrudan indirilebilir olması, lisansının açık ve doğrulanabilir olması.
 Özel izin başvurusu veya e-posta yazışması gerektiren kaynaklar kabul edilmez. Her kaynağın lisansı
 ayrıca doğrulanır ve `eval/KAYNAKLAR.md` içinde kaydedilir.
 
+Bakış açısı (2026-12-21 kararı): İHA görüntüleri kapsam içindedir; uydu görüntüleri kapsam dışıdır.
+Değerlendirme setinde hedeflenen dağılım: yerden çekim yaklaşık %60, İHA (eğik veya tepeden) yaklaşık
+%35, uydu yaklaşık %5. Uydu görüntüleri yalnızca modelin sınırını görmek içindir ve puanlamaya
+girmez. Sonuçlar bakış açısına göre ayrı ayrı raporlanır. Nesnenin insan gözüyle seçilemediği
+kareler (çok uzak, duman içinde) sete alınmaz.
+
+Yayın hedefi yoktur (2026-12-21); bu nedenle görüntülerin yeniden dağıtılabilir lisanslı olması
+şart değildir, cihazda değerlendirme için kullanılabilir olmaları yeterlidir.
+
+Veri setlerinin hazır eğitim/test bölmeleri kullanılmaz: incelenen üç setin üçünde de bölümler
+arasında aynı veya neredeyse aynı görüntüler bulunmuştur. Bölme, sahne bazında proje içinde yapılır.
+Otomatik ayıklama raporları `eval/ayiklama/` altındadır.
+
 ## Açık konular
 
 | Konu | Ne zaman kararlaştırılacak |
