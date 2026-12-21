@@ -85,8 +85,12 @@ Kesin model adı ("Leopard 2A4") bir gereksinim değildir.
 ## Veri seti
 
 Veri setleri önce **değerlendirme** için kullanılır. Aranan özellikler: hedef kategorileri kapsaması,
-doğrudan indirilebilir olması, lisansının açık ve doğrulanabilir olması, indirme için hesap,
-e-posta veya izin başvurusu gerektirmemesi.
+doğrudan indirilebilir olması, lisansının açık ve doğrulanabilir olması.
+
+İndirme koşulu (2026-12-21 güncellemesi): ücretsiz hesapla oturum açmayı gerektiren kaynaklar
+(Kaggle, Roboflow, Hugging Face) kabul edilir; bunları proje sahibi kendi tarayıcısından indirir.
+Özel izin başvurusu veya e-posta yazışması gerektiren kaynaklar kabul edilmez. Her kaynağın lisansı
+ayrıca doğrulanır ve `eval/KAYNAKLAR.md` içinde kaydedilir.
 
 ## Açık konular
 
