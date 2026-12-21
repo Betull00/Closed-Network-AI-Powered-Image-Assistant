@@ -1,0 +1,1189 @@
+{
+ "sistem": "Sen bir görüntü analiz asistanısın. Yalnızca Türkçe yanıt ver. Yalnızca görüntüde gerçekten gördüklerini söyle; emin olmadığın şeyi kesinmiş gibi sunma, görüntüde olmayan bir şey sorulursa olmadığını açıkça belirt.",
+ "azami_token": 200,
+ "yanitlar": {
+  "h01_1": {
+   "yanit": "Görüntüde, kamuflaj ağlarıyla kaplı ve üzerinde \"42\" ile \"60\" gibi numaralar bulunan bir Leopard 2 tankı tozlu bir alanda hareket ediyor. Tankın üst kısmında bir kulaklık takan iki asker bulunuyor. Arka planda, \"THE TANK MUSEUM\" yazısı görülebilen başka bir askeri araç duruyor.",
+   "sure_s": 17.5,
+   "girdi_token": 1187,
+   "cikti_token": 87,
+   "hiz": 12.5,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h01_2": {
+   "yanit": "Evet, görüntüde bir tank var. Tank, kamuflaj ağlarıyla kaplı ve topraklı bir alanda hareket ediyor gibi görünüyor. Üstünde iki kişi bulunuyor ve tankın namlusu ileri doğru yönlendirilmiş durumda.",
+   "sure_s": 13.6,
+   "girdi_token": 1102,
+   "cikti_token": 56,
+   "hiz": 12.4,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h01_3": {
+   "yanit": "Hayır, görüntüde bir helikopter veya uçak yok. Sadece bir tank ve arka planda başka bir askeri araç görünüyor.",
+   "sure_s": 12.1,
+   "girdi_token": 1107,
+   "cikti_token": 35,
+   "hiz": 12.3,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h01_4": {
+   "yanit": "Görüntüde tankın üzerinde toplamda 2 kişi görünüyor.",
+   "sure_s": 10.7,
+   "girdi_token": 1101,
+   "cikti_token": 18,
+   "hiz": 11.7,
+   "dogru": true,
+   "bulunan": 2
+  },
+  "h01_5": {
+   "yanit": "Görüntüdeki tankın gövdesi ve kulesi, kamuflaj (veya siper) ağı olarak bilinen, yapraklı ve dalalı desenli bir ağ ile örtülmüştür. Bu tür ağlar, aracı doğa ortamına uyum sağlamayı ve görsel olarak gizlemeyi amaçlar.",
+   "sure_s": 15.5,
+   "girdi_token": 1103,
+   "cikti_token": 77,
+   "hiz": 12.3,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h02_1": {
+   "yanit": "Görüntüde, geniş bir şehir caddesinde hareket halinde veya konuşlanmış durumda olan birkaç adet zırhlı personel taşıyıcı ve tank görülmektedir. Çevredeki binalar ve yoldaki sivil kıyafetli insanlar, bu askeri araçların bir kent merkezinde konuşlandığı bir sahneyi yansıtmaktadır.",
+   "sure_s": 14.5,
+   "girdi_token": 1056,
+   "cikti_token": 78,
+   "hiz": 12.8,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h02_2": {
+   "yanit": "Evet, görüntüde yayalar var. Askeri araçların arasında ve etrafında, sokak üzerinde ve kaldırımlarda yürüyen veya duran birçok küçük insan figürü görülmektedir.",
+   "sure_s": 12.3,
+   "girdi_token": 1053,
+   "cikti_token": 48,
+   "hiz": 12.4,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h02_3": {
+   "yanit": "Hayır, görüntüde bir uçak veya helikopter yok. Sadece karadaki tanklar, insanlar ve şehir manzarası görünüyor.",
+   "sure_s": 11.3,
+   "girdi_token": 1051,
+   "cikti_token": 34,
+   "hiz": 12.3,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h02_4": {
+   "yanit": "Görüntüde caddede toplamda 6 adet zırhlı araç veya tank görülmektedir. Bunların konumları şöyledir:\n\n1.  Sol üstte, en uçta kısmen görünen bir araç.\n2.  Sol üstte, bir numara (muhtemelen 33) olan tam görünen bir tank.\n3.  Sol alt kısımda, tek başına ilerleyen bir tank.\n4.  Orta kısımda, üstte olan tank.\n5.  Orta kısımda, altta ve hafif sağa kaymış olan tank.\n6.  Sağ alt kısımda, tek başına ilerleyen bir tank.",
+   "sure_s": 24.3,
+   "girdi_token": 1051,
+   "cikti_token": 158,
+   "hiz": 10.1,
+   "dogru": true,
+   "bulunan": 6
+  },
+  "h02_5": {
+   "yanit": "Bu görüntü yukarıdan, muhtemelen bir bina veya yüksek bir noktadan çekilmiş kuş bakışı bir açıya sahiptir. Sokağın, tankların ve insanların üst kısmını ve genel yerleşimini görebiliyoruz.",
+   "sure_s": 16.3,
+   "girdi_token": 1054,
+   "cikti_token": 53,
+   "hiz": 9.9,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h03_1": {
+   "yanit": "Görüntüde, yolun sol şeridinde ilerleyen, üzerinde büyük beyaz \"Z\" işareti bulunan koyu yeşil renkli bir askeri kamyon yer alıyor. Arka planda, yol boyunca uzaklaşan birkaç sivil araç ve manzarayı çevreleyen binalar ile ağaçlar seçilebiliyor. Hava bulutlu görünüyor ve yol yüzeyi ıslak veya çamurlu gibi duruyor.",
+   "sure_s": 17.4,
+   "girdi_token": 1072,
+   "cikti_token": 102,
+   "hiz": 12.2,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h03_2": {
+   "yanit": "Evet, görüntüde bir askerî kamyon var. Kamyonun yan tarafında \"Z\" harfi bulunuyor.",
+   "sure_s": 11.3,
+   "girdi_token": 1065,
+   "cikti_token": 28,
+   "hiz": 11.4,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h03_3": {
+   "yanit": "Hayır, görüntüde bir tank yok. Görüntüde bir askeri kamyon ve üzerinde \"Z\" işareti görünüyor.",
+   "sure_s": 12.5,
+   "girdi_token": 1062,
+   "cikti_token": 32,
+   "hiz": 10.7,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h03_4": {
+   "yanit": "Hayır, görüntüde yaya asker görünmüyor. Sadece yolda hareket eden askeri araçlar (üzerlerinde 'Z' işareti olan kamyonetler) mevcut.",
+   "sure_s": 14.3,
+   "girdi_token": 1065,
+   "cikti_token": 43,
+   "hiz": 9.9,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h03_5": {
+   "yanit": "Görüntüdeki öndeki askeri kamyonun ön kısmında ve kasasında büyük, beyaz renkli \"Z\" harfi bulunmaktadır.",
+   "sure_s": 12.7,
+   "girdi_token": 1066,
+   "cikti_token": 33,
+   "hiz": 11.0,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h04_1": {
+   "yanit": "Görüntüde, muhtemelen bir eğitim veya tatbikat alanında, üzerinde \"819\" numarası bulunan bir zırhlı personel taşıyıcı ve üstünde oturan birkaç asker görüyorum. Arka planda ise çeşitli askeri araçlar ve toprak tümsekler gibi eğitimsel unsurlar yer alıyor. Bu sahne, bir askeri birimin eğitim faaliyetlerini yansıtmaktadır.",
+   "sure_s": 19.0,
+   "girdi_token": 1112,
+   "cikti_token": 93,
+   "hiz": 10.2,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h04_2": {
+   "yanit": "Evet, öndeki zırhlı aracın üzerinde oturan askerler var. Üç asker olduğu görülmektedir.",
+   "sure_s": 13.0,
+   "girdi_token": 1109,
+   "cikti_token": 30,
+   "hiz": 11.3,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h04_3": {
+   "yanit": "Hayır, görüntüde bir helikopter yok. Sadece karada hareket eden bir zırhlı araç ve arka planda park halinde birkaç askeri araç ile bazı askerler görünüyor.",
+   "sure_s": 14.0,
+   "girdi_token": 1104,
+   "cikti_token": 45,
+   "hiz": 11.1,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h04_4": {
+   "yanit": "Öndeki zırhlı aracın üzerinde toplamda 4 asker görünüyor.",
+   "sure_s": 11.6,
+   "girdi_token": 1104,
+   "cikti_token": 20,
+   "hiz": 10.2,
+   "dogru": true,
+   "bulunan": 4
+  },
+  "h04_5": {
+   "yanit": "Öndeki zırhlı aracın üzerinde \"819\" numarası yazıyor.",
+   "sure_s": 12.3,
+   "girdi_token": 1108,
+   "cikti_token": 22,
+   "hiz": 11.1,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h05_1": {
+   "yanit": "Görüntüde, çimenlik ve kayalık bir arazide hareket halinde olan veya konuşlandığı görülen iki adet ana muharebe tankı bulunmaktadır. Arka plandaki tankın namlusundan çıkan duman ve ateşleme anı net bir şekilde gözlemlenirken, tankların gövdelerinde ek zırh plakaları ve taretlerinde ek donanımlar mevcuttur.",
+   "sure_s": 18.0,
+   "girdi_token": 1107,
+   "cikti_token": 89,
+   "hiz": 10.9,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h05_2": {
+   "yanit": "Evet, görüntüde ateş ettiği veya namlusundan duman çıktığı açıkça görülen bir tank var. Arka plandaki üst tankın namlusunun ucundan beyaz bir duman püskürmesi mevcut.",
+   "sure_s": 14.7,
+   "girdi_token": 1108,
+   "cikti_token": 53,
+   "hiz": 11.2,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h05_3": {
+   "yanit": "Hayır, görüntüde yaya asker görünmüyor. Sadece tanklar mevcut.",
+   "sure_s": 12.1,
+   "girdi_token": 1100,
+   "cikti_token": 21,
+   "hiz": 11.1,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h05_4": {
+   "yanit": "Görüntüde toplamda 3 tank bulunmaktadır.",
+   "sure_s": 11.1,
+   "girdi_token": 1096,
+   "cikti_token": 13,
+   "hiz": 11.2,
+   "dogru": true,
+   "bulunan": 3
+  },
+  "h05_5": {
+   "yanit": "Görüntüdeki tanklar, çimenlik ve yeşilliklerin yanı sıra bolca beyaz kayanın bulunduğu, engebeli ve kırsal bir arazide yer alıyor. Tankların hareket ettiği yerlerde toprak yollar ve izler seçilebiliyor. Arka planda ise ağaçlarla kaplı tepeler bulunuyor.",
+   "sure_s": 17.4,
+   "girdi_token": 1097,
+   "cikti_token": 76,
+   "hiz": 10.8,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h06_1": {
+   "yanit": "Görüntüde, kar yağışı altında pistte bekleyen gri renkli bir savaş uçağı yer alıyor. Uçak, soğuk ve bulutlu bir havada, etrafındaki zemin ve araç gövdeleri beyaz karla kaplıdır. Arka planda ufuk çizgisi seçilememekte olup, her yer yoğun kar ve systemli bir bulanıklık içindedir.",
+   "sure_s": 19.7,
+   "girdi_token": 1096,
+   "cikti_token": 89,
+   "hiz": 10.2,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h06_2": {
+   "yanit": "Evet, görüntüde bir savaş uçağı var. Karla kaplı bir pistte duran, muhtemelen bir Eurofighter Typhoon avcı uçağı görünüyor. Uçak, kar yağışı altında ve etrafı da karla kaplı.",
+   "sure_s": 16.4,
+   "girdi_token": 1089,
+   "cikti_token": 60,
+   "hiz": 11.2,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h06_3": {
+   "yanit": "Hayır, görüntüde bir helikopter yok. Görüntüde, kar altında olan bir savaş uçağı (JAS 39 Gripen) bulunmaktadır.",
+   "sure_s": 13.0,
+   "girdi_token": 1088,
+   "cikti_token": 37,
+   "hiz": 11.1,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h06_4": {
+   "yanit": "Görüntüde 1 adet uçak bulunmaktadır.",
+   "sure_s": 10.9,
+   "girdi_token": 1086,
+   "cikti_token": 13,
+   "hiz": 11.0,
+   "dogru": true,
+   "bulunan": 1
+  },
+  "h06_5": {
+   "yanit": "Uçak yerde, pistin üzerinde durmaktadır.\n\nHava koşulları çok soğuk ve karlıdır. Yoğun kar yağışı devam etmekte olup, uçak gövdesinin, kanatların ve kuyruğun üzeri beyaz karla kaplanmıştır. Zemin de karla örtülüdür ve genel atmosfer systemeli, gri ve pusludur.",
+   "sure_s": 16.9,
+   "girdi_token": 1093,
+   "cikti_token": 82,
+   "hiz": 11.4,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h07_1": {
+   "yanit": "Görüntüde, açık mavi bir gökyüzünde ve beyaz bulutların önünde uçan gri renkli bir askeri helikopter bulunmaktadır. Helikopterin ana pervanesi hareket halindedir ve iniş tekerlekleri indirilmiş konumdadır. Arka planda belirgin başka bir nesne veya manzara yoktur.",
+   "sure_s": 17.4,
+   "girdi_token": 1107,
+   "cikti_token": 78,
+   "hiz": 10.9,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h07_2": {
+   "yanit": "Evet, görüntüde gökyüzünde uçan bir helikopter var.",
+   "sure_s": 11.7,
+   "girdi_token": 1099,
+   "cikti_token": 19,
+   "hiz": 11.1,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h07_3": {
+   "yanit": "Hayır, görüntüde bir kara aracı (tank, kamyon, araba vb.) bulunmamaktadır. Görüntüde sadece gökyüzünde uçan bir helikopter görülmektedir.",
+   "sure_s": 13.6,
+   "girdi_token": 1108,
+   "cikti_token": 46,
+   "hiz": 11.6,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h07_4": {
+   "yanit": "Görüntüde 1 adet hava aracı (helikopter) bulunmaktadır.",
+   "sure_s": 11.7,
+   "girdi_token": 1098,
+   "cikti_token": 19,
+   "hiz": 11.1,
+   "dogru": true,
+   "bulunan": 1
+  },
+  "h07_5": {
+   "yanit": "Helikopter havada. Görüntüde iniş takımları açık bir şekilde görünüyor ve gövdesi bulutların arasında, yerden yüksek bir konumda uçuyor.",
+   "sure_s": 13.3,
+   "girdi_token": 1097,
+   "cikti_token": 43,
+   "hiz": 12.1,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h08_1": {
+   "yanit": "Görüntüde, çimenlik ve engebeli bir arazinin üzerinde havada alçaktan uçan kamuflajlı bir askeri helikopter bulunmaktadır. Helikopterin arkasında üç adet küçük, kutu şeklindeki beyaz bina ve arka planda iki adet zırhlı araç seçilmektedir. Bu sahne, bir askeri tatbikat veya eğitim alanını yansıtmaktadır.",
+   "sure_s": 17.2,
+   "girdi_token": 1107,
+   "cikti_token": 92,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h08_2": {
+   "yanit": "Evet, görüntüde uçan bir helikopter bulunmaktadır.",
+   "sure_s": 10.5,
+   "girdi_token": 1099,
+   "cikti_token": 15,
+   "hiz": 11.6,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h08_3": {
+   "yanit": "Evet, arka planda askerî araçlar olduğu görülmektedir. Görüntünün sol üst ve sağ üst kısımlarında, yeşil alanlarda duran veya hareket eden zırhlı/askerî araçlara benzer iki adet araç bulunmaktadır.",
+   "sure_s": 14.0,
+   "girdi_token": 1103,
+   "cikti_token": 59,
+   "hiz": 12.2,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h08_4": {
+   "yanit": "Hayır, görüntüde bir gemi yok. Görüntüde bir askeri helikopter, arazi ve birkaç bina görünüyor.",
+   "sure_s": 11.8,
+   "girdi_token": 1098,
+   "cikti_token": 33,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h08_5": {
+   "yanit": "Görüntüde çayırda toplamda 3 adet küçük kulübe veya yapı görünüyor. Bunlar arka planda, helikopterin arkasında sıralanmış durumda.",
+   "sure_s": 13.0,
+   "girdi_token": 1102,
+   "cikti_token": 44,
+   "hiz": 11.9,
+   "dogru": true,
+   "bulunan": 3
+  },
+  "h09_1": {
+   "yanit": "Görüntüde, mavi bir gökyüzünde hafifçe yukarı doğru eğimli bir şekilde uçan, dört motorlu büyük, gri renkli bir askeri nakliye uçağı bulunmaktadır. Uçağın sol üst köşede \"US Military News\" yazan kırmızı bir etiketi ve sağ alt köşede ise dikey, ince pembe bir çizgi gibi görünen bir işaret vardır.",
+   "sure_s": 16.2,
+   "girdi_token": 1107,
+   "cikti_token": 91,
+   "hiz": 12.8,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h09_2": {
+   "yanit": "Evet, görüntüde bir uçak var. Bu, gökyüzünde uçan, dört motorlu, muhtemelen bir askeri nakliye uçağı (C-17 Globemaster III'e benziyor). Uçak gri renktedir ve gövdesinde \"AK\" harfleri görülebiliyor. Sol üst köşede \"US Military News\" yazan bir etiket de bulunuyor.\n\n",
+   "sure_s": 16.6,
+   "girdi_token": 1098,
+   "cikti_token": 95,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h09_3": {
+   "yanit": "Hayır, görüntüde bir helikopter yok. Görüntüde sabit kanatlı, dört motorlu bir askeri nakliye uçağı (C-17 Globemaster III'e benziyor) bulunmaktadır.",
+   "sure_s": 13.2,
+   "girdi_token": 1099,
+   "cikti_token": 51,
+   "hiz": 12.8,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h09_4": {
+   "yanit": "Görüntüdeki uçağın toplamda 4 motoru görülmektedir. Kanatların altında her bir kanatta ikişer adet olmak üzere toplam dört motor bulunmaktadır.",
+   "sure_s": 12.6,
+   "girdi_token": 1098,
+   "cikti_token": 41,
+   "hiz": 11.9,
+   "dogru": true,
+   "bulunan": 4
+  },
+  "h09_5": {
+   "yanit": "Görüntünün sol üst köşesinde \"US Military News\" yazısı bulunmaktadır.",
+   "sure_s": 10.7,
+   "girdi_token": 1101,
+   "cikti_token": 19,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h10_1": {
+   "yanit": "Görüntüde, muhtemelen bir Çinhindi (Chinook) tipi olan, zeytin yeşili renkli büyük bir askeri nakliye helikopteri havada uçarken görülmektedir. Helikopterin iki ana pervanesi ve iniş tekerlekleri net bir şekilde seçilebilmektedir. Arka planda ise kurak, kayalık bir arazi ve bir tepe üzerinde küçük bir yapı veya kule bulunmaktadır.",
+   "sure_s": 17.5,
+   "girdi_token": 1112,
+   "cikti_token": 103,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h10_2": {
+   "yanit": "Evet, görüntüde bir helikopter var. Bu, havada uçan, çift pervaneli, kahverengi renkli bir askeri nakliye helikopteri (CH-47 Chinook benzeri). Arka planda dağlık bir arazi ve bir tepe üzerinde küçük bir yapı görünüyor.",
+   "sure_s": 14.8,
+   "girdi_token": 1104,
+   "cikti_token": 73,
+   "hiz": 12.8,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h10_3": {
+   "yanit": "Hayır, görüntüde bir tank yok. Görüntüde havada uçan bir askeri nakliye helikopteri (CH-47 Chinob) ve arka planda dağlar ile bir bina görülüyor.",
+   "sure_s": 13.1,
+   "girdi_token": 1102,
+   "cikti_token": 52,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h10_4": {
+   "yanit": "Bu helikopterin toplamda 2 adet ana rotoru (pervanesi) bulunmaktadır. Birbirinin arkasında konumlanmış bu iki rotora sahip olan uçak tipik bir çift rotoralı (tandem) nakliye helikopteridir (Chinook benzeri).",
+   "sure_s": 14.3,
+   "girdi_token": 1108,
+   "cikti_token": 65,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": 2
+  },
+  "h10_5": {
+   "yanit": "Helikopterin rengi açık kahverengi veya bej tonlarındadır.",
+   "sure_s": 10.8,
+   "girdi_token": 1100,
+   "cikti_token": 19,
+   "hiz": 11.7,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h11_1": {
+   "yanit": "Görüntüde, göğsünde ABD bayrağı bulunan bir taktik yelek ve kask takan sakallı bir asker yer alıyor. Asker, ellerinde bir tüfeği göğsüne doğru yatay şekilde tutuyor. Arka plan tamamen beyaz renktedir.",
+   "sure_s": 14.0,
+   "girdi_token": 1056,
+   "cikti_token": 65,
+   "hiz": 11.9,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h11_2": {
+   "yanit": "Evet, kişinin başında kask var.",
+   "sure_s": 9.2,
+   "girdi_token": 1046,
+   "cikti_token": 11,
+   "hiz": 11.7,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h11_3": {
+   "yanit": "Evet, kişi eldiven takıyor. Görselde, kişinin ellerinde parmak uçları açık (fingerless) veya elin alt kısmı kesik (half-finger) tarzında, kahverengi veya bej rengi taktik eldivenler olduğu görülmektedir. Silahı tutan ellerinde bu eldivenler net bir şekilde seçilebilmektedir.\n\n",
+   "sure_s": 15.8,
+   "girdi_token": 1045,
+   "cikti_token": 87,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h11_4": {
+   "yanit": "Hayır, kişi gaz maskesi takmıyor. Yüzü açık bir şekilde görünüyor. Başının üzerinde bir kask var ve kaskın üstünde bir gözlük (koruyucu gözlük) duruyor, ama bu bir gaz maskesi değil.",
+   "sure_s": 13.4,
+   "girdi_token": 1045,
+   "cikti_token": 58,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h11_5": {
+   "yanit": "Görüntüdeki kişinin göğsündeki bayrak, Amerika Birleşik Devletleri'ne (ABD) aittir. Bayrakta kırmızı ve beyaz çizyeler ile mavi bir köşede beyaz yıldızlar bulunmakta ve bu, ABD bayrağının karakteristik özellikleridir.",
+   "sure_s": 14.3,
+   "girdi_token": 1052,
+   "cikti_token": 69,
+   "hiz": 11.9,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h12_1": {
+   "yanit": "Görüntüde, yaya geçidi üzerinde ilerleyen ve tüfeğini doğrultmuş bir askeri figür bulunuyor. Figürün üzerinde kamuflaj üniforma, kask ve taktik yelek gibi donanımlar seçiliyor. Arka planda ise turuncu-beyaz renkli bariyerler ve toprak tonlarında bir duvar ya da yamaç görülüyor.",
+   "sure_s": 15.6,
+   "girdi_token": 1056,
+   "cikti_token": 89,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h12_2": {
+   "yanit": "Evet, askerin elinde bir silah (tüfek) olduğu görülmektedir.",
+   "sure_s": 10.0,
+   "girdi_token": 1045,
+   "cikti_token": 21,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h12_3": {
+   "yanit": "Hayır, görüntüde bir araç yok. Sadece tam donanımlı bir asker ve arka planda bir duvar ile yol kenarı bariyerleri bulunuyor.",
+   "sure_s": 11.8,
+   "girdi_token": 1046,
+   "cikti_token": 40,
+   "hiz": 11.9,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h12_4": {
+   "yanit": "Görüntüde 1 asker var.",
+   "sure_s": 9.7,
+   "girdi_token": 1045,
+   "cikti_token": 11,
+   "hiz": 11.7,
+   "dogru": true,
+   "bulunan": 1
+  },
+  "h12_5": {
+   "yanit": "Görseldeki asker, elinde bir tüfeği hedefine doğrultmuş şekilde ilerliyor veya bir noktayı muhafaza ediyor gibi görünüyor. Üzerinde tam donanım (yeşil kamuflaj kıyafetler, kask ve göğüs koruyucu yelek) bulunmaktadır.",
+   "sure_s": 13.6,
+   "girdi_token": 1042,
+   "cikti_token": 69,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h13_1": {
+   "yanit": "Görüntüde, karla kaplı bir alanda yürüyen, yüzü beyaz bir örtüyle kaplı ve kulaklığı olan bir asker görülüyor. Asker, omzunda bir tüfek taşıyor ve etrafında karla kaplı bitkiler var.",
+   "sure_s": 14.3,
+   "girdi_token": 1056,
+   "cikti_token": 62,
+   "hiz": 11.5,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h13_2": {
+   "yanit": "Evet, asker elinde bir tüfek var.",
+   "sure_s": 9.6,
+   "girdi_token": 1046,
+   "cikti_token": 12,
+   "hiz": 11.2,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h13_3": {
+   "yanit": "Evet, asker kulaklık takıyor. Görselde, kişinin başının üzerinde, kulaklarını kaplayan bir kulaklık (muhtemelen ses geçirmez veya işitme koruyucu) olduğu görülmektedir. Bu tür kulaklıklar, genellikle silah sesi gibi yüksek sesleri azaltmak için kullanılır.",
+   "sure_s": 14.8,
+   "girdi_token": 1045,
+   "cikti_token": 73,
+   "hiz": 11.5,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h13_4": {
+   "yanit": "Hayır, görüntüde bir araç yok. Sadece karlı bir alanda yürüyen, beyaz kışlık kıyafetler giymiş ve bir tüfek taşıyan bir kişi ile etraftaki kar ve bitki örtüsü görünüyor.",
+   "sure_s": 14.2,
+   "girdi_token": 1046,
+   "cikti_token": 58,
+   "hiz": 11.3,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h13_5": {
+   "yanit": "Görseldeki askerin kıyafeti, beyaz ve açık gri tonlarında desenli bir kış kamuflajıdır. Bu kıyafet, karlı ve soğuk iklimlerde, özellikle kış koşullarında ortama uyum sağlamak için tasarlanmıştır. Arka plandaki karlı zemin ve askerin kıyafeti, bu tür kamuflajın karlı ortamlarda gizlenme amacına uygun olduğunu göstermektedir.",
+   "sure_s": 16.6,
+   "girdi_token": 1051,
+   "cikti_token": 101,
+   "hiz": 12.2,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h14_1": {
+   "yanit": "Görüntüde, ormanlık bir alanda yürüyen ve doğayla bütünleşmiş şekilde kamuflaj giyen iki asker görülüyor. Ön plandaki figür, üzerine canlı yeşil yapraklar ve kuru otlar eklenmiş bir ghillie pelerini takıyor; yüzü neredeyse tamamen gizli. Arka planda başka bir asker daha aynı şekilde kamuflajlı olarak ilerliyor. Çevrede yoğun bitki örtüsü var ve hava bulutlu gibi görünüyor.",
+   "sure_s": 18.1,
+   "girdi_token": 1056,
+   "cikti_token": 113,
+   "hiz": 11.9,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h14_2": {
+   "yanit": "Evet, görüntüde kamuflaj giysili kişiler var. \n\nGörselde, doğayla bütünleşmek için üzerine kuru otlar, dallar ve yeşil bitkiler (özellikle eğrelti otları) yerleştirilmiş \"Ghillie suit\" denilen özel kamuflaj kıyafetler giymiş en az iki kişi net bir şekilde görülmektedir. Arka plandaki ormanlık alanda da benzer şekilde bitkilerle örtülü başka bir figür bulunmaktadır.",
+   "sure_s": 18.2,
+   "girdi_token": 1059,
+   "cikti_token": 118,
+   "hiz": 12.6,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h14_3": {
+   "yanit": "Hayır, görüntüde bir araç yok. Görselde ormanda, doğa malzemeleriyle kamufle edilmiş iki kişi bulunuyor.",
+   "sure_s": 11.4,
+   "girdi_token": 1046,
+   "cikti_token": 33,
+   "hiz": 10.8,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h14_4": {
+   "yanit": "Görüntüde toplamda 2 kişi bulunmaktadır.",
+   "sure_s": 9.6,
+   "girdi_token": 1045,
+   "cikti_token": 13,
+   "hiz": 11.7,
+   "dogru": true,
+   "bulunan": 2
+  },
+  "h14_5": {
+   "yanit": "Görüntüdeki kişiler, yoğun bitki örtüsüne sahip, ağaçların ve yeşilliklerin yoğun olduğu ormanlık veya yabanıl bir doğa ortamında bulunuyorlar. Çevreleri tamamen doğal bitki örtüsüyle kaplıdır.",
+   "sure_s": 13.2,
+   "girdi_token": 1046,
+   "cikti_token": 57,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h15_1": {
+   "yanit": "Görüntüde, kışlık kıyafetler giymiş ve silah taşıyan bir asker, karla kaplı bir alanda yürüyor. Arka planda, ağaç dallarıyla kamufle edilmiş bir tank ve başka birkaç kişi bulunuyor. Ortam, soğuk ve askeri bir atmosfer taşıyor.",
+   "sure_s": 15.1,
+   "girdi_token": 1072,
+   "cikti_token": 73,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h15_2": {
+   "yanit": "Evet, görüntüde bir tank var. Arka planda karla ve ağaç dallarıyla kamufle edilmiş, paletli bir zırhlı araç (muhtemelen bir tank) görülmektedir.",
+   "sure_s": 13.0,
+   "girdi_token": 1062,
+   "cikti_token": 52,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h15_3": {
+   "yanit": "Evet, ön plandaki asker elinde bir tüfek taşıyor.",
+   "sure_s": 10.2,
+   "girdi_token": 1063,
+   "cikti_token": 17,
+   "hiz": 12.3,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h15_4": {
+   "yanit": "Hayır, görüntüde bir helikopter yok. Görüntüde bir tank ve karlı bir alanda yürüyen bir asker bulunmaktadır.",
+   "sure_s": 12.1,
+   "girdi_token": 1064,
+   "cikti_token": 32,
+   "hiz": 11.4,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h15_5": {
+   "yanit": "Görüntüdeki tank, kışlık alanlarda kamuflaj sağlaması için **çam dalları (iğne yapraklı ağaç dalları)** ve bunların arasına sıkıştırılmış **beyaz kumaş veya şerit parçaları** ile örtülmüştür. Bu sayede tank, karlı ve ormanlık bir ortamda daha az dikkat çekmesi amaçlanmıştır.",
+   "sure_s": 15.9,
+   "girdi_token": 1064,
+   "cikti_token": 88,
+   "hiz": 12.2,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h16_1": {
+   "yanit": "Görüntüde, ormanlık bir arazinin önünde çamurlu bir zeminde hareket halinde olan, çöl kamuflajlı bir 2S1 Gvozdika zincirli obüs görülüyor. Obüsün üst kısmında, kışlık bir başlık takan bir asker duruyor. Araç ilerlerken arka tekerleklerinin etrafından toprak sıçramakta ve namlusunun ucu kapalıdır.",
+   "sure_s": 17.5,
+   "girdi_token": 1112,
+   "cikti_token": 102,
+   "hiz": 12.2,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h16_2": {
+   "yanit": "Evet, görüntüdeki araç paletli bir askeri aracedır. Araç, toprak ve çamur üzerinde hareket ederken paletlerinin toprağı arkaya doğru savurduğu net bir şekilde görülmektedir.",
+   "sure_s": 13.1,
+   "girdi_token": 1100,
+   "cikti_token": 52,
+   "hiz": 12.6,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h16_3": {
+   "yanit": "Hayır, görüntüde bir helikopter yok. Görüntüde kara üzerinde hareket eden zırhlı bir topçu aracı (kendi kendine hareketli obüs) ve arka planda ormanlık bir alan bulunmaktadır.",
+   "sure_s": 14.0,
+   "girdi_token": 1104,
+   "cikti_token": 52,
+   "hiz": 11.7,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h16_4": {
+   "yanit": "Görüntüde, aracın üzerinde 1 kişi görünüyor.",
+   "sure_s": 10.4,
+   "girdi_token": 1102,
+   "cikti_token": 17,
+   "hiz": 12.0,
+   "dogru": true,
+   "bulunan": 1
+  },
+  "h16_5": {
+   "yanit": "Bu araç bir **kundağı motorlu top** (obüs) türüdür. \n\nÜzerindeki uzun namlusu, kabin yapısı ve zırhlı paletli şasisi ile bir obüs (kundağı motorlu topçu aracı) olduğu görülmektedir (Görüntüdeki araç, 2S5 Giatsint-S obüsüdür).",
+   "sure_s": 16.0,
+   "girdi_token": 1118,
+   "cikti_token": 84,
+   "hiz": 12.5,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h17_1": {
+   "yanit": "Görüntüde, paletli bir zırhlı şasi üzerine monte edilmiş, yeşil kamuflajlı bir hava savunma füze sistemi bulunmaktadır. Araç üzerinde, beyaz uçlu dört adet füze fırlatma tüpü yukarı doğru eğilmiş şekilde durmaktadır. Arka planda ise ağaçlar ve açık bir arazi manzarası görülmektedir.",
+   "sure_s": 27.4,
+   "girdi_token": 2099,
+   "cikti_token": 88,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h17_2": {
+   "yanit": "Evet, aracın üzerinde füzeler var. Araç üzerinde yukarıya doğru eğik şekilde yerleştirilmiş, uçları beyaz renkli dört adet füze net bir şekilde görülmektedir.",
+   "sure_s": 25.7,
+   "girdi_token": 2089,
+   "cikti_token": 45,
+   "hiz": 10.5,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h17_3": {
+   "yanit": "Hayır, görüntüde asker veya herhangi bir insan görünmemektedir. Sadece zırhlı bir hava savunma sistemi ve arka planda boş bir arazi bulunmaktadır.",
+   "sure_s": 25.9,
+   "girdi_token": 2090,
+   "cikti_token": 40,
+   "hiz": 10.6,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h17_4": {
+   "yanit": "Görüntüde yer alan zırhlı aracın üzerindeki fırlatıcıda toplamda 4 adet füze bulunmaktadır.",
+   "sure_s": 25.2,
+   "girdi_token": 2091,
+   "cikti_token": 30,
+   "hiz": 11.0,
+   "dogru": true,
+   "bulunan": 4
+  },
+  "h17_5": {
+   "yanit": "Görüntüdeki araç paletlidir. Araç alt kısmında palet sistemi ve bu paletleri döndüren tekerlekler (yol tekerlekleri) net bir şekilde görülmektedir.",
+   "sure_s": 25.3,
+   "girdi_token": 2093,
+   "cikti_token": 48,
+   "hiz": 11.3,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h18_1": {
+   "yanit": "Görüntüde, üstünde dürbün ve bipodat bulunan, şarjör kılıfında \"UP\" logosu olan siyah renkli bir nişan tüfeği görülmektedir. Tüfeğin yanında \"Precision Hunter\" yazılı mermi kutuları, tek atışlık mermiler ve bir koruyucu kulaklık ile gözlük yer almaktadır. Silah, sert bir zemin üzerinde duran siyah, sert kaba dayalıdır.",
+   "sure_s": 18.2,
+   "girdi_token": 1107,
+   "cikti_token": 108,
+   "hiz": 12.6,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h18_2": {
+   "yanit": "Evet, tüfeğin üzerinde bir dürbün (optik nişangâh) bulunmaktadır. Tüfeğin üst raylı sistemine monte edilmiş, uzun bir namlusu ve ayar kuleleri olan büyük bir optik nişangâh görülmektedir.",
+   "sure_s": 14.3,
+   "girdi_token": 1107,
+   "cikti_token": 63,
+   "hiz": 12.8,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h18_3": {
+   "yanit": "Hayır, görüntüde bir insan yok. Sadece bir tüfek, bir silah kutusu, mermi kutuları, bir kulaklık ve bir çift koruyucu gözlük gibi nesneler görünüyor.",
+   "sure_s": 13.3,
+   "girdi_token": 1097,
+   "cikti_token": 50,
+   "hiz": 12.0,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h18_4": {
+   "yanit": "Görüntüde toplamda 1 adet tüfek bulunmaktadır.",
+   "sure_s": 10.3,
+   "girdi_token": 1097,
+   "cikti_token": 15,
+   "hiz": 11.7,
+   "dogru": true,
+   "bulunan": 1
+  },
+  "h18_5": {
+   "yanit": "Görüntüdeki mühimmat kutularının üzerinde şu yazılar okunmaktadır:\n\n1. Sol taraftaki üstteki kutuda: **BLACK** (ve hemen altında daha küçük harflerle **HORNADY**)\n2. Sol taraftaki alttaki kutuda: **MATCH** (Hornady markasına ait)\n3. Orta kısımda, ahşap bir destek üzerinde duran kutuda ise: **PRECISION HUNTER** (ve hemen altında daha küçük harflerle **6mm CREEDMOOR**) yazıyor.",
+   "sure_s": 19.9,
+   "girdi_token": 1101,
+   "cikti_token": 123,
+   "hiz": 11.4,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h19_1": {
+   "yanit": "Görüntüde, bir kişinin ellerinde tuttuğu, namlusu açık durumda olan siyah bir tabanca görülmektedir. Silahın hemen altında, üzerinde bir barkod ve el yazısı notlar bulunan karton bir etiket yer almaktadır. Arka plan ise odak dışıdır ve bulanık bir şekilde görünen araçlar ile bir kişi siluetinden ibarettir.",
+   "sure_s": 27.6,
+   "girdi_token": 2104,
+   "cikti_token": 86,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h19_2": {
+   "yanit": "Evet, görüntüde bir tabanca var. Bir kişinin elinde, namlusu yukarı ve geriye doğru (saf pozisyonunda) gelecek şekilde tutulan siyah renkli bir yarı otomatik tabanca net bir şekilde görülmektedir.",
+   "sure_s": 24.5,
+   "girdi_token": 2095,
+   "cikti_token": 58,
+   "hiz": 11.9,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h19_3": {
+   "yanit": "Görüntüde bir tüfek yok. Görüntüde bir elin içinde tuttuğu, şarjörü çıkarılmış (boşta) siyah bir tabanca (muhtemelen Glock markalı) bulunmaktadır.",
+   "sure_s": 23.7,
+   "girdi_token": 2095,
+   "cikti_token": 50,
+   "hiz": 12.6,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h19_4": {
+   "yanit": "Görüntüde 1 adet silah (tabanca) bulunmaktadır.",
+   "sure_s": 21.4,
+   "girdi_token": 2093,
+   "cikti_token": 16,
+   "hiz": 11.6,
+   "dogru": true,
+   "bulunan": 1
+  },
+  "h19_5": {
+   "yanit": "Görüntüde, bir tabancayı bir el ile tuttuğu görülmektedir. Kişinin diğer eli veya nesneyi tutma şekli hakkında net bir bilgi verilemememektedir, çünkü görüntüde sadece tek bir el net bir şekilde görünmektedir.",
+   "sure_s": 24.7,
+   "girdi_token": 2091,
+   "cikti_token": 60,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h20_1": {
+   "yanit": "Görüntüde, açık bir arazide konuşlandırılmış çoklu roketatar sistemleri ve bunların roket atışı yaptığı görülüyor. Arka planda dağlar ve bulutlu bir gökyüzü bulunuyor. Uzakta, roketlerin izlediği alevli çizgiler ve patlama ışıkları seçilebiliyor.",
+   "sure_s": 15.6,
+   "girdi_token": 1107,
+   "cikti_token": 78,
+   "hiz": 12.5,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h20_2": {
+   "yanit": "Evet, görüntüde ateşleme olduğu görülmektedir. Sağ tarafta çok güçlü bir alev patlaması ve sol tarafta gökyüzünde roketlerin uçarak bıraktığı izler (roket atışı) net bir şekilde seçilebilmektedir.",
+   "sure_s": 14.5,
+   "girdi_token": 1107,
+   "cikti_token": 63,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h20_3": {
+   "yanit": "Hayır, görüntüde bir uçak veya helikopter görünmemektedir. Görüntüde çoklu roketatar sistemi, ateşlenen roketler, arazi üzerindeki bazı araçlar ve bulutlu gökyüzü bulunmaktadır.",
+   "sure_s": 13.3,
+   "girdi_token": 1102,
+   "cikti_token": 54,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h20_4": {
+   "yanit": "Hayır, görüntüde açıkça seçilebilen bir insan yok. Sadece askeri bir araç üzerindeki çoklu roketatar sistemi, arka plandaki araçlar, ateş eden roketler ve dumanlı gökyüzü görünüyor.",
+   "sure_s": 14.1,
+   "girdi_token": 1103,
+   "cikti_token": 59,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h20_5": {
+   "yanit": "Ön plandaki silah sistemi, çok namlulu roketatar (ÇNR) sistemidir. Görüntüdeki çoklu roket tüpleri ve roketlerin atıldığı an görülmektedir. Bu tür sistemler, genellikle BM-21 Grad veya TOS-1 Ateş Düzeni gibi Sovyet yapımı veya bu tasarımdan geliştirilen silahlardır.",
+   "sure_s": 16.4,
+   "girdi_token": 1096,
+   "cikti_token": 85,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h21_1": {
+   "yanit": "Görüntüde, karlı ve ıslak bir sokak ortamında, kırmızı üniformalı acil durum personeli ile koyu renk kıyafetli güvenlik görevlilerinin bir araya geldiği bir sahne yer alıyor. Bir grup insan, park halindeki araçların yanında, sarı renkli bir bankın üzerinde oturan bir kişi etrafında toplanmış durumda. Görüntünün sağ üst kısmında \"TPXA\" logosu bulunuyor.",
+   "sure_s": 18.3,
+   "girdi_token": 1107,
+   "cikti_token": 102,
+   "hiz": 11.2,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h21_2": {
+   "yanit": "Evet, görüntüde park halinde olan birkaç sivil araç görülmektedir. Üst kısımda soldan sağa doğru bir beyaz otomobil, gri bir sedan ve beyaz bir minivan (veya hafif ticari araç) park etmiş durumdadır. Ayrıca en sağda kısmen görünür başka bir beyaz aracın ön tarafı da seçilebilmektedir.",
+   "sure_s": 18.0,
+   "girdi_token": 1104,
+   "cikti_token": 86,
+   "hiz": 10.8,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h21_3": {
+   "yanit": "Hayır, görüntüde bir tank veya zırhlı araç yok. Sadece sivil otomobiller ve bir minibüs görünüyor.",
+   "sure_s": 13.0,
+   "girdi_token": 1103,
+   "cikti_token": 34,
+   "hiz": 11.0,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h21_4": {
+   "yanit": "Görüntüde toplamda 9 kişi bulunmaktadır. Bunlar; sol tarafta toplanmış 7 kişi ve sağ tarafta bankta oturan 1 kişi ile onun yanında duran 1 kişiden oluşmaktadır.",
+   "sure_s": 14.9,
+   "girdi_token": 1097,
+   "cikti_token": 50,
+   "hiz": 9.9,
+   "dogru": true,
+   "bulunan": 9
+  },
+  "h21_5": {
+   "yanit": "Görüntüde bazı kişilerin giysisi dikkat çekici bir renkte; bu renk kırmızı.",
+   "sure_s": 13.9,
+   "girdi_token": 1105,
+   "cikti_token": 25,
+   "hiz": 10.9,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h22_1": {
+   "yanit": "Görüntüde, koyu bir zemin üzerinde duran parlak kırmızı bir spor otomobilin arkadan çekilmiş bir görünümü yer alıyor. Aracın arka camından motor bölümü net bir şekilde seçilebilmekte ve tampon kısmında \"CORVETTE\" yazısı bulunuyor. Araç, modern hatları ve spor tasarımıyla dikkat çekiyor.",
+   "sure_s": 29.6,
+   "girdi_token": 2112,
+   "cikti_token": 83,
+   "hiz": 11.2,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h22_2": {
+   "yanit": "Evet, görüntüde bir araba var. Bu, kırmızı renkli bir spor otomobilin arkadan çekilmiş bir fotoğrafı. Arabanın arka kısmında \"CORVETTE\" yazısı okunabiliyor.",
+   "sure_s": 27.6,
+   "girdi_token": 2103,
+   "cikti_token": 50,
+   "hiz": 10.5,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h22_3": {
+   "yanit": "Hayır, görüntüde askerî bir araç yok. Görüntüde, kırmızı renkli bir spor otomobil (Corvette) bulunmaktadır.",
+   "sure_s": 25.9,
+   "girdi_token": 2104,
+   "cikti_token": 33,
+   "hiz": 10.7,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h22_4": {
+   "yanit": "Hayır, görüntüde bir insan yok. Sadece kırmızı bir Corvette spor araba görünüyor.",
+   "sure_s": 25.1,
+   "girdi_token": 2102,
+   "cikti_token": 26,
+   "hiz": 12.5,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h22_5": {
+   "yanit": "Arabanın rengi kırmızıdır.",
+   "sure_s": 24.3,
+   "girdi_token": 2099,
+   "cikti_token": 11,
+   "hiz": 11.1,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h23_1": {
+   "yanit": "Görüntüde, bir şehir manzarasında yer alan geniş bir yol ve üzerinde seyir halindeki bir köprü görülmektedir. Yolda kırmızı ve siyah renkli otomobiller ile bir motosiklet bulunmaktadır. Arka planda şehir binası ve iş yerleri seçilebilmekte olup, görselin sol üst ve sağ alt köşelerinde \"TV5 News\" logosu ile sosyal medya hesap bilgileri yer almaktadır.",
+   "sure_s": 19.6,
+   "girdi_token": 1107,
+   "cikti_token": 100,
+   "hiz": 10.7,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h23_2": {
+   "yanit": "Evet, görüntüde sol taraftaki yolda kırmızı bir araba bulunuyor.",
+   "sure_s": 12.0,
+   "girdi_token": 1101,
+   "cikti_token": 22,
+   "hiz": 11.0,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h23_3": {
+   "yanit": "Hayır, görüntüde bir tank veya herhangi bir askerî araç görünmemektedir. Sadece sivil araçlar (otomobiller, bir motosiklet ve küçük ticari araçlar) ile bir inşaat alanı mevcuttur.",
+   "sure_s": 13.7,
+   "girdi_token": 1101,
+   "cikti_token": 54,
+   "hiz": 11.7,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h23_4": {
+   "yanit": "Hayır, görüntüde bir uçak yok. Sadece karadaki araçlar ve altyapı görünüyor.",
+   "sure_s": 12.1,
+   "girdi_token": 1098,
+   "cikti_token": 28,
+   "hiz": 10.0,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h23_5": {
+   "yanit": "Görüntünün sol üst köşesindeki kanal logosunda \"TV5 NEWS\" yazıyor.",
+   "sure_s": 13.1,
+   "girdi_token": 1104,
+   "cikti_token": 22,
+   "hiz": 9.4,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h24_1": {
+   "yanit": "Görüntüde, üzerinde mavi harlerle \"EMBRAER\" yazan büyük bir hangarın önünde park etmiş, beyaz-gri tonlarında bir iş jeti yer alıyor. Arka planda hangarin açık garaj kapısından içerideki diğer uçaklar ve \"Phenom\", \"Legacy\" gibi model isimleri okunabiliyor. Uçak, kırmızı ve lacivert şeritlerle süslü, modern bir tasarıma sahip.",
+   "sure_s": 19.6,
+   "girdi_token": 1107,
+   "cikti_token": 104,
+   "hiz": 12.5,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h24_2": {
+   "yanit": "Evet, görüntüde bir uçak var. Uçak, üzerinde \"EMBRAER\" yazan büyük bir hangarın önünde park halinde. Beyaz gövdeli, kırmızı ve mavi şeritlere sahip bir iş jeti. Arka planda hangarın içinde başka bir uçağın da parçası görünüyor.",
+   "sure_s": 15.9,
+   "girdi_token": 1098,
+   "cikti_token": 79,
+   "hiz": 11.9,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h24_3": {
+   "yanit": "Hayır, görüntüde silah veya asker yok. Görüntüde bir iş uçağı ve arka planda Embraer yazılı bir hangar bulunuyor.",
+   "sure_s": 12.2,
+   "girdi_token": 1098,
+   "cikti_token": 37,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h24_4": {
+   "yanit": "Bu uçak sivil bir iş jetidir. Görüntüdeki Embraer E-Jet ailesine ait olan uçak, havayolları veya özel sahiplik için tasarlanmış ticari/sivil bir uçaktır. Askerî bir hava aracı değildir.",
+   "sure_s": 13.4,
+   "girdi_token": 1098,
+   "cikti_token": 57,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h24_5": {
+   "yanit": "Hangarın üzerinde \"EMBRAER\" yazısı bulunmaktadır.",
+   "sure_s": 10.2,
+   "girdi_token": 1096,
+   "cikti_token": 14,
+   "hiz": 11.7,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h25_1": {
+   "yanit": "Görüntüde, üzerinde \"Travel Service\" yazan ve kuyruğunda mavi zemin üzerine kırmızı-beyaz bir \"S\" logosu bulunan bir Boeing 737-800 uçağı yer alıyor. Uçak, havalimanının park alanında duruyor ve arka kapısına monte edilmiş merdivenlerden bir kişi iniyor. Uçağın yanında beyaz bir servis aracı bulunurken, arka planda havalimanı binaları ve diğer uçaklar görülebiliyor.",
+   "sure_s": 22.6,
+   "girdi_token": 1536,
+   "cikti_token": 119,
+   "hiz": 12.7,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h25_2": {
+   "yanit": "Evet, uçağın yanında beyaz bir minibüs (veya van) bulunmaktadır. Minibüsün üzerinde \"Travel Service s.r.o.\" yazdığı görülebilmektedir.",
+   "sure_s": 16.6,
+   "girdi_token": 1531,
+   "cikti_token": 41,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "evet"
+  },
+  "h25_3": {
+   "yanit": "Hayır, görüntüde bir helikopter yok. Sadece bir yolcu uçağı (Boeing 737-800) ve arka planda başka uçaklar ile yer araçları mevcut.",
+   "sure_s": 17.3,
+   "girdi_token": 1528,
+   "cikti_token": 49,
+   "hiz": 11.8,
+   "dogru": true,
+   "bulunan": "hayir"
+  },
+  "h25_4": {
+   "yanit": "Bu uçak sivil bir uçaktır. Üzerindeki \"Travel Service\" yazısı, yolcu taşımacılığı yapan bir havayolu şirketi olduğunu göstermektedir. Ayrıca sivil bir havaalanının apronunda (park alanında) bulunması da bu durumu doğrulamaktadır.",
+   "sure_s": 17.8,
+   "girdi_token": 1527,
+   "cikti_token": 59,
+   "hiz": 12.6,
+   "dogru": true,
+   "bulunan": "tamam"
+  },
+  "h25_5": {
+   "yanit": "Uçağın gövdesinde şu yazılar okunmaktadır:\n\n1. **Ön ve orta kısımda:** Mavi ve kırmızı renklerle büyük harflerle **\"TRAVEL Service\"** yazısı.\n2. **Sağ motor kapağında:** Kırmızı harflerle **\"Canaria\"** yazısı.\n3. **Arka kapı kısmında:** Siyah harflerle **\"BOEING 737-800\"** model bilgisi ve uçağın tescil numarası olan **\"OK-TVF\"** yazısı.",
+   "sure_s": 23.6,
+   "girdi_token": 1531,
+   "cikti_token": 130,
+   "hiz": 12.6,
+   "dogru": true,
+   "bulunan": "tamam"
+  }
+ },
+ "ozet": {
+  "toplam": 125,
+  "dogru": 125,
+  "tur": {
+   "tanim": [
+    25,
+    25
+   ],
+   "var": [
+    29,
+    29
+   ],
+   "yok": [
+    29,
+    29
+   ],
+   "sayi": [
+    16,
+    16
+   ],
+   "ozellik": [
+    26,
+    26
+   ]
+  },
+  "kategori": {
+   "kara": [
+    25,
+    25
+   ],
+   "hava": [
+    25,
+    25
+   ],
+   "personel": [
+    25,
+    25
+   ],
+   "silah": [
+    25,
+    25
+   ],
+   "sivil": [
+    25,
+    25
+   ]
+  },
+  "bakis": {
+   "yer": [
+    85,
+    85
+   ],
+   "iha": [
+    40,
+    40
+   ]
+  }
+ }
+}

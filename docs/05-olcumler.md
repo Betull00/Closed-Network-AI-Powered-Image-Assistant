@@ -88,3 +88,27 @@ Gözlemler:
 - Görüntü içindeki yazıları okuyor; çizim, reklam ve canlandırma (tarihî kıyafetli kişiler) olduğunu fark ediyor.
 - Tanımlamalarda görüntüden doğrulanamayan özgül adlar verdi (uçak modeli, ülke); tür düzeyi hedefimiz
   için sistem isteminde sınırlandırılmalı.
+
+## 2026-12-21 — Qwen4-35B-A3B, hızlı set temel ölçümü (30W)
+
+Set: `eval/hizli/` (25 görüntü, 125 soru, dondurulmuş; sağlama toplamları `eval/hizli/SHA256SUMS`).
+Betik: `scripts/degerlendir.py`. Ham çıktı: `eval/sonuclar/hizli_qwen4_temel.json`.
+Ayarlar: ilk denemedeki sunucu komutu ve sistem talimatı, düşünme kapalı, soru başına en fazla 200 token.
+
+| Ölçüm | Değer |
+|---|---|
+| Toplam | 125/125 |
+| Türe göre | tanımlama 25/25, var 29/29, yok 29/29, sayma 16/16, özellik 26/26 |
+| Bakışa göre | yerden 85/85, İHA/yukarıdan 40/40 |
+| Hız | ortalama 11,7 token/s; soru başına ortalama 15,7 s; toplam 32,8 dk |
+| Sıcaklık (bitişte) | 51 °C |
+
+Notlar:
+- İlk puanlamada 123/125 çıktı; iki "yanlış" puanlama betiğinin hatasıydı ("uçağı", "tüfeği" biçimlerini
+  "uçak", "tüfek" olarak tanımıyordu). Betik düzeltildi, yeniden puanlandı. 21 zor sorunun ham yanıtı
+  gözle okundu; puanlama doğru.
+- Set tavan yaptı: bu setle iyileştirme ölçülemez. Net görüntülerde model güvenilir; ayırt edici bir
+  ölçüm için zor örneklerden (küçük ve gizli hedefler, kalabalık sahneler, askerîye benzeyen sivil
+  nesneler) oluşan ayrı bir set gerekir.
+- Gözle fark edilen kusurlar puanlamaya yansımıyor: tankın üzerindeki iki kişiden biri sivil giyimliyken
+  "iki asker" dedi; tür düzeyi yerine özgül model adları verdi (tank modeli, uçak ailesi).

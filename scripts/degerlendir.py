@@ -76,7 +76,12 @@ def puanla_soru(soru: dict, yanit: str):
         a, b = soru["aralik"]
         return bulunan is not None and a <= bulunan <= b, bulunan
     y = kucult(yanit)
-    eksik = [g for g in soru["icerir"] if not any(kucult(k) in y for k in g)]
+    def gecer(k: str) -> bool:
+        k = kucult(k)
+        # Türkçe ünsüz yumuşaması: "uçak" -> "uçağı", "tüfek" -> "tüfeği"
+        return k in y or (k.endswith("k") and k[:-1] + "ğ" in y)
+
+    eksik = [g for g in soru["icerir"] if not any(gecer(k) for k in g)]
     return not eksik, ("tamam" if not eksik else "eksik: " + " | ".join("/".join(g) for g in eksik))
 
 
