@@ -27,6 +27,7 @@ Hedef donanım NVIDIA Jetson AGX Orin; nihai çalışma ortamı internetsiz kapa
 | F10 | Görüntü dosyadan seçilerek, sürüklenerek veya panodan yapıştırılarak yüklenebilir. |
 | F11 | Bir sohbet kopyalanabilir, silinebilir ve dosyaya aktarılabilir. |
 | F12 | Arayüz, modelin durumunu (yükleniyor, hazır, yanıt üretiyor) gösterir. |
+| F13 | Sistem her görüntü için yapılandırılmış bir Türkçe analiz raporu üretir (nesne türleri, sayılar, ortam, dikkat çeken ayrıntılar); rapor dosyaya aktarılabilir. (Onay: 2026-12-21) |
 
 ## Arayüz
 
@@ -105,12 +106,16 @@ Veri setlerinin hazır eğitim/test bölmeleri kullanılmaz: incelenen üç seti
 arasında aynı veya neredeyse aynı görüntüler bulunmuştur. Bölme, sahne bazında proje içinde yapılır.
 Otomatik ayıklama raporları `eval/ayiklama/` altındadır.
 
+Değerlendirme setinin boyutu (onay: 2026-12-21): istem ayarı için 25 görüntülük hızlı set (kategori
+başına 5, yaklaşık 125 soru) ve 150 görüntülük ana set (kategori başına 25 ve 25 sivil "tuzak"
+görüntü, yaklaşık 750 soru). Soru türleri: açık tanımlama, var olan nesne, var olmayan nesne, sayma,
+özellik, takip sorusu. Etiketler insan gözüyle doğrulanır; set, modeller denenmeden önce dondurulur.
+
 ## Açık konular
 
 | Konu | Ne zaman kararlaştırılacak |
 |---|---|
-| Masaüstü arayüz teknolojisi (öneri: PySide6 / Qt) | Aşama 0 kapanmadan |
-| "Nesne Tespiti" sekmesinin kapsamı ve yöntemi | Model doğrulamasından sonra |
+| "Nesne Tespiti" sekmesinin kapsamı ve yöntemi; yanıtın görüntü üzerinde işaretlenerek kanıtlanması ("kanıtlı yanıt") fikri | Model doğrulamasından sonra |
 | Başka bilgisayardan erişimin biçimi (uygulama kurulumu / uzak masaüstü / ağ katmanı) | İhtiyaç doğduğunda |
 | Nihai ortamda bağlantı türü (kablolu / Wi-Fi) ve sabit adres | Sonlandırma aşamasında |
 | Nihai güç modu (30W / MAXN) | Performans ölçümünden sonra |

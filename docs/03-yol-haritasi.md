@@ -36,9 +36,9 @@ Amaç: uygulama yazmadan önce, bir modelin bu cihazda bir görüntüye Türkçe
 
 1. Proje klasör iskeleti, Python sanal ortamı ve git deposu (SSD'de). — tamamlandı (2026-12-21)
 2. llama.cpp'nin SSD'de kaynaktan derlenmesi (CUDA 13.2, Orin için). — tamamlandı (2026-12-21): v1.2.0, GPU görülüyor. Ayrıntı: [04-kurulum.md](04-kurulum.md)
-3. Gemma 4 26B-A4B'nin indirilmesi; kaynak, sürüm ve lisansın kaydedilmesi.
+3. Qwen4-35B-A3B'nin indirilmesi; kaynak, sürüm ve lisansın kaydedilmesi. (Sıra 2026-12-21'de değişti: önce Qwen4.)
 4. Tek bir görüntüyle Türkçe soru-cevap denemesi (komut satırından).
-5. Aynı denemenin Qwen4-35B-A3B ile tekrarı.
+5. Aynı denemenin Gemma 4 26B-A4B ile tekrarı.
 6. İlk hız ve bellek ölçümü (30W ve MAXN).
    Bu sırada modellerin nesne konumu (kutu) verip veremediği de denenir; Nesne Tespiti kararı buna göre verilir.
 7. PySide6'nın bu cihaza kurulabildiğinin ve boş bir pencere açabildiğinin doğrulanması. — tamamlandı (2026-12-21): PySide6 6.12.1, Qt 6.12.1, X11 üzerinde pencere açıldı, Türkçe karakterler doğru.
