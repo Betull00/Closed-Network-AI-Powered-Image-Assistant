@@ -1,0 +1,362 @@
+[
+ {
+  "id": "h01",
+  "dosya": "h01.jpg",
+  "kategori": "kara",
+  "kaynak": "MA:tank",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/005136.jpg",
+  "boyut": [
+   1200,
+   800
+  ],
+  "set_etiketi": {
+   "tank": 1,
+   "asker": 1,
+   "sivil": 1
+  }
+ },
+ {
+  "id": "h02",
+  "dosya": "h02.jpg",
+  "kategori": "kara",
+  "kaynak": "MA:tank",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/017217.jpg",
+  "boyut": [
+   1024,
+   1024
+  ],
+  "set_etiketi": {
+   "tank": 5
+  }
+ },
+ {
+  "id": "h03",
+  "dosya": "h03.jpg",
+  "kategori": "kara",
+  "kaynak": "MA:kamyon",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/010513.jpg",
+  "boyut": [
+   1079,
+   703
+  ],
+  "set_etiketi": {
+   "kamyon": 1,
+   "sivil_arac": 1,
+   "tank": 1
+  }
+ },
+ {
+  "id": "h04",
+  "dosya": "h04.jpg",
+  "kategori": "kara",
+  "kaynak": "MA:kamyon",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/010185.jpg",
+  "boyut": [
+   1200,
+   800
+  ],
+  "set_etiketi": {
+   "kamyon": 1,
+   "askeri_arac": 4,
+   "tank": 1
+  }
+ },
+ {
+  "id": "h05",
+  "dosya": "h05.jpg",
+  "kategori": "kara",
+  "kaynak": "ME:tank",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_train/20928.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "tank": 3
+  }
+ },
+ {
+  "id": "h06",
+  "dosya": "h06.jpg",
+  "kategori": "hava",
+  "kaynak": "MA:hava_araci",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/019120.jpg",
+  "boyut": [
+   1200,
+   888
+  ],
+  "set_etiketi": {
+   "hava_araci": 1
+  }
+ },
+ {
+  "id": "h07",
+  "dosya": "h07.jpg",
+  "kategori": "hava",
+  "kaynak": "ME:taarruz_hel",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_test/19811.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "taarruz_hel": 1
+  }
+ },
+ {
+  "id": "h08",
+  "dosya": "h08.jpg",
+  "kategori": "hava",
+  "kaynak": "ME:nakliye_hel",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_train/21137.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "nakliye_hel": 1
+  }
+ },
+ {
+  "id": "h09",
+  "dosya": "h09.jpg",
+  "kategori": "hava",
+  "kaynak": "ME:nakliye_ucak",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_test/8902.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "nakliye_ucak": 1
+  }
+ },
+ {
+  "id": "h10",
+  "dosya": "h10.jpg",
+  "kategori": "hava",
+  "kaynak": "MC:military_helicopter",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/rtr4iun7.jpg",
+  "boyut": [
+   1200,
+   630
+  ],
+  "set_etiketi": {
+   "military_helicopter": 1
+  }
+ },
+ {
+  "id": "h11",
+  "dosya": "h11.jpg",
+  "kategori": "personel",
+  "kaynak": "MA:asker",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/014623.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "set_etiketi": {
+   "asker": 1
+  }
+ },
+ {
+  "id": "h12",
+  "dosya": "h12.jpg",
+  "kategori": "personel",
+  "kaynak": "MA:asker",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/014982.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "set_etiketi": {
+   "asker": 1
+  }
+ },
+ {
+  "id": "h13",
+  "dosya": "h13.jpg",
+  "kategori": "personel",
+  "kaynak": "MA:kamuflajli_asker",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/002439.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "set_etiketi": {
+   "kamuflajli_asker": 1
+  }
+ },
+ {
+  "id": "h14",
+  "dosya": "h14.jpg",
+  "kategori": "personel",
+  "kaynak": "MA:kamuflajli_asker",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/001761.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "set_etiketi": {
+   "kamuflajli_asker": 2
+  }
+ },
+ {
+  "id": "h15",
+  "dosya": "h15.jpg",
+  "kategori": "personel",
+  "kaynak": "MA:sivil",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/005198.jpg",
+  "boyut": [
+   1024,
+   671
+  ],
+  "set_etiketi": {
+   "asker": 2,
+   "tank": 1,
+   "sivil": 2,
+   "silah": 1
+  }
+ },
+ {
+  "id": "h16",
+  "dosya": "h16.jpg",
+  "kategori": "silah",
+  "kaynak": "MA:topcu",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/val/images/011407.jpg",
+  "boyut": [
+   900,
+   600
+  ],
+  "set_etiketi": {
+   "topcu": 1
+  }
+ },
+ {
+  "id": "h17",
+  "dosya": "h17.jpg",
+  "kategori": "silah",
+  "kaynak": "MA:topcu",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/val/images/011393.jpg",
+  "boyut": [
+   1920,
+   1440
+  ],
+  "set_etiketi": {
+   "topcu": 1
+  }
+ },
+ {
+  "id": "h18",
+  "dosya": "h18.jpg",
+  "kategori": "silah",
+  "kaynak": "MA:silah",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/026093.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "silah": 1
+  }
+ },
+ {
+  "id": "h19",
+  "dosya": "h19.jpg",
+  "kategori": "silah",
+  "kaynak": "MA:silah",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/025804.jpg",
+  "boyut": [
+   2500,
+   1667
+  ],
+  "set_etiketi": {
+   "silah": 1
+  }
+ },
+ {
+  "id": "h20",
+  "dosya": "h20.jpg",
+  "kategori": "silah",
+  "kaynak": "ME:km_topcu",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_train/19281.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "km_topcu": 3
+  }
+ },
+ {
+  "id": "h21",
+  "dosya": "h21.jpg",
+  "kategori": "sivil",
+  "kaynak": "MA:sivil_arac",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/009633.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "asker": 9,
+   "sivil_arac": 2
+  }
+ },
+ {
+  "id": "h22",
+  "dosya": "h22.jpg",
+  "kategori": "sivil",
+  "kaynak": "MC:civilian_car",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/2020-chevrolet-corvette-from-above-1563387481.jpg",
+  "boyut": [
+   5792,
+   7472
+  ],
+  "set_etiketi": {
+   "civilian_car": 1
+  }
+ },
+ {
+  "id": "h23",
+  "dosya": "h23.jpg",
+  "kategori": "sivil",
+  "kaynak": "MC:civilian_car",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/maxresdefault3(6).jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "civilian_car": 2
+  }
+ },
+ {
+  "id": "h24",
+  "dosya": "h24.jpg",
+  "kategori": "sivil",
+  "kaynak": "MC:civilian_aircraft",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/large_1782_9a8ee.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "civilian_aircraft": 1
+  }
+ },
+ {
+  "id": "h25",
+  "dosya": "h25.jpg",
+  "kategori": "sivil",
+  "kaynak": "MC:civilian_aircraft",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/a734368ab5b6b4fa653f667ecd6ef867.jpg",
+  "boyut": [
+   1500,
+   1012
+  ],
+  "set_etiketi": {
+   "civilian_aircraft": 1
+  }
+ }
+]

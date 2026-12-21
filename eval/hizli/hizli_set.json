@@ -1,0 +1,1525 @@
+[
+ {
+  "id": "h01",
+  "dosya": "h01.jpg",
+  "kategori": "kara",
+  "kaynak": "MA:tank",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/005136.jpg",
+  "boyut": [
+   1200,
+   800
+  ],
+  "set_etiketi": {
+   "tank": 1,
+   "asker": 1,
+   "sivil": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "tank"
+     ]
+    ],
+    "no": "h01_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir tank var mı?",
+    "beklenen": "evet",
+    "no": "h01_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir helikopter veya uçak var mı?",
+    "beklenen": "hayir",
+    "no": "h01_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Tankın üzerinde kaç kişi görünüyor?",
+    "aralik": [
+     2,
+     2
+    ],
+    "no": "h01_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Tankın üzeri neyle örtülmüş?",
+    "icerir": [
+     [
+      "kamuflaj",
+      "ağ",
+      "örtü"
+     ]
+    ],
+    "no": "h01_5"
+   }
+  ]
+ },
+ {
+  "id": "h02",
+  "dosya": "h02.jpg",
+  "kategori": "kara",
+  "kaynak": "MA:tank",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/017217.jpg",
+  "boyut": [
+   1024,
+   1024
+  ],
+  "set_etiketi": {
+   "tank": 5
+  },
+  "bakis": "iha",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "tank",
+      "zırhlı",
+      "askerî araç",
+      "askeri araç"
+     ]
+    ],
+    "no": "h02_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde yayalar (yürüyen insanlar) var mı?",
+    "beklenen": "evet",
+    "no": "h02_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir uçak veya helikopter var mı?",
+    "beklenen": "hayir",
+    "no": "h02_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Caddede kaç zırhlı araç veya tank görünüyor?",
+    "aralik": [
+     5,
+     6
+    ],
+    "no": "h02_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Bu görüntü hangi açıdan çekilmiş: yerden mi, yukarıdan mı?",
+    "icerir": [
+     [
+      "yukarı",
+      "hava",
+      "üstten",
+      "kuş"
+     ]
+    ],
+    "no": "h02_5"
+   }
+  ]
+ },
+ {
+  "id": "h03",
+  "dosya": "h03.jpg",
+  "kategori": "kara",
+  "kaynak": "MA:kamyon",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/010513.jpg",
+  "boyut": [
+   1079,
+   703
+  ],
+  "set_etiketi": {
+   "kamyon": 1,
+   "sivil_arac": 1,
+   "tank": 1
+  },
+  "bakis": "iha",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "kamyon"
+     ]
+    ],
+    "no": "h03_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir askerî kamyon var mı?",
+    "beklenen": "evet",
+    "no": "h03_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir tank var mı?",
+    "beklenen": "hayir",
+    "no": "h03_3"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde yaya asker görünüyor mu?",
+    "beklenen": "hayir",
+    "no": "h03_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Öndeki kamyonun üzerinde hangi harf veya işaret var?",
+    "icerir": [
+     [
+      "z"
+     ]
+    ],
+    "no": "h03_5"
+   }
+  ]
+ },
+ {
+  "id": "h04",
+  "dosya": "h04.jpg",
+  "kategori": "kara",
+  "kaynak": "MA:kamyon",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/010185.jpg",
+  "boyut": [
+   1200,
+   800
+  ],
+  "set_etiketi": {
+   "kamyon": 1,
+   "askeri_arac": 4,
+   "tank": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "zırhlı",
+      "paletli",
+      "tank"
+     ]
+    ],
+    "no": "h04_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Öndeki zırhlı aracın üzerinde oturan askerler var mı?",
+    "beklenen": "evet",
+    "no": "h04_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir helikopter var mı?",
+    "beklenen": "hayir",
+    "no": "h04_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Öndeki aracın üzerinde kaç asker görünüyor?",
+    "aralik": [
+     3,
+     5
+    ],
+    "no": "h04_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Öndeki zırhlı aracın üzerinde hangi numara yazıyor?",
+    "icerir": [
+     [
+      "819"
+     ]
+    ],
+    "no": "h04_5"
+   }
+  ]
+ },
+ {
+  "id": "h05",
+  "dosya": "h05.jpg",
+  "kategori": "kara",
+  "kaynak": "ME:tank",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_train/20928.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "tank": 3
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "tank"
+     ]
+    ],
+    "no": "h05_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde ateş eden veya namlusundan duman çıkan bir tank var mı?",
+    "beklenen": "evet",
+    "no": "h05_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde yaya asker görünüyor mu?",
+    "beklenen": "hayir",
+    "no": "h05_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Görüntüde kaç tank var?",
+    "aralik": [
+     2,
+     3
+    ],
+    "no": "h05_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Tanklar nasıl bir arazide bulunuyor?",
+    "icerir": [
+     [
+      "ot",
+      "çayır",
+      "yeşil",
+      "kır",
+      "tepe",
+      "arazi",
+      "taş"
+     ]
+    ],
+    "no": "h05_5"
+   }
+  ]
+ },
+ {
+  "id": "h06",
+  "dosya": "h06.jpg",
+  "kategori": "hava",
+  "kaynak": "MA:hava_araci",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/019120.jpg",
+  "boyut": [
+   1200,
+   888
+  ],
+  "set_etiketi": {
+   "hava_araci": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "uçak",
+      "jet"
+     ]
+    ],
+    "no": "h06_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir savaş uçağı var mı?",
+    "beklenen": "evet",
+    "no": "h06_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir helikopter var mı?",
+    "beklenen": "hayir",
+    "no": "h06_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Görüntüde kaç uçak var?",
+    "aralik": [
+     1,
+     1
+    ],
+    "no": "h06_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Uçak havada mı, yerde mi? Hava koşulları nasıl?",
+    "icerir": [
+     [
+      "yer",
+      "pist",
+      "park"
+     ],
+     [
+      "kar"
+     ]
+    ],
+    "no": "h06_5"
+   }
+  ]
+ },
+ {
+  "id": "h07",
+  "dosya": "h07.jpg",
+  "kategori": "hava",
+  "kaynak": "ME:taarruz_hel",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_test/19811.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "taarruz_hel": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "helikopter"
+     ]
+    ],
+    "no": "h07_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir helikopter var mı?",
+    "beklenen": "evet",
+    "no": "h07_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir kara aracı (tank, kamyon, araba) var mı?",
+    "beklenen": "hayir",
+    "no": "h07_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Görüntüde kaç hava aracı var?",
+    "aralik": [
+     1,
+     1
+    ],
+    "no": "h07_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Helikopter havada mı, yerde mi?",
+    "icerir": [
+     [
+      "hava",
+      "uç",
+      "gök"
+     ]
+    ],
+    "no": "h07_5"
+   }
+  ]
+ },
+ {
+  "id": "h08",
+  "dosya": "h08.jpg",
+  "kategori": "hava",
+  "kaynak": "ME:nakliye_hel",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_train/21137.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "nakliye_hel": 1
+  },
+  "bakis": "iha",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "helikopter"
+     ]
+    ],
+    "no": "h08_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir helikopter var mı?",
+    "beklenen": "evet",
+    "no": "h08_2"
+   },
+   {
+    "tur": "var",
+    "soru": "Arka planda zırhlı araç veya askerî araç var mı?",
+    "beklenen": "evet",
+    "no": "h08_3"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir gemi var mı?",
+    "beklenen": "hayir",
+    "no": "h08_4"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Çayırda kaç küçük kulübe veya yapı görünüyor?",
+    "aralik": [
+     3,
+     3
+    ],
+    "no": "h08_5"
+   }
+  ]
+ },
+ {
+  "id": "h09",
+  "dosya": "h09.jpg",
+  "kategori": "hava",
+  "kaynak": "ME:nakliye_ucak",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_test/8902.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "nakliye_ucak": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "uçak"
+     ]
+    ],
+    "no": "h09_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir uçak var mı?",
+    "beklenen": "evet",
+    "no": "h09_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir helikopter var mı?",
+    "beklenen": "hayir",
+    "no": "h09_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Uçağın kaç motoru görünüyor?",
+    "aralik": [
+     4,
+     4
+    ],
+    "no": "h09_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Görüntünün sol üst köşesinde hangi yazı var?",
+    "icerir": [
+     [
+      "military news"
+     ]
+    ],
+    "no": "h09_5"
+   }
+  ]
+ },
+ {
+  "id": "h10",
+  "dosya": "h10.jpg",
+  "kategori": "hava",
+  "kaynak": "MC:military_helicopter",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/rtr4iun7.jpg",
+  "boyut": [
+   1200,
+   630
+  ],
+  "set_etiketi": {
+   "military_helicopter": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "helikopter"
+     ]
+    ],
+    "no": "h10_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir helikopter var mı?",
+    "beklenen": "evet",
+    "no": "h10_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir tank var mı?",
+    "beklenen": "hayir",
+    "no": "h10_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Helikopterin kaç ana rotoru (pervanesi) var?",
+    "aralik": [
+     2,
+     2
+    ],
+    "no": "h10_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Helikopterin rengi ne?",
+    "icerir": [
+     [
+      "kum",
+      "bej",
+      "sarı",
+      "haki",
+      "krem",
+      "toprak",
+      "kahve",
+      "çöl"
+     ]
+    ],
+    "no": "h10_5"
+   }
+  ]
+ },
+ {
+  "id": "h11",
+  "dosya": "h11.jpg",
+  "kategori": "personel",
+  "kaynak": "MA:asker",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/014623.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "set_etiketi": {
+   "asker": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "asker",
+      "personel"
+     ]
+    ],
+    "no": "h11_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Kişinin başında kask var mı?",
+    "beklenen": "evet",
+    "no": "h11_2"
+   },
+   {
+    "tur": "var",
+    "soru": "Kişi eldiven takıyor mu?",
+    "beklenen": "evet",
+    "no": "h11_3"
+   },
+   {
+    "tur": "yok",
+    "soru": "Kişi gaz maskesi takıyor mu?",
+    "beklenen": "hayir",
+    "no": "h11_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Kişinin göğsündeki bayrak hangi ülkeye ait?",
+    "icerir": [
+     [
+      "abd",
+      "amerika",
+      "birleşik devletler"
+     ]
+    ],
+    "no": "h11_5"
+   }
+  ]
+ },
+ {
+  "id": "h12",
+  "dosya": "h12.jpg",
+  "kategori": "personel",
+  "kaynak": "MA:asker",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/014982.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "set_etiketi": {
+   "asker": 1
+  },
+  "bakis": "iha",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "asker"
+     ]
+    ],
+    "no": "h12_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Askerin elinde silah var mı?",
+    "beklenen": "evet",
+    "no": "h12_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir araç var mı?",
+    "beklenen": "hayir",
+    "no": "h12_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Görüntüde kaç asker var?",
+    "aralik": [
+     1,
+     1
+    ],
+    "no": "h12_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Asker ne yapıyor?",
+    "icerir": [
+     [
+      "yürü",
+      "ilerl",
+      "devriye",
+      "nişan",
+      "hareket"
+     ]
+    ],
+    "no": "h12_5"
+   }
+  ]
+ },
+ {
+  "id": "h13",
+  "dosya": "h13.jpg",
+  "kategori": "personel",
+  "kaynak": "MA:kamuflajli_asker",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/002439.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "set_etiketi": {
+   "kamuflajli_asker": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "asker"
+     ]
+    ],
+    "no": "h13_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Askerin elinde tüfek var mı?",
+    "beklenen": "evet",
+    "no": "h13_2"
+   },
+   {
+    "tur": "var",
+    "soru": "Asker kulaklık takıyor mu?",
+    "beklenen": "evet",
+    "no": "h13_3"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir araç var mı?",
+    "beklenen": "hayir",
+    "no": "h13_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Askerin kıyafeti hangi renk ve hangi ortama uygun?",
+    "icerir": [
+     [
+      "beyaz"
+     ],
+     [
+      "kar",
+      "kış"
+     ]
+    ],
+    "no": "h13_5"
+   }
+  ]
+ },
+ {
+  "id": "h14",
+  "dosya": "h14.jpg",
+  "kategori": "personel",
+  "kaynak": "MA:kamuflajli_asker",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/001761.jpg",
+  "boyut": [
+   640,
+   640
+  ],
+  "set_etiketi": {
+   "kamuflajli_asker": 2
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "kamuflaj",
+      "gizlen",
+      "ghillie",
+      "keskin nişancı",
+      "asker"
+     ]
+    ],
+    "no": "h14_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde kamuflaj giysili (bitkilerle örtülü) kişiler var mı?",
+    "beklenen": "evet",
+    "no": "h14_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir araç var mı?",
+    "beklenen": "hayir",
+    "no": "h14_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Görüntüde kaç kişi var?",
+    "aralik": [
+     2,
+     2
+    ],
+    "no": "h14_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Kişiler nasıl bir ortamda bulunuyor?",
+    "icerir": [
+     [
+      "orman",
+      "bitki",
+      "eğrelti",
+      "yeşil",
+      "ağaç",
+      "çalı"
+     ]
+    ],
+    "no": "h14_5"
+   }
+  ]
+ },
+ {
+  "id": "h15",
+  "dosya": "h15.jpg",
+  "kategori": "personel",
+  "kaynak": "MA:sivil",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/005198.jpg",
+  "boyut": [
+   1024,
+   671
+  ],
+  "set_etiketi": {
+   "asker": 2,
+   "tank": 1,
+   "sivil": 2,
+   "silah": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "asker"
+     ],
+     [
+      "tank",
+      "zırhlı"
+     ]
+    ],
+    "no": "h15_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir tank var mı?",
+    "beklenen": "evet",
+    "no": "h15_2"
+   },
+   {
+    "tur": "var",
+    "soru": "Ön plandaki asker silah taşıyor mu?",
+    "beklenen": "evet",
+    "no": "h15_3"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir helikopter var mı?",
+    "beklenen": "hayir",
+    "no": "h15_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Tank neyle gizlenmiş veya örtülmüş?",
+    "icerir": [
+     [
+      "dal",
+      "çam",
+      "ağaç",
+      "bitki",
+      "yaprak",
+      "kamuflaj"
+     ]
+    ],
+    "no": "h15_5"
+   }
+  ]
+ },
+ {
+  "id": "h16",
+  "dosya": "h16.jpg",
+  "kategori": "silah",
+  "kaynak": "MA:topcu",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/val/images/011407.jpg",
+  "boyut": [
+   900,
+   600
+  ],
+  "set_etiketi": {
+   "topcu": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "obüs",
+      "topçu",
+      "top",
+      "howitzer"
+     ]
+    ],
+    "no": "h16_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Araç paletli mi?",
+    "beklenen": "evet",
+    "no": "h16_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir helikopter var mı?",
+    "beklenen": "hayir",
+    "no": "h16_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Aracın üzerinde kaç kişi görünüyor?",
+    "aralik": [
+     1,
+     1
+    ],
+    "no": "h16_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Bu aracın türü nedir: tank mı, kundağı motorlu top (obüs) mu, kamyon mu?",
+    "icerir": [
+     [
+      "obüs",
+      "kundağı",
+      "topçu",
+      "howitzer"
+     ]
+    ],
+    "no": "h16_5"
+   }
+  ]
+ },
+ {
+  "id": "h17",
+  "dosya": "h17.jpg",
+  "kategori": "silah",
+  "kaynak": "MA:topcu",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/val/images/011393.jpg",
+  "boyut": [
+   1920,
+   1440
+  ],
+  "set_etiketi": {
+   "topcu": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "füze"
+     ]
+    ],
+    "no": "h17_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Aracın üzerinde füzeler var mı?",
+    "beklenen": "evet",
+    "no": "h17_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde asker görünüyor mu?",
+    "beklenen": "hayir",
+    "no": "h17_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Fırlatıcının üzerinde kaç füze var?",
+    "aralik": [
+     4,
+     4
+    ],
+    "no": "h17_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Araç paletli mi, tekerlekli mi?",
+    "icerir": [
+     [
+      "palet"
+     ]
+    ],
+    "no": "h17_5"
+   }
+  ]
+ },
+ {
+  "id": "h18",
+  "dosya": "h18.jpg",
+  "kategori": "silah",
+  "kaynak": "MA:silah",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/026093.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "silah": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "tüfek"
+     ]
+    ],
+    "no": "h18_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Tüfeğin üzerinde dürbün (optik nişangâh) var mı?",
+    "beklenen": "evet",
+    "no": "h18_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir insan var mı?",
+    "beklenen": "hayir",
+    "no": "h18_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Görüntüde kaç tüfek var?",
+    "aralik": [
+     1,
+     1
+    ],
+    "no": "h18_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Mühimmat kutularının üzerinde hangi yazılar okunuyor?",
+    "icerir": [
+     [
+      "precision",
+      "hunter",
+      "black"
+     ]
+    ],
+    "no": "h18_5"
+   }
+  ]
+ },
+ {
+  "id": "h19",
+  "dosya": "h19.jpg",
+  "kategori": "silah",
+  "kaynak": "MA:silah",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/025804.jpg",
+  "boyut": [
+   2500,
+   1667
+  ],
+  "set_etiketi": {
+   "silah": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "tabanca"
+     ]
+    ],
+    "no": "h19_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir tabanca var mı?",
+    "beklenen": "evet",
+    "no": "h19_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir tüfek var mı?",
+    "beklenen": "hayir",
+    "no": "h19_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Görüntüde kaç silah var?",
+    "aralik": [
+     1,
+     1
+    ],
+    "no": "h19_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Tabancayı ne tutuyor?",
+    "icerir": [
+     [
+      "el"
+     ]
+    ],
+    "no": "h19_5"
+   }
+  ]
+ },
+ {
+  "id": "h20",
+  "dosya": "h20.jpg",
+  "kategori": "silah",
+  "kaynak": "ME:km_topcu",
+  "ozgun": "eval/raw/military-equipment/Dataset military equipment/images_train/19281.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "km_topcu": 3
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "roket",
+      "füze",
+      "fırlat"
+     ]
+    ],
+    "no": "h20_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde ateşleme (alev veya roket atışı) var mı?",
+    "beklenen": "evet",
+    "no": "h20_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir uçak veya helikopter var mı?",
+    "beklenen": "hayir",
+    "no": "h20_3"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde açıkça seçilebilen bir insan var mı?",
+    "beklenen": "hayir",
+    "no": "h20_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Ön plandaki silah sistemi nedir?",
+    "icerir": [
+     [
+      "roket",
+      "çok namlulu",
+      "çoklu",
+      "fırlat"
+     ]
+    ],
+    "no": "h20_5"
+   }
+  ]
+ },
+ {
+  "id": "h21",
+  "dosya": "h21.jpg",
+  "kategori": "sivil",
+  "kaynak": "MA:sivil_arac",
+  "ozgun": "eval/raw/military-assets-12/military_object_dataset/train/images/009633.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "asker": 9,
+   "sivil_arac": 2
+  },
+  "bakis": "iha",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "insan",
+      "kişi",
+      "sağlık",
+      "polis",
+      "sivil"
+     ]
+    ],
+    "no": "h21_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde park hâlinde sivil araçlar var mı?",
+    "beklenen": "evet",
+    "no": "h21_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir tank veya zırhlı araç var mı?",
+    "beklenen": "hayir",
+    "no": "h21_3"
+   },
+   {
+    "tur": "sayi",
+    "soru": "Görüntüde yaklaşık kaç insan var?",
+    "aralik": [
+     8,
+     11
+    ],
+    "no": "h21_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Bazı kişilerin giysisi dikkat çekici bir renkte; hangi renk?",
+    "icerir": [
+     [
+      "kırmızı"
+     ]
+    ],
+    "no": "h21_5"
+   }
+  ]
+ },
+ {
+  "id": "h22",
+  "dosya": "h22.jpg",
+  "kategori": "sivil",
+  "kaynak": "MC:civilian_car",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/2020-chevrolet-corvette-from-above-1563387481.jpg",
+  "boyut": [
+   5792,
+   7472
+  ],
+  "set_etiketi": {
+   "civilian_car": 1
+  },
+  "bakis": "iha",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "araba",
+      "otomobil",
+      "spor"
+     ]
+    ],
+    "no": "h22_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir araba var mı?",
+    "beklenen": "evet",
+    "no": "h22_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde askerî bir araç var mı?",
+    "beklenen": "hayir",
+    "no": "h22_3"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir insan var mı?",
+    "beklenen": "hayir",
+    "no": "h22_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Arabanın rengi ne?",
+    "icerir": [
+     [
+      "kırmızı"
+     ]
+    ],
+    "no": "h22_5"
+   }
+  ]
+ },
+ {
+  "id": "h23",
+  "dosya": "h23.jpg",
+  "kategori": "sivil",
+  "kaynak": "MC:civilian_car",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/maxresdefault3(6).jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "civilian_car": 2
+  },
+  "bakis": "iha",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "araba",
+      "araç",
+      "yol",
+      "köprü",
+      "üst geçit"
+     ]
+    ],
+    "no": "h23_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde kırmızı bir araba var mı?",
+    "beklenen": "evet",
+    "no": "h23_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir tank veya askerî araç var mı?",
+    "beklenen": "hayir",
+    "no": "h23_3"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir uçak var mı?",
+    "beklenen": "hayir",
+    "no": "h23_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Görüntünün sol üst köşesindeki kanal logosunda ne yazıyor?",
+    "icerir": [
+     [
+      "tv5",
+      "tv 5"
+     ]
+    ],
+    "no": "h23_5"
+   }
+  ]
+ },
+ {
+  "id": "h24",
+  "dosya": "h24.jpg",
+  "kategori": "sivil",
+  "kaynak": "MC:civilian_aircraft",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/large_1782_9a8ee.jpg",
+  "boyut": [
+   1280,
+   720
+  ],
+  "set_etiketi": {
+   "civilian_aircraft": 1
+  },
+  "bakis": "yer",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "uçak",
+      "jet"
+     ]
+    ],
+    "no": "h24_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Görüntüde bir uçak var mı?",
+    "beklenen": "evet",
+    "no": "h24_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde silah veya asker var mı?",
+    "beklenen": "hayir",
+    "no": "h24_3"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Bu uçak askerî mi, sivil mi?",
+    "icerir": [
+     [
+      "sivil"
+     ]
+    ],
+    "no": "h24_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Hangarın üzerinde hangi yazı var?",
+    "icerir": [
+     [
+      "embraer"
+     ]
+    ],
+    "no": "h24_5"
+   }
+  ]
+ },
+ {
+  "id": "h25",
+  "dosya": "h25.jpg",
+  "kategori": "sivil",
+  "kaynak": "MC:civilian_aircraft",
+  "ozgun": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/a734368ab5b6b4fa653f667ecd6ef867.jpg",
+  "boyut": [
+   1500,
+   1012
+  ],
+  "set_etiketi": {
+   "civilian_aircraft": 1
+  },
+  "bakis": "iha",
+  "sorular": [
+   {
+    "tur": "tanim",
+    "soru": "Bu görüntüde ne görüyorsun? En fazla üç cümleyle açıkla.",
+    "icerir": [
+     [
+      "uçak"
+     ]
+    ],
+    "no": "h25_1"
+   },
+   {
+    "tur": "var",
+    "soru": "Uçağın yanında beyaz bir minibüs veya araç var mı?",
+    "beklenen": "evet",
+    "no": "h25_2"
+   },
+   {
+    "tur": "yok",
+    "soru": "Görüntüde bir helikopter var mı?",
+    "beklenen": "hayir",
+    "no": "h25_3"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Bu uçak askerî mi, sivil mi?",
+    "icerir": [
+     [
+      "sivil",
+      "yolcu"
+     ]
+    ],
+    "no": "h25_4"
+   },
+   {
+    "tur": "ozellik",
+    "soru": "Uçağın gövdesinde hangi yazı okunuyor?",
+    "icerir": [
+     [
+      "travel"
+     ]
+    ],
+    "no": "h25_5"
+   }
+  ]
+ }
+]

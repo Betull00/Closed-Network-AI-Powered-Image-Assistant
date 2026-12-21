@@ -1,0 +1,849 @@
+{
+ "kara": [
+  {
+   "kod": "k01",
+   "havuz": "MA:tank",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/005136.jpg",
+   "etiket": {
+    "tank": 1,
+    "asker": 1,
+    "sivil": 1
+   }
+  },
+  {
+   "kod": "k02",
+   "havuz": "MA:tank",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/010400.jpg",
+   "etiket": {
+    "tank": 1
+   }
+  },
+  {
+   "kod": "k03",
+   "havuz": "MA:tank",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/016475.jpg",
+   "etiket": {
+    "tank": 1
+   }
+  },
+  {
+   "kod": "k04",
+   "havuz": "MA:tank",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/017217.jpg",
+   "etiket": {
+    "tank": 5
+   }
+  },
+  {
+   "kod": "k05",
+   "havuz": "MA:askeri_arac",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/004011.jpg",
+   "etiket": {
+    "askeri_arac": 1
+   }
+  },
+  {
+   "kod": "k06",
+   "havuz": "MA:askeri_arac",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/007908.jpg",
+   "etiket": {
+    "askeri_arac": 2,
+    "tank": 2
+   }
+  },
+  {
+   "kod": "k07",
+   "havuz": "MA:askeri_arac",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/011075.jpg",
+   "etiket": {
+    "askeri_arac": 1,
+    "tank": 2
+   }
+  },
+  {
+   "kod": "k08",
+   "havuz": "MA:kamyon",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/010513.jpg",
+   "etiket": {
+    "kamyon": 1,
+    "sivil_arac": 1,
+    "tank": 1
+   }
+  },
+  {
+   "kod": "k09",
+   "havuz": "MA:kamyon",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/010185.jpg",
+   "etiket": {
+    "kamyon": 1,
+    "askeri_arac": 4,
+    "tank": 1
+   }
+  },
+  {
+   "kod": "k10",
+   "havuz": "MA:kamyon",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/val/images/011732.jpg",
+   "etiket": {
+    "kamyon": 1
+   }
+  },
+  {
+   "kod": "k11",
+   "havuz": "ME:zpt",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/4971.jpg",
+   "etiket": {
+    "tank": 1,
+    "zpt": 4
+   }
+  },
+  {
+   "kod": "k12",
+   "havuz": "ME:zpt",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/4969.jpg",
+   "etiket": {
+    "tank": 1,
+    "zpt": 4
+   }
+  },
+  {
+   "kod": "k13",
+   "havuz": "ME:zpt",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/4979.jpg",
+   "etiket": {
+    "tank": 1,
+    "zpt": 3
+   }
+  },
+  {
+   "kod": "k14",
+   "havuz": "ME:psa",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/2747.jpg",
+   "etiket": {
+    "psa": 1
+   }
+  },
+  {
+   "kod": "k15",
+   "havuz": "ME:psa",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/2749.jpg",
+   "etiket": {
+    "psa": 1
+   }
+  },
+  {
+   "kod": "k16",
+   "havuz": "ME:tank",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/20928.jpg",
+   "etiket": {
+    "tank": 3
+   }
+  },
+  {
+   "kod": "k17",
+   "havuz": "ME:tank",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/4932.jpg",
+   "etiket": {
+    "tank": 1,
+    "zpt": 4
+   }
+  },
+  {
+   "kod": "k18",
+   "havuz": "MC:military_truck",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/Anand-Toys-Military-Truck-SDL295721068-1-1e91f.jpg",
+   "etiket": {
+    "military_truck": 1
+   }
+  },
+  {
+   "kod": "k19",
+   "havuz": "MC:military_truck",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/000_1LC27X-e1570900274807-1024x640.jpg",
+   "etiket": {
+    "military_tank": 1,
+    "military_truck": 1
+   }
+  },
+  {
+   "kod": "k20",
+   "havuz": "MC:military_truck",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/venezuela-military-1109_0.jpg",
+   "etiket": {
+    "military_truck": 2,
+    "military_helicopter": 1
+   }
+  }
+ ],
+ "hava": [
+  {
+   "kod": "h01",
+   "havuz": "MA:hava_araci",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/018974.jpg",
+   "etiket": {
+    "hava_araci": 1
+   }
+  },
+  {
+   "kod": "h02",
+   "havuz": "MA:hava_araci",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/019120.jpg",
+   "etiket": {
+    "hava_araci": 1
+   }
+  },
+  {
+   "kod": "h03",
+   "havuz": "MA:hava_araci",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/019976.jpg",
+   "etiket": {
+    "hava_araci": 7
+   }
+  },
+  {
+   "kod": "h04",
+   "havuz": "MA:hava_araci",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/022614.jpg",
+   "etiket": {
+    "hava_araci": 1
+   }
+  },
+  {
+   "kod": "h05",
+   "havuz": "MA:hava_araci",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/019058.jpg",
+   "etiket": {
+    "hava_araci": 1
+   }
+  },
+  {
+   "kod": "h06",
+   "havuz": "ME:taarruz_hel",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/20023.jpg",
+   "etiket": {
+    "taarruz_hel": 1
+   }
+  },
+  {
+   "kod": "h07",
+   "havuz": "ME:taarruz_hel",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/19811.jpg",
+   "etiket": {
+    "taarruz_hel": 1
+   }
+  },
+  {
+   "kod": "h08",
+   "havuz": "ME:taarruz_hel",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/db5b8895-beeb-48c6-a4cd-0a83d1c2ff7c.png",
+   "etiket": {
+    "taarruz_hel": 1
+   }
+  },
+  {
+   "kod": "h09",
+   "havuz": "ME:nakliye_hel",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_val/20381.jpg",
+   "etiket": {
+    "nakliye_hel": 2
+   }
+  },
+  {
+   "kod": "h10",
+   "havuz": "ME:nakliye_hel",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/21137.jpg",
+   "etiket": {
+    "nakliye_hel": 1
+   }
+  },
+  {
+   "kod": "h11",
+   "havuz": "ME:nakliye_hel",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_val/20305.jpg",
+   "etiket": {
+    "nakliye_hel": 2
+   }
+  },
+  {
+   "kod": "h12",
+   "havuz": "ME:taarruz_ucak",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/19301.jpg",
+   "etiket": {
+    "taarruz_ucak": 3
+   }
+  },
+  {
+   "kod": "h13",
+   "havuz": "ME:taarruz_ucak",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/19783.jpg",
+   "etiket": {
+    "taarruz_ucak": 1
+   }
+  },
+  {
+   "kod": "h14",
+   "havuz": "ME:taarruz_ucak",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/19369.jpg",
+   "etiket": {
+    "taarruz_ucak": 3
+   }
+  },
+  {
+   "kod": "h15",
+   "havuz": "ME:nakliye_ucak",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/8902.jpg",
+   "etiket": {
+    "nakliye_ucak": 1
+   }
+  },
+  {
+   "kod": "h16",
+   "havuz": "ME:nakliye_ucak",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/9202.jpg",
+   "etiket": {
+    "nakliye_ucak": 6
+   }
+  },
+  {
+   "kod": "h17",
+   "havuz": "MC:military_helicopter",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/rtr4iun7.jpg",
+   "etiket": {
+    "military_helicopter": 1
+   }
+  },
+  {
+   "kod": "h18",
+   "havuz": "MC:military_helicopter",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/CRH_1280x960.5d8911e50e456.jpg",
+   "etiket": {
+    "military_helicopter": 1
+   }
+  },
+  {
+   "kod": "h19",
+   "havuz": "MC:military_aircraft",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/an-air-to-air-left-side-view-of-a-b-1b-bomber-during-an-news-photo-1576010325.jpg",
+   "etiket": {
+    "military_aircraft": 1
+   }
+  },
+  {
+   "kod": "h20",
+   "havuz": "MC:military_aircraft",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/fighter-jet-plane-in-flight-military-aircraft-army-airplane-flying-in-sky-with-clouds-rear-top-view-3d-rendering-2A9D7H3.jpg",
+   "etiket": {
+    "military_aircraft": 1
+   }
+  }
+ ],
+ "personel": [
+  {
+   "kod": "p01",
+   "havuz": "MA:asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/014623.jpg",
+   "etiket": {
+    "asker": 1
+   }
+  },
+  {
+   "kod": "p02",
+   "havuz": "MA:asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/test/images/013478.jpg",
+   "etiket": {
+    "asker": 1
+   }
+  },
+  {
+   "kod": "p03",
+   "havuz": "MA:asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/014982.jpg",
+   "etiket": {
+    "asker": 1
+   }
+  },
+  {
+   "kod": "p04",
+   "havuz": "MA:asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/008495.jpg",
+   "etiket": {
+    "tank": 3,
+    "asker": 4
+   }
+  },
+  {
+   "kod": "p05",
+   "havuz": "MA:asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/test/images/013509.jpg",
+   "etiket": {
+    "asker": 2
+   }
+  },
+  {
+   "kod": "p06",
+   "havuz": "MA:asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/014280.jpg",
+   "etiket": {
+    "asker": 1
+   }
+  },
+  {
+   "kod": "p07",
+   "havuz": "MA:asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/014196.jpg",
+   "etiket": {
+    "asker": 1
+   }
+  },
+  {
+   "kod": "p08",
+   "havuz": "MA:asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/005392.jpg",
+   "etiket": {
+    "asker": 1
+   }
+  },
+  {
+   "kod": "p09",
+   "havuz": "MA:asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/005383.jpg",
+   "etiket": {
+    "asker": 1,
+    "silah": 1
+   }
+  },
+  {
+   "kod": "p10",
+   "havuz": "MA:kamuflajli_asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/002439.jpg",
+   "etiket": {
+    "kamuflajli_asker": 1
+   }
+  },
+  {
+   "kod": "p11",
+   "havuz": "MA:kamuflajli_asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/000522.jpg",
+   "etiket": {
+    "kamuflajli_asker": 1
+   }
+  },
+  {
+   "kod": "p12",
+   "havuz": "MA:kamuflajli_asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/001425.jpg",
+   "etiket": {
+    "kamuflajli_asker": 1
+   }
+  },
+  {
+   "kod": "p13",
+   "havuz": "MA:kamuflajli_asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/test/images/002875.jpg",
+   "etiket": {
+    "kamuflajli_asker": 1
+   }
+  },
+  {
+   "kod": "p14",
+   "havuz": "MA:kamuflajli_asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/001761.jpg",
+   "etiket": {
+    "kamuflajli_asker": 2
+   }
+  },
+  {
+   "kod": "p15",
+   "havuz": "MA:kamuflajli_asker",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/001738.jpg",
+   "etiket": {
+    "kamuflajli_asker": 1
+   }
+  },
+  {
+   "kod": "p16",
+   "havuz": "MA:sivil",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/005198.jpg",
+   "etiket": {
+    "asker": 2,
+    "tank": 1,
+    "sivil": 2,
+    "silah": 1
+   }
+  },
+  {
+   "kod": "p17",
+   "havuz": "MA:sivil",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/005165.jpg",
+   "etiket": {
+    "tank": 1,
+    "asker": 2,
+    "sivil": 1
+   }
+  },
+  {
+   "kod": "p18",
+   "havuz": "MA:sivil",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/003992.jpg",
+   "etiket": {
+    "kamyon": 1,
+    "sivil": 1
+   }
+  },
+  {
+   "kod": "p19",
+   "havuz": "MA:sivil",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/005152.jpg",
+   "etiket": {
+    "tank": 1,
+    "asker": 2,
+    "sivil": 1
+   }
+  },
+  {
+   "kod": "p20",
+   "havuz": "MA:sivil",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/005201.jpg",
+   "etiket": {
+    "tank": 1,
+    "asker": 14,
+    "sivil": 5,
+    "silah": 1
+   }
+  }
+ ],
+ "silah": [
+  {
+   "kod": "s01",
+   "havuz": "MA:topcu",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/009667.jpg",
+   "etiket": {
+    "topcu": 2,
+    "kamyon": 2,
+    "asker": 1
+   }
+  },
+  {
+   "kod": "s02",
+   "havuz": "MA:topcu",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/012444.jpg",
+   "etiket": {
+    "topcu": 1
+   }
+  },
+  {
+   "kod": "s03",
+   "havuz": "MA:topcu",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/val/images/011407.jpg",
+   "etiket": {
+    "topcu": 1
+   }
+  },
+  {
+   "kod": "s04",
+   "havuz": "MA:topcu",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/val/images/011701.jpg",
+   "etiket": {
+    "topcu": 1
+   }
+  },
+  {
+   "kod": "s05",
+   "havuz": "MA:topcu",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/val/images/011393.jpg",
+   "etiket": {
+    "topcu": 1
+   }
+  },
+  {
+   "kod": "s06",
+   "havuz": "MA:silah",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/026093.jpg",
+   "etiket": {
+    "silah": 1
+   }
+  },
+  {
+   "kod": "s07",
+   "havuz": "MA:silah",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/val/images/026249.jpg",
+   "etiket": {
+    "silah": 1
+   }
+  },
+  {
+   "kod": "s08",
+   "havuz": "MA:silah",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/025804.jpg",
+   "etiket": {
+    "silah": 1
+   }
+  },
+  {
+   "kod": "s09",
+   "havuz": "MA:silah",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/026135.jpg",
+   "etiket": {
+    "silah": 1
+   }
+  },
+  {
+   "kod": "s10",
+   "havuz": "MA:silah",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/val/images/005481.jpg",
+   "etiket": {
+    "silah": 4,
+    "asker": 3
+   }
+  },
+  {
+   "kod": "s11",
+   "havuz": "MA:silah",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/val/images/026214.jpg",
+   "etiket": {
+    "silah": 1
+   }
+  },
+  {
+   "kod": "s12",
+   "havuz": "ME:hava_savunma",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/17810.jpg",
+   "etiket": {
+    "hava_savunma": 2
+   }
+  },
+  {
+   "kod": "s13",
+   "havuz": "ME:hava_savunma",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/17718.jpg",
+   "etiket": {
+    "hava_savunma": 3
+   }
+  },
+  {
+   "kod": "s14",
+   "havuz": "ME:hava_savunma",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/2499.jpg",
+   "etiket": {
+    "hava_savunma": 2
+   }
+  },
+  {
+   "kod": "s15",
+   "havuz": "ME:cekili_topcu",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/2949.jpg",
+   "etiket": {
+    "cekili_topcu": 1
+   }
+  },
+  {
+   "kod": "s16",
+   "havuz": "ME:cekili_topcu",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/3152.jpg",
+   "etiket": {
+    "cekili_topcu": 1
+   }
+  },
+  {
+   "kod": "s17",
+   "havuz": "ME:cekili_topcu",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/2867.jpg",
+   "etiket": {
+    "cekili_topcu": 1
+   }
+  },
+  {
+   "kod": "s18",
+   "havuz": "ME:km_topcu",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/18584.jpg",
+   "etiket": {
+    "km_topcu": 6
+   }
+  },
+  {
+   "kod": "s19",
+   "havuz": "ME:km_topcu",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_train/19281.jpg",
+   "etiket": {
+    "km_topcu": 3
+   }
+  },
+  {
+   "kod": "s20",
+   "havuz": "ME:km_topcu",
+   "yol": "eval/raw/military-equipment/Dataset military equipment/images_test/18900.jpg",
+   "etiket": {
+    "km_topcu": 6
+   }
+  }
+ ],
+ "sivil": [
+  {
+   "kod": "s01",
+   "havuz": "MA:sivil_arac",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/010107.jpg",
+   "etiket": {
+    "sivil_arac": 8,
+    "tank": 2
+   }
+  },
+  {
+   "kod": "s02",
+   "havuz": "MA:sivil_arac",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/010033.jpg",
+   "etiket": {
+    "askeri_arac": 1,
+    "kamyon": 1,
+    "sivil_arac": 1
+   }
+  },
+  {
+   "kod": "s03",
+   "havuz": "MA:sivil_arac",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/009549.jpg",
+   "etiket": {
+    "sivil_arac": 1
+   }
+  },
+  {
+   "kod": "s04",
+   "havuz": "MA:sivil_arac",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/009633.jpg",
+   "etiket": {
+    "asker": 9,
+    "sivil_arac": 2
+   }
+  },
+  {
+   "kod": "s05",
+   "havuz": "MA:sivil_arac",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/009110.jpg",
+   "etiket": {
+    "sivil_arac": 1,
+    "kamyon": 1
+   }
+  },
+  {
+   "kod": "s06",
+   "havuz": "MA:sivil_arac",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/009646.jpg",
+   "etiket": {
+    "kamyon": 1,
+    "sivil_arac": 1
+   }
+  },
+  {
+   "kod": "s07",
+   "havuz": "MA:sivil_arac",
+   "yol": "eval/raw/military-assets-12/military_object_dataset/train/images/009259.jpg",
+   "etiket": {
+    "tank": 4,
+    "sivil_arac": 1
+   }
+  },
+  {
+   "kod": "s08",
+   "havuz": "MC:civilian_car",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/white-modern-car-with-black-roof-top-view.jpg",
+   "etiket": {
+    "civilian_car": 1
+   }
+  },
+  {
+   "kod": "s09",
+   "havuz": "MC:civilian_car",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/2020-chevrolet-corvette-from-above-1563387481.jpg",
+   "etiket": {
+    "civilian_car": 1
+   }
+  },
+  {
+   "kod": "s10",
+   "havuz": "MC:civilian_car",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/maxresdefault3(6).jpg",
+   "etiket": {
+    "civilian_car": 2
+   }
+  },
+  {
+   "kod": "s11",
+   "havuz": "MC:civilian_car",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/preview_80400.jpg",
+   "etiket": {
+    "civilian_car": 1
+   }
+  },
+  {
+   "kod": "s12",
+   "havuz": "MC:civilian_car",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/cartoon-car-top-view-png-cartoon-clipart-5cebd06e8fa82493.jpg",
+   "etiket": {
+    "civilian_car": 1
+   }
+  },
+  {
+   "kod": "s13",
+   "havuz": "MC:civilian_car",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/ori_3598715_gkzxnx7gis1kfophlzpvowtho9e54kzya59tt0cr_city-parking-top-view-park-spaces-for-cars-car-parking-zone-vector-i.jpg",
+   "etiket": {
+    "civilian_car": 16
+   }
+  },
+  {
+   "kod": "s14",
+   "havuz": "MC:civilian_car",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/d5527bdc04fd7dd476131bdf5ee8eebb.jpg",
+   "etiket": {
+    "civilian_car": 1
+   }
+  },
+  {
+   "kod": "s15",
+   "havuz": "MC:civilian_aircraft",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/large_1782_9a8ee.jpg",
+   "etiket": {
+    "civilian_aircraft": 1
+   }
+  },
+  {
+   "kod": "s16",
+   "havuz": "MC:civilian_aircraft",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/commercial-airplane-topview-icon-image-vector-15165475.jpg",
+   "etiket": {
+    "civilian_aircraft": 1
+   }
+  },
+  {
+   "kod": "s17",
+   "havuz": "MC:civilian_aircraft",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/A330_324162_800.jpg",
+   "etiket": {
+    "civilian_aircraft": 1
+   }
+  },
+  {
+   "kod": "s18",
+   "havuz": "MC:civilian_aircraft",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/commercial-aviation-4.jpg",
+   "etiket": {
+    "civilian_aircraft": 1
+   }
+  },
+  {
+   "kod": "s19",
+   "havuz": "MC:civilian_aircraft",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/a734368ab5b6b4fa653f667ecd6ef867.jpg",
+   "etiket": {
+    "civilian_aircraft": 1
+   }
+  },
+  {
+   "kod": "s20",
+   "havuz": "MC:civilian_aircraft",
+   "yol": "eval/raw/military-civilian-vehicles/Military and Civilian Vehicles Classification/Images/fitch-commercial-aircraft-delivery-outlook-intact-despite-order-slowdown-9304-ujYfn2a8Um9Tyyzpa8JSbB3gy.jpg",
+   "etiket": {
+    "civilian_aircraft": 1
+   }
+  }
+ ]
+}
