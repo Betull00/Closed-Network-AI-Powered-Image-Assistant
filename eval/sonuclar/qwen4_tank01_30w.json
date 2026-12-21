@@ -1,0 +1,68 @@
+[
+  {
+    "ad": "tanimlama",
+    "soru": "Bu görüntüde ne görüyorsun? Kısaca açıkla.",
+    "yanit": "Görüntüde, çöl veya kurak bir arazide konuşlanmış, çöl renklerinde boyanmış bir tankın üst kısmı görülmektedir. Tankın detayları şunlardır:\n\n*   **Tank Gövdesi:** Tankın kulesi ve üst gövdesi, çölde kullanılmak üzere kahverengi ve kum rengi bir kamuflajla kaplıdır.\n*   **Silah Sistemi:** Kule üzerinde, bir makineli tüfek veya otomatik top gibi görünen bir silah sistemi yer almaktadır. Silahın yanında, muhtemelen atış kontrolü veya hedefleme için kullanılan optik ve elektronik cihazlar (gözlem penceresi, sensörler) bulunur.\n*   **Mühimmat ve Ekipman:** Kule üzerinde \"Nestle\" markalı bir kutu ve diğer çeşitli ekipmanlar görülmektedir. Ayrıca, tankın yan tarafında duman atıcı tüplerinin olduğu da gözlemlenmektedir.\n*   **Çevre:** Arka planda, kuru otlar ve çöp yığınları gibi bir atık alanının olduğu görülmektedir. Bu, tankın bir savaş bölgesinde veya bir eğitim/lojistik merkezinde olabileceğini düşündürmektedir.\n\nGenel olarak, bu görüntü, modern bir muharebe tankının üst kısmını ve çevresindeki ortamı detaylı bir şekilde göstermektedir.",
+    "dusunme": "",
+    "sure_s": 44.3,
+    "girdi_token": 1183,
+    "girdi_ms": 12329.931,
+    "cikti_token": 317,
+    "hiz_tok_s": 9.9
+  },
+  {
+    "ad": "var",
+    "soru": "Görüntüde bir tank var mı?",
+    "yanit": "Evet, görüntüde bir tank var. Tankın ön kısmı ve üst kısmı net bir şekilde görülmektedir.",
+    "dusunme": "",
+    "sure_s": 14.1,
+    "girdi_token": 1102,
+    "girdi_ms": 11038.499,
+    "cikti_token": 29,
+    "hiz_tok_s": 9.4
+  },
+  {
+    "ad": "yok_ucak",
+    "soru": "Görüntüde bir uçak veya helikopter var mı?",
+    "yanit": "Hayır, görüntüde bir uçak veya helikopter yok. Görüntüde bir tank ve arka planda çöpler görünüyor.",
+    "dusunme": "",
+    "sure_s": 15.0,
+    "girdi_token": 1107,
+    "girdi_ms": 11795.765,
+    "cikti_token": 34,
+    "hiz_tok_s": 10.6
+  },
+  {
+    "ad": "yok_personel",
+    "soru": "Görüntüde kaç asker görünüyor?",
+    "yanit": "Görüntüde net bir şekilde görülebilen hiçbir asker bulunmamaktadır. Sadece tank ve tankın üzerindeki ekipmanlar ile arka plandaki molozlar görünmektedir.",
+    "dusunme": "",
+    "sure_s": 13.1,
+    "girdi_token": 1103,
+    "girdi_ms": 9486.885,
+    "cikti_token": 43,
+    "hiz_tok_s": 11.8
+  },
+  {
+    "ad": "ozellik",
+    "soru": "Aracın rengi ne ve üzerinde hangi silahlar veya donanımlar seçilebiliyor?",
+    "yanit": "Görseldeki araç, kum çölünde veya çöl benzeri bir ortamda kamuflaj sağlamak için kullanılan tipik **kum/bej (çöl sarısı)** rengindedir.\n\nAracın üzerinde seçilebilen başlıca silahlar ve donanımlar şunlardır:\n\n1.  **Ana Top:** Aracın ön kısmında, gövdeye gömülü şekilde ilerideki hedefleri vurmak için kullanılan kalibre bir top namlusu görünmektedir.\n2.  **Uzaktan Kumandalı Silah İstasyonu (RWS) / Makineli Tüfek:** Taretin üst kısmında, mürettebatın dışarı çıkmadan kontrol edebildiği, optik/termal görüş cihazlarına sahip bir makineli tüfek veya otomatik nişan alma sistemi yer almaktadır.\n3.  **Duman Atıcılar (Lansir):** Taretin sol ve sağ yan kısımlarında, çoklu namlulu duman atıcı grupları (smoke grenade launchers) bulunmaktadır.\n4.  **Gözlem ve Görüş Cihazları:** Taretin üst kısmında, sürücü ve nişancı için zırhlı kameralar, prizmatik görüş cihazları ve gece görüş sistemlerine ait kutular/pencereler seçilebilmektedir.\n5.  **Aydınlatma Sistemleri:** Taretin ön cephesinde ve etrafında, gece veya düşük ışık koşullarında kullanılmak üzere ek projektörler/farlar monte edilmiştir.\n6.  **İletişim Antenleri:** Aracın üst kısmından yükselen ince antenler (telsiz iletişim için) görülmektedir.",
+    "dusunme": "",
+    "sure_s": 48.6,
+    "girdi_token": 1113,
+    "girdi_ms": 11317.283,
+    "cikti_token": 381,
+    "hiz_tok_s": 10.2
+  },
+  {
+    "ad": "konum",
+    "soru": "Görüntüdeki tankın konumunu sınırlayıcı kutu olarak ver. Yalnızca JSON döndür: {\"bbox_2d\": [x1, y1, x2, y2], \"label\": \"...\"}",
+    "yanit": "```json\n[\n\t{\"bbox_2d\": [16, 122, 1000, 845], \"label\": \"tank\"}\n]\n```",
+    "dusunme": "",
+    "sure_s": 16.9,
+    "girdi_token": 1144,
+    "girdi_ms": 11874.141,
+    "cikti_token": 43,
+    "hiz_tok_s": 8.6
+  }
+]
