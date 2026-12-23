@@ -19,8 +19,7 @@ runtime/*
 data/*
 !data/.gitkeep
 
-# Değerlendirme görüntüleri ve ham çıktılar (soru setleri ve sonuç tabloları depoda kalır)
-eval/images/
+# Ham veri setleri ve ham çıktılar (soru setleri, test görüntüleri ve sonuç tabloları depoda kalır)
 eval/raw/
 
 # Editör

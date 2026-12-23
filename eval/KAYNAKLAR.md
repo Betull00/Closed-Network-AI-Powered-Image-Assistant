@@ -1,6 +1,6 @@
 # Değerlendirme Görüntülerinin Kaynakları
 
-Ham veri setleri `eval/raw/` altında, tek denemelik görüntüler `eval/images/` altında durur ve depoya girmez. Değerlendirme setlerine seçilen 71 görüntü (`eval/hizli/`, `eval/zor/`, `eval/deneme1/`) depodadır; her birinin hangi veri setinden geldiği o klasörlerdeki set dosyalarında yazar. Her kaynağın lisansı burada kaydedilir.
+Ham veri setleri `eval/raw/` altında durur ve depoya girmez. Değerlendirme setlerine seçilen 71 görüntü (`eval/hizli/`, `eval/zor/`, `eval/deneme1/`) ve ilk model denemesinin görüntüsü (`eval/images/tank_01.jpg`) depodadır; her birinin hangi veri setinden geldiği o klasörlerdeki set dosyalarında yazar. Her kaynağın lisansı burada kaydedilir.
 
 | Dosya | Kaynak | Lisans | Yazar | İndirme tarihi |
 |---|---|---|---|---|
