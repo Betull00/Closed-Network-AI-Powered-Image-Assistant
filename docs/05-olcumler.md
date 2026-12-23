@@ -1,7 +1,7 @@
 # Ölçümler ve Model Denemeleri
 
 Bu belge, cihaz üzerinde yapılan model denemelerinin ham sonuçlarını kaydeder.
-Buradaki sonuçlar tek görüntüyle yapılmış ilk doğrulamalardır; model seçimi için yeterli değildir.
+Buradaki sonuçlar tek görüntüyle yapılmış ilk doğrulamalardır; modelin genel başarısı için yeterli kanıt değildir.
 
 ## 2026-12-21 — Qwen4-35B-A3B, ilk görüntü denemesi
 

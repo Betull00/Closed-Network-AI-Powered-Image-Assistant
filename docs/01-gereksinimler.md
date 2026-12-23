@@ -129,7 +129,7 @@ Türkçe varsayımlı soru ve kesinlik dili ölçümü (onay: 2026-12-21, K7):
   **kesinlik sözlüğü** ile kesin / temkinli / reddedici olarak sınıflandırılır. Sözlük, soru setiyle
   birlikte modeller denenmeden önce dondurulur.
 - Sivil "tuzak" görüntüler ayrı bir ölçüt olarak raporlanır: sivil nesneyi askerî sanma oranı.
-- Model seçiminin ölçütleri ve ağırlıkları (doğruluk, uydurma, hız), ölçümden önce yazılır.
+- Değerlendirme ölçütleri ve ağırlıkları (doğruluk, uydurma, hız), ölçümden önce yazılır.
 
 ## Veri bölme ve ince ayar
 

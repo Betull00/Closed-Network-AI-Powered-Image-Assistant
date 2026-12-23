@@ -27,19 +27,22 @@ Her kararın durumu şunlardan biridir:
 
 ---
 
-## K1 — Model adayları · Onaylandı (2026-12-21)
+## K1 — Ana model · Onaylandı (2026-12-21) · Güncellendi (2026-12-23)
 
-**Karar:** İki model cihazda aynı Türkçe test setiyle ölçülecek, kazanan tek model nihai sistemde kullanılacak.
+**Karar (2026-12-23):** Projenin tek ana modeli Qwen4-35B-A3B'dir. Önceki iki adaylı karşılaştırma planı
+kaldırıldı; cihazdaki bütün ölçümler ve geliştirme bu modelle yapılır.
 
-| | Birincil | İkincil |
-|---|---|---|
-| Model | Gemma 4 26B-A4B | Qwen4-35B-A3B |
-| Yapı | Seyrek (MoE), ~4B etkin | Seyrek (MoE), 3B etkin |
-| Lisans | Apache 2.0 | Apache 2.0 |
-| AGX Orin 64GB hızı (yayımlanmış) | 18 – 26 token/sn | ~25 – 31 token/sn |
-| Bellek | ~24 GB | ~24 – 35 GB |
-| Seçilme nedeni | Türkçe kanıtı en güçlü aile; görsel skoru belgeli (MMMU-Pro 73.8) | En yeni nesil; en hızlı; ileride video için uygun |
-| Zayıf yanı | Video testlerinde zayıf | Görsel ve Türkçe skoru doğrulanamadı; çok yeni (Aralık 2026) |
+| | Ana model |
+|---|---|
+| Model | Qwen4-35B-A3B |
+| Yapı | Seyrek (MoE), 3B etkin |
+| Lisans | Apache 2.0 |
+| AGX Orin 64GB hızı (yayımlanmış) | ~25 – 31 token/sn |
+| Bellek | ~24 – 35 GB |
+| Seçilme nedeni | En yeni nesil; seyrek yapısıyla bu cihazda hızlı; ileride video için uygun |
+| Zayıf yanı | Yayımlanmış görsel ve Türkçe skoru doğrulanamadı; çok yeni (Aralık 2026) |
+
+Cihazdaki ölçümler: [05-olcumler.md](05-olcumler.md).
 
 Geri dönüş adayı: Qwen3.6-35B-A3B, yalnızca Qwen4 sorun çıkarırsa.
 
@@ -50,15 +53,14 @@ Geri dönüş adayı: Qwen3.6-35B-A3B, yalnızca Qwen4 sorun çıkarırsa.
 
 | Model | Neden |
 |---|---|
-| Gemma 4 31B, Qwen3.6-27B, Qwen3.8-27B | AGX Orin'de 4 – 7 token/sn; sohbet için çok yavaş |
-| Gemma 4 12B | Seçilen modellerden hem yavaş (11 – 13 token/sn) hem zayıf (MMMU-Pro 69.1) |
+| Qwen3.6-27B, Qwen3.8-27B | AGX Orin'de 4 – 7 token/sn; sohbet için çok yavaş |
 | Qwen3-VL-8B, InternVL3.5-14B | Seyrek modeller daha iyi hız/kalite dengesi veriyor |
 | Bilge (TÜBİTAK BİLGEM) | İndirilebilen modellerde görüntü girişi yok; sohbet/soru-cevap için tasarlanmamış. Görsel veya sohbet sürümü çıkarsa yeniden değerlendirilir. |
 
-**Bilinmeyenler:** Hiçbir kaynak bu modelleri Türkçe + askerî görüntü birleşiminde ölçmemiş.
-Uydurma oranı için yayımlanmış ölçüm yok. İkisi de cihazda kendi test setimizle ölçülecek.
+**Bilinmeyenler:** Hiçbir kaynak bu modeli Türkçe + askerî görüntü birleşiminde ölçmemiş.
+Uydurma oranı için yayımlanmış ölçüm yok. Model cihazda kendi test setimizle ölçülür.
 
-**İndirme kuralı:** Model dosyaları yalnızca tanınan kaynaklardan alınır (resmî Google/Qwen,
+**İndirme kuralı:** Model dosyaları yalnızca tanınan kaynaklardan alınır (resmî Qwen,
 ggml-org, unsloth). Güvenlik sınırları kaldırılmış veya değiştirilmiş topluluk sürümleri kullanılmaz.
 Her dosyanın kaynağı, sürümü ve lisansı `docs/` altında kaydedilir.
 
@@ -72,9 +74,8 @@ bu geçiş ayrıca onaya sunulur.
 |---|---|---|
 | Docker | Gerekmez | Gerekir; veri dizini SSD'ye taşınmalı |
 | Sadelik | En sade | Ek katman |
-| Destek | Topluluk rehberleri; JetPack 7.2'de çalıştığı bildirilmiş | NVIDIA Jetson AI Lab kataloğu, bu iki model için |
-| Hız (Gemma 4 26B-A4B) | 18 token/sn | 26 token/sn (vLLM) |
-| Risk | Görüntü girişi bu cihazda doğrulanmamış; iki model de çok güncel sürüm istiyor | Görüntü girişi örneği yayımlanmamış; ilk indirme büyük |
+| Destek | Topluluk rehberleri; JetPack 7.2'de çalıştığı bildirilmiş | NVIDIA Jetson AI Lab kataloğu, Qwen4-35B-A3B için |
+| Risk | Görüntü girişi bu cihazda doğrulanmamış; model çok güncel sürüm istiyor | Görüntü girişi örneği yayımlanmamış; ilk indirme büyük |
 
 Değerlendirilip elenenler: PyTorch + Transformers (CUDA 13.2 için wheel durumu çelişkili, bellek
 kullanımı yüksek; yalnızca ince ayar gerekirse gündeme gelir), TensorRT Edge-LLM (model/sürüm
@@ -195,7 +196,7 @@ kesinlik sözlüğü, sivil tuzak ölçütü. Ayrıntı: [01-gereksinimler.md](0
 raporunda iddia başına kanıt durumu (görünür / çıkarım / doğrulanamaz). B'nin sonuçlarına göre ayrıca
 kararlaştırılır.
 
-Araştırma deneyi yalnızca seçilen modelle yürütülür; iki model yalnızca model seçimi için karşılaştırılır.
+Araştırma deneyi yalnızca ana modelle (Qwen4-35B-A3B) yürütülür.
 
 ## K8 — Veri bölme ve ince ayar · Onaylandı (ilke) / Öneri (ayrıntılar) (2026-12-21)
 
@@ -230,16 +231,13 @@ Araştırma deneyi yalnızca seçilen modelle yürütülür; iki model yalnızca
 
 **Cihaz ve altyapı**
 - [Jetson AI Lab – model kataloğu](https://www.jetson-ai-lab.com/models/)
-- [Jetson AI Lab – Gemma 4 26B-A4B](https://www.jetson-ai-lab.com/models/gemma4-26b-a4b/)
 - [Jetson AI Lab – Qwen4 35B-A3B](https://www.jetson-ai-lab.com/models/qwen4-35b-a3b)
-- [Jetson AI Lab – Gemma 4 on Jetson](https://www.jetson-ai-lab.com/tutorials/gemma4-on-jetson)
 - [Orin Nano Super + JetPack 7.2: native llama.cpp](https://amintechs.com/tutorials/orin-nano-super-jetpack-7-2-llamacpp-systemd?lang=en)
 - [NvMap allocator crash with llama.cpp VLM on JetPack 7.2](https://forums.developer.nvidia.com/t/nvmap-allocator-crash-on-jetson-orin-nano-running-llama-cpp-vlm-gemma-3-4b-root-cause-found-jetpack-7-2-7-2-1/380334)
 - [Tuning Qwen4-35B-A3B on a Jetson AGX Orin 64GB](https://www.chriswirz.com/engineering/qwen4-35b-a3b-jetson-agx-orin/index.html)
 - [TensorRT Edge-LLM](https://nvidia.github.io/TensorRT-Edge-LLM/0.9.1/overview.html)
 
 **Modeller**
-- [Gemma 4 model card](https://ai.google.dev/gemma/docs/core/model_card_4)
 - [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 - [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B)
 - [Qwen4 35B-A3B: How to Run Locally (Unsloth)](https://unsloth.ai/docs/models/qwen4)
@@ -247,7 +245,6 @@ Araştırma deneyi yalnızca seçilen modelle yürütülür; iki model yalnızca
 - [Bilge bağımsız değerlendirme (arXiv 2612.28365)](https://arxiv.org/abs/2612.28365)
 
 **Karşılaştırmalar ve literatür**
-- [Qwen3.8 vs Qwen3.6 vs Gemma 4 (Kingy.ai)](https://kingy.ai/blog/qwen3-8-27b-vs-qwen3-6-27b-vs-gemma-4-31b/)
 - [SIGHT-Bench](https://arxiv.org/pdf/2612.24114)
 - [Watch, Don't Glance: video reasoning benchmark](https://arxiv.org/pdf/2611.38033)
 - [TurkBench](https://arxiv.org/html/2601.07020)

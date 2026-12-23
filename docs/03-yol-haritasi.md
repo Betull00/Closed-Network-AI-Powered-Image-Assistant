@@ -11,8 +11,8 @@ Kurallar:
 | Aşama | Konu | Durum |
 |---|---|---|
 | 0 | Analiz ve kararlar | Tamamlandı (2026-12-21) |
-| 1 | Altyapı ve model doğrulaması | Sürüyor (adım 1, 2 ve 7 tamam) |
-| 2 | Değerlendirme seti ve model seçimi | Başlamadı |
+| 1 | Altyapı ve model doğrulaması | Sürüyor (adım 1, 2 ve 6 tamam) |
+| 2 | Değerlendirme seti ve model ölçümü | Başlamadı |
 | 2b | Veri bölme ve ince ayar | Başlamadı |
 | 3 | Uygulama çekirdeği | Başlamadı |
 | 4 | Arayüz ve entegrasyon | Başlamadı |
@@ -25,7 +25,7 @@ Kurallar:
 
 - [x] Raporun analizi, gereksinimlerin çıkarılması
 - [x] Cihazın donanım ve yazılım durumunun incelenmesi
-- [x] Model araştırması ve iki adayın seçimi
+- [x] Model araştırması ve ana modelin (Qwen4-35B-A3B) seçimi
 - [x] Erişim modelinin kararlaştırılması
 - [x] Uygulama mimarisinin onaylanması (K3)
 
@@ -37,18 +37,17 @@ Amaç: uygulama yazmadan önce, bir modelin bu cihazda bir görüntüye Türkçe
 
 1. Proje klasör iskeleti, Python sanal ortamı ve git deposu (SSD'de). — tamamlandı (2026-12-21)
 2. llama.cpp'nin SSD'de kaynaktan derlenmesi (CUDA 13.2, Orin için). — tamamlandı (2026-12-21): v1.2.0, GPU görülüyor. Ayrıntı: [04-kurulum.md](04-kurulum.md)
-3. Qwen4-35B-A3B'nin indirilmesi; kaynak, sürüm ve lisansın kaydedilmesi. (Sıra 2026-12-21'de değişti: önce Qwen4.)
+3. Qwen4-35B-A3B'nin indirilmesi; kaynak, sürüm ve lisansın kaydedilmesi.
 4. Tek bir görüntüyle Türkçe soru-cevap denemesi (komut satırından).
-5. Aynı denemenin Gemma 4 26B-A4B ile tekrarı.
-6. İlk hız ve bellek ölçümü (30W ve MAXN).
-   Bu sırada modellerin nesne konumu (kutu) verip veremediği de denenir; Nesne Tespiti kararı buna göre verilir.
-7. PySide6'nın bu cihaza kurulabildiğinin ve boş bir pencere açabildiğinin doğrulanması. — tamamlandı (2026-12-21): PySide6 6.12.1, Qt 6.12.1, X11 üzerinde pencere açıldı, Türkçe karakterler doğru.
+5. İlk hız ve bellek ölçümü (30W ve MAXN).
+   Bu sırada modelin nesne konumu (kutu) verip veremediği de denenir; Nesne Tespiti kararı buna göre verilir.
+6. PySide6'nın bu cihaza kurulabildiğinin ve boş bir pencere açabildiğinin doğrulanması. — tamamlandı (2026-12-21): PySide6 6.12.1, Qt 6.12.1, X11 üzerinde pencere açıldı, Türkçe karakterler doğru.
 
 **Karar noktası:** Görüntü girişi çalışmazsa veya hız yetersizse NVIDIA konteynerlerine geçiş onaya sunulur (K2).
 
-**Bitti sayılma ölçütü:** İki model de bir test görüntüsüne Türkçe, anlamlı yanıt veriyor; hız ve bellek rakamları kaydedilmiş; PySide6 penceresi açılıyor.
+**Bitti sayılma ölçütü:** Qwen4-35B-A3B bir test görüntüsüne Türkçe, anlamlı yanıt veriyor; hız ve bellek rakamları kaydedilmiş; PySide6 penceresi açılıyor.
 
-## Aşama 2 — Değerlendirme seti ve model seçimi
+## Aşama 2 — Değerlendirme seti ve model ölçümü
 
 1. Lisansı uygun, hesap gerektirmeyen veri setlerinin araştırılması ve onaya sunulması.
 2. Yaklaşık 10.000 görüntülük havuzun katmanlı seçimi ve sahne bazında %80 / %10 / %10 bölme (K8).
@@ -60,13 +59,12 @@ Amaç: uygulama yazmadan önce, bir modelin bu cihazda bir görüntüye Türkçe
    ana (altın) set (150 görüntü) — yapılacak.
 4. "Görüntüde olmayan şey" soruları, beş Türkçe varsayım biçimiyle (K7); yalnızca ana sete eklenir,
    dondurulmuş setler değiştirilmez.
-5. Kesinlik sözlüğü ve model seçim ölçütlerinin (ağırlıklarıyla) yazılması; soru seti ve sözlüğün dondurulması.
-6. İki modelin aynı setle ölçülmesi: doğruluk, uydurma oranı, varsayım biçimine göre uydurma, kesinlik
+5. Kesinlik sözlüğü ve değerlendirme ölçütlerinin (ağırlıklarıyla) yazılması; soru seti ve sözlüğün dondurulması.
+6. Qwen4-35B-A3B'nin bu setle ölçülmesi: doğruluk, uydurma oranı, varsayım biçimine göre uydurma, kesinlik
    dili–doğruluk uyumu, sivili askerî sanma oranı, Türkçe kalitesi, hız, bellek.
-7. Sonuç tablosu ve tek modelin seçimi.
+7. Sonuç tablosu.
 
-**Bitti sayılma ölçütü:** Soru seti ve sözlük ölçümden önce dondurulmuş; ölçüm sonuçları `eval/` altında;
-nihai model birlikte seçilmiş.
+**Bitti sayılma ölçütü:** Soru seti ve sözlük ölçümden önce dondurulmuş; ölçüm sonuçları `eval/` altında.
 
 ## Aşama 2b — Veri bölme ve ince ayar
 
@@ -137,7 +135,7 @@ pencerenin Jetson'da doğrulanması.
 
 ## Sonraki aşamalar için notlar (kapsam dışı)
 
-- Nesne Tespiti sekmesi (seçilen modelin kutu çıktısı verebildiği doğrulanırsa ek model gerekmeyebilir).
+- Nesne Tespiti sekmesi (modelin kutu çıktısı verebildiği doğrulanırsa ek model gerekmeyebilir).
 - Video Analizi ve Canlı Kamera sekmeleri.
 - Aynı kapalı ağdaki başka bilgisayarlardan erişim.
 - Kişiye özel kullanıcı hesapları.
