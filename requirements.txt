@@ -1,2 +1,5 @@
 ﻿PyYAML>=6.0,<7.0
 pytest>=8.0,<10.0
+gradio==6.30.0
+Pillow==12.3.0
+pywebview==6.2.1; platform_system == "Windows"
