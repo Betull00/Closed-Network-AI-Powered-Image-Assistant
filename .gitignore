@@ -26,3 +26,6 @@ eval/raw/
 # Editör
 .vscode/
 *.swp
+
+# Ayıklama örnek montajları (yalnızca cihazda; CSV raporları depoda kalır)
+eval/ayiklama/*.jpg
