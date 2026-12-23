@@ -1,6 +1,6 @@
 # Gereksinimler
 
-Son güncelleme: 2026-12-21
+Son güncelleme: 2026-12-23
 
 Bu belge, proje tanıtım raporundan ve sonrasındaki görüşmelerden çıkarılan gereksinimleri toplar.
 Kararların gerekçeleri için [02-kararlar.md](02-kararlar.md) dosyasına bakın.
@@ -31,7 +31,8 @@ Hedef donanım NVIDIA Jetson AGX Orin; nihai çalışma ortamı internetsiz kapa
 
 ## Arayüz
 
-Arayüz **web tabanlı değildir**; kendi penceresinde açılan bir masaüstü uygulamasıdır.
+Arayüz kendi penceresinde açılan bir masaüstü uygulamasıdır; Gradio ile yazılır ve yalnızca cihazın
+kendi adresinde (`127.0.0.1`) sunulur, başka bilgisayardan erişilemez (K3 güncellemesi, 2026-12-23).
 Tasarımın temeli proje sahibinin verdiği referans görseldir:
 [tasarim/referans-arayuz.png](tasarim/referans-arayuz.png). Marka adı NEXORAI'dir ve proje
 sahibine aittir; logo geliştirilebilir.

@@ -20,6 +20,9 @@ export PIP_CACHE_DIR=/data/offline-vision-assistant/.cache/pip
 
 İndirilen paket çevrimdışı yeniden kurulum için `.cache/wheels/` altında saklanır.
 
+Not (2026-12-23): Arayüz aracı Gradio olarak değişti (K3 güncellemesi). Gradio ve pywebview bu cihaza
+henüz kurulmadı; kurulduğunda bu tabloya ve `requirements.txt` dosyasına eklenecek.
+
 Doğrulama: `.venv/bin/python scripts/pencere_denemesi.py` — Qt 6.12.1, X11 üzerinde pencere açıldı,
 Türkçe karakterler doğru göründü.
 

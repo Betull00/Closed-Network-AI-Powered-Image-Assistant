@@ -1,6 +1,6 @@
 # Karar Kaydı
 
-Son güncelleme: 2026-12-21
+Son güncelleme: 2026-12-23
 
 Her kararın durumu şunlardan biridir:
 
@@ -82,7 +82,7 @@ birleşimleri garanti değil, süreç karmaşık), Ollama (hazır kurulum eski C
 
 Uygulama, altyapıyla OpenAI uyumlu yerel API üzerinden konuşur; A'dan B'ye geçiş uygulama kodunu değiştirmez.
 
-## K3 — Uygulama mimarisi · Onaylandı (2026-12-21)
+## K3 — Uygulama mimarisi · Onaylandı (2026-12-21) · Güncellendi (2026-12-23)
 
 Masaüstü uygulaması (arayüz + çekirdek, tek Python programı) → Model sunucusu (ayrı program, aynı cihazda).
 
@@ -93,16 +93,25 @@ ve FastAPI sunucusu) proje sahibi tarafından reddedildi. Tasarımın temeli
 Arayüz teknolojisi olarak PySide6 (Qt) onaylandı. Görünüm ayrı bir stil dosyasında tutulur; önce
 işlevsel arayüz kurulur, görsel inceltme uygulama çalıştıktan sonra yapılır.
 
+**Güncelleme (2026-12-23):** Arayüz teknolojisi kararı değişti. Hedef arayüz Gradio ile yazılır;
+yalnızca cihazın kendi adresinde (`127.0.0.1`) sunulur ve kendi masaüstü penceresinde gösterilir
+(pywebview). Takımın yazdığı arayüz GitHub deposunun `master` dalındadır (commit `6bea326`); girdiyi
+doğrular, çekirdek ve model sunucusuyla henüz birleştirilmemiştir. Aşağıdaki tablonun "Arayüz"
+satırı güncellendi; yukarıdaki "arayüz web tabanlı olmayacak" ifadesi ve PySide6 onayı bu
+güncellemeyle geçersizdir, PySide6 pencere denemesi önceki durumu gösterir. Dört sekme ve "yalnızca
+Görüntü Analizi etkin" kuralı aynen geçerlidir. Açık noktalar: pywebview penceresinin Jetson'da
+(Linux, ARM) doğrulanması ve arayüzdeki Ollama istemcisinin llama.cpp sunucusuna bağlanması.
+
 | Konu | Öneri | Alternatifler | Neden |
 |---|---|---|---|
 | Genel yapı | Modüler masaüstü uygulaması + ayrı model sunucusu | Model uygulamanın içinde; mikroservisler | Model bir kez yüklenir, uygulama kapanıp açılınca tekrar yüklenmez; mikroservis tek cihaz için gereksiz |
-| Arayüz | PySide6 (Qt) | Tkinter; Tauri / Electron | Web teknolojisi içermez; çekirdekle aynı dil; referans tasarım Qt stil sistemiyle karşılanır. Tkinter özel tasarımı tutturamaz; Tauri/Electron içeride web teknolojisi ve Node.js getirir |
-| Çekirdek | Arayüzden bağımsız Python modülleri | Web sunucusu (FastAPI) | Masaüstü uygulamasında ara sunucu gereksiz; bağımsız tutulduğu için ileride ağ katmanı eklenebilir |
+| Arayüz | Gradio; yalnızca `127.0.0.1` üzerinde sunulur, kendi penceresinde gösterilir (2026-12-23) | PySide6 (Qt) — 2026-12-21'de onaylanan önceki karar; Tkinter; Tauri / Electron | Takımın yazdığı arayüz Gradio ile hazır; çekirdekle aynı dil (Python). Sunucu yalnızca cihazın kendi adresini dinler, dışarıdan erişilemez |
+| Çekirdek | Arayüzden bağımsız Python modülleri | Ayrı bir web sunucusu (FastAPI) | Gradio kendi yerel sunucusunu getirir, çekirdek için ayrıca sunucu yazılmaz; bağımsız tutulduğu için ileride ağ katmanı eklenebilir |
 | Veri saklama | SQLite + görüntüler SSD'de klasörde | PostgreSQL; JSON dosyaları | Tek dosya, kurulum yok, yedeklemesi kolay |
 | Model arayüzü | OpenAI uyumlu yerel API | Altyapıya özel çağrı | llama.cpp ve vLLM ikisi de destekler |
 | Bağlam | Her soruda görüntü + önceki sohbet modele gönderilir | Görüntüyü bir kez özetleyip saklamak | Model görüntüye her soruda yeniden bakar |
 
-Doğrulanacak: PySide6'nın bu cihaza (ARM, Ubuntu 24.04, Python 3.12) kurulabilmesi; Aşama 1'de denenecek.
+Doğrulanacak: Gradio ve pywebview'in bu cihaza (ARM, Ubuntu 24.04, Python 3.12) kurulabilmesi ve pencerenin açılması. (PySide6 kurulumu Aşama 1'de doğrulanmıştı.)
 
 Uygulama dört sekmeye göre modüler kurulur (Görüntü Analizi, Nesne Tespiti, Video Analizi, Canlı Kamera);
 dördü de arayüzde görünür, ilk sürümde yalnızca Görüntü Analizi çalışır. Nesne Tespiti kararı

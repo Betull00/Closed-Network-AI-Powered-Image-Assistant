@@ -1,6 +1,6 @@
 # Geliştirme Yol Haritası
 
-Son güncelleme: 2026-12-21
+Son güncelleme: 2026-12-23
 
 Kurallar:
 
@@ -98,6 +98,10 @@ testte ham modelle karşılaştırması kaydedilmiş; benimsenip benimsenmeyece�
 ## Aşama 4 — Arayüz ve entegrasyon
 
 Temel: [tasarim/referans-arayuz.png](tasarim/referans-arayuz.png).
+
+Durum (2026-12-23): Arayüz Gradio ile yazıldı (K3 güncellemesi; GitHub deposunun `master` dalı). Kalan iş
+entegrasyondur: arayüzün çekirdeğe ve llama.cpp sunucusuna bağlanması, `main` dalıyla birleştirilmesi ve
+pencerenin Jetson'da doğrulanması.
 
 1. Ana pencere, üst şerit, tema ve dört sekmeli çalışma alanı (yalnızca Görüntü Analizi etkin).
 2. Görüntü paneli: dosyadan seçme, sürükleyip bırakma, panodan yapıştırma.
