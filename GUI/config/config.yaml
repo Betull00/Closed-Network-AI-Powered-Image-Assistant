@@ -1,0 +1,23 @@
+
+app:
+  name: "GoruntuAsistani"
+  language: "tr"
+  log_level: "INFO"
+
+image:
+  max_size_mb: 10
+  allowed_extensions:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+    - ".webp"
+
+vlm:
+  provider: "ollama"
+  base_url: "http://127.0.0.1:11434"
+  model: "gemma4:e2b"
+  timeout_seconds: 120
+
+privacy:
+  save_uploaded_images: false
+  telemetry_enabled: false
