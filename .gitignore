@@ -10,14 +10,17 @@ __pycache__/
 # Model dosyaları (onlarca GB)
 models/*
 !models/.gitkeep
+!models/README.md
 
 # Model sunucusu kaynak ve derlemeleri
 runtime/*
 !runtime/.gitkeep
+!runtime/README.md
 
 # Kullanıcı verisi: veritabanı ve yüklenen görüntüler
 data/*
 !data/.gitkeep
+!data/README.md
 
 # Ham veri setleri ve ham çıktılar (soru setleri, test görüntüleri ve sonuç tabloları depoda kalır)
 eval/raw/
