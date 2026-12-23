@@ -1,9 +1,9 @@
-# Offline Vision Assistant
+# Closed-Network AI-Powered Image Assistant
 
 Kapalı ağda, NVIDIA Jetson AGX Orin üzerinde tamamen yerel çalışan, savunma sanayii
 görüntülerini analiz eden ve Türkçe soru-cevap yapan yapay zekâ asistanı.
 
-**Durum:** Aşama 1 (altyapı ve model doğrulaması) sürüyor. Proje iskeleti, Python ortamı, PySide6 ve model sunucusu (llama.cpp) hazır; modeller henüz indirilmedi.
+**Durum:** Aşama 2 (değerlendirme seti ve model doğrulaması) sürüyor. Proje iskeleti, Python ortamı, PySide6 ve model sunucusu (llama.cpp v1.2.0) hazır. Qwen4-35B-A3B modeli cihazda çalışıyor; hızlı ve zor değerlendirme setlerinin temel ölçümleri alındı. Uygulama çekirdeği ve arayüz henüz yazılmadı.
 
 ## Belgeler
 
@@ -13,6 +13,7 @@ görüntülerini analiz eden ve Türkçe soru-cevap yapan yapay zekâ asistanı.
 | [docs/02-kararlar.md](docs/02-kararlar.md) | Cihaz durumu, model seçimi, altyapı, mimari, erişim ve çevrimdışı kararları; kaynaklar |
 | [docs/03-yol-haritasi.md](docs/03-yol-haritasi.md) | Aşamalar, adımlar ve bitti sayılma ölçütleri |
 | [docs/04-kurulum.md](docs/04-kurulum.md) | Cihazda yapılan kurulumlar, sürümler ve komutlar |
+| [docs/05-olcumler.md](docs/05-olcumler.md) | Model denemeleri ve değerlendirme setlerinin ölçüm sonuçları |
 
 ## Temel ilkeler
 
